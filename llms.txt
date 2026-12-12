@@ -1,0 +1,11 @@
+# Econometría
+
+> La estadística de los datos económicos: el modelo lineal con sus restricciones y errores de especificación, mínimos cuadrados generalizados, heterocedasticidad, autocorrelación, variables instrumentales, modelos dinámicos, ecuaciones simultáneas, cointegración, VAR y datos de panel.
+
+Curso visual e interactivo de Alexander A. Ramírez M., con licencia CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/deed.es). Sitio: https://aaramirez.github.io/mate-econometria/
+
+Cada página tiene su versión en Markdown (el mismo nombre con .md). El curso entero en un solo archivo: https://aaramirez.github.io/mate-econometria/curso-completo.md
+
+## Tabla de contenido
+
+- [Tabla de contenido](https://aaramirez.github.io/mate-econometria/temario.md)
