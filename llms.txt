@@ -9,3 +9,27 @@ Cada página tiene su versión en Markdown (el mismo nombre con .md). El curso e
 ## Tabla de contenido
 
 - [Tabla de contenido](https://aaramirez.github.io/mate-econometria/temario.md)
+
+## Parte 1 · El modelo y sus supuestos
+
+- [01. Naturaleza de la econometría](https://aaramirez.github.io/mate-econometria/01-naturaleza-de-la-econometria.md)
+- [02. El modelo lineal con k variables](https://aaramirez.github.io/mate-econometria/02-modelo-lineal-con-k-variables.md)
+- [03. Restricciones y especificación](https://aaramirez.github.io/mate-econometria/03-restricciones-y-especificacion.md)
+
+## Parte 2 · Cuando los errores no son esféricos
+
+- [04. Mínimos cuadrados generalizados](https://aaramirez.github.io/mate-econometria/04-minimos-cuadrados-generalizados.md)
+- [05. Heterocedasticidad](https://aaramirez.github.io/mate-econometria/05-heterocedasticidad.md)
+- [06. Autocorrelación](https://aaramirez.github.io/mate-econometria/06-autocorrelacion.md)
+
+## Parte 3 · Endogeneidad y dinámica
+
+- [07. Variables instrumentales](https://aaramirez.github.io/mate-econometria/07-variables-instrumentales.md)
+- [08. Modelos dinámicos](https://aaramirez.github.io/mate-econometria/08-modelos-dinamicos.md)
+- [09. Ecuaciones simultáneas](https://aaramirez.github.io/mate-econometria/09-ecuaciones-simultaneas.md)
+
+## Parte 4 · Series no estacionarias y paneles
+
+- [10. Cointegración](https://aaramirez.github.io/mate-econometria/10-cointegracion.md)
+- [11. VAR y Johansen](https://aaramirez.github.io/mate-econometria/11-var-y-johansen.md)
+- [12. Datos de panel](https://aaramirez.github.io/mate-econometria/12-datos-de-panel.md)

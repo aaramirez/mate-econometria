@@ -157,9 +157,9 @@ Errores que se arrastran de un período a otro: pruebas de Durbin-Watson y Breus
 **Laboratorios**
 
 - Mueve ρ del error AR(1) y mira los residuos ondular, el estadístico de Durbin-Watson alejarse de 2 y la cobertura de los intervalos caer
-- Cochrane-Orcutt paso a paso: mira converger la estimación de ρ
 - Zona de indecisión: mueve el estadístico de Durbin-Watson y mira dónde cae frente a dL y dU para distintos n y k
 - Breusch-Godfrey frente a Durbin-Watson: agrega la dependiente rezagada como regresor y mira cuál de las dos pruebas sigue sirviendo
+- Cochrane-Orcutt paso a paso: mira converger la estimación de ρ
 - Newey-West: mueve el número de rezagos del núcleo y mira cambiar el error estándar de la pendiente
 
 **Prácticas**
@@ -187,8 +187,8 @@ Cuando una variable explicativa está correlacionada con el error, MCO se sesga:
 **Laboratorios**
 
 - Mueve la correlación entre el regresor y el error y mira el sesgo de MCO frente a la estimación por instrumentos
-- Debilita el instrumento y mira cómo la distribución del estimador IV se ensancha y se sesga
 - Dos etapas animadas: primera etapa, valores ajustados y segunda etapa, con la pendiente final al lado de la de MCO
+- Debilita el instrumento y mira cómo la distribución del estimador IV se ensancha y se sesga
 - Prueba de Hausman: vuelve exógeno o endógeno el regresor y mira el estadístico comparar MCO con variables instrumentales
 - Contraejemplo: viola poco a poco la exogeneidad del instrumento y mira el estimador IV sesgarse más que MCO
 
@@ -213,9 +213,9 @@ Efectos que se reparten en el tiempo y las especificaciones que los vuelven esti
 **Laboratorios**
 
 - Mueve λ en la transformación de Koyck y mira el perfil de los pesos de los rezagos y el multiplicador de largo plazo
-- Simula un modelo de ajuste parcial y mira la variable acercarse a su nivel deseado
 - Rezagos de Almon: elige el grado del polinomio y mira la forma que impone a los pesos frente a los rezagos estimados libres
 - Expectativas adaptativas: mueve el coeficiente de ajuste y mira la expectativa perseguir una serie que cambia de nivel
+- Simula un modelo de ajuste parcial y mira la variable acercarse a su nivel deseado
 - Dependiente rezagada con error AR(1): simula con semilla y mira el sesgo de MCO que no desaparece al crecer la muestra, con la h de Durbin al lado
 
 **Prácticas**
@@ -290,11 +290,11 @@ Generalización a n variables: cuántas relaciones de cointegración hay y cómo
 
 **Laboratorios**
 
-- Aplica un choque a una variable de un VAR y mira la respuesta de las demás en el tiempo
-- Tres series con una o dos relaciones de cointegración: mira cómo cambian los valores propios de Johansen
 - Causalidad de Granger: activa y desactiva los rezagos cruzados de un VAR simulado y mira la prueba F detectar la dirección
+- Aplica un choque a una variable de un VAR y mira la respuesta de las demás en el tiempo
 - Descomposición de la varianza: cambia el orden de las variables en la factorización de Cholesky y mira cambiar el reparto
 - Del VAR al VECM: elige los vectores de ajuste y de cointegración y mira armarse la matriz de largo plazo Π = αβ' y su rango
+- Tres series con una o dos relaciones de cointegración: mira cómo cambian los valores propios de Johansen
 
 **Prácticas**
 
@@ -318,9 +318,9 @@ Muchas unidades observadas varios años: controlar lo que no se ve pero no cambi
 
 - Cinco unidades con interceptos distintos: mira cómo el modelo agrupado da la pendiente equivocada y efectos fijos la corrige
 - Intra-grupos y primeras diferencias: aplica cada transformación a los datos y mira desaparecer los interceptos individuales
+- Hausman en panel: correlaciona el efecto individual con el regresor y mira separarse efectos fijos y aleatorios
 - Diferencias en diferencias: mueve el efecto del tratamiento y la tendencia común; luego rompe las tendencias paralelas y mira sesgarse el estimador
 - Errores estándar agrupados: sube la correlación dentro de los grupos y mira cuánto se quedan cortos los errores estándar ingenuos
-- Hausman en panel: correlaciona el efecto individual con el regresor y mira separarse efectos fijos y aleatorios
 
 **Prácticas**
 

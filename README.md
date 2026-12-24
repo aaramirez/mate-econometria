@@ -4,7 +4,7 @@ La estadística de los datos económicos: el modelo lineal con sus restricciones
 
 **Ver en línea:** https://aaramirez.github.io/mate-econometria/
 
-Este repositorio solo tiene el sitio generado. El curso está en preparación: la tabla de contenido ya está publicada para revisión.
+Este repositorio solo tiene el sitio generado. Curso completo: 12 capítulos con laboratorios interactivos, diagramas y prácticas. Los datos del curso (el mercado del café de un país ficticio) están en [`datos/`](datos/).
 
 | # | Capítulo |
 |---|---|
