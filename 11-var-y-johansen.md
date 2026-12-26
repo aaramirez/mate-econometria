@@ -47,7 +47,7 @@ $$
 \tilde\beta=\bigl(\Sigma\otimes(Z^\top Z)^{-1}\bigr)\bigl(\Sigma^{-1}\otimes Z^\top\bigr)\operatorname{vec}Y=\bigl(I_n\otimes(Z^\top Z)^{-1}Z^\top\bigr)\operatorname{vec}Y,
 $$
 
-que es el MCO de cada columna de $Y$ sobre $Z$: $\Sigma$ se cancela. $\blacksquare$
+que es el MCO de cada columna de $Y$ sobre $Z$: $\Sigma$ se cancela.
 
 ∎
 
@@ -96,7 +96,7 @@ La pregunta típica de un economista es dinámica: si el costo del café verde s
 
 **Proposición 11.3** (la respuesta de un VAR(1) son las potencias de A). En $X_t=AX_{t-1}+\varepsilon_t$ con todos los valores propios de $A$ de módulo menor que 1, $X_t=\sum_{j\ge0}A^j\varepsilon_{t-j}$. Por tanto, un choque $\delta$ en $\varepsilon_t$ (con los demás en cero) cambia $X_{t+j}$ en $\Psi_j\delta$, con $\Psi_j=A^j$. Para un VAR($p$), $\Psi_0=I$ y $\Psi_j=\sum_{i=1}^{\min(j,p)}A_i\Psi_{j-i}$.
 
-**Demostración · [Proposición 11.3](https://aaramirez.github.io/mate-econometria/11-var-y-johansen.html#eco11-psi).** Sustituir repetidamente: $X_t=\varepsilon_t+AX_{t-1}=\varepsilon_t+A\varepsilon_{t-1}+A^2X_{t-2}=\cdots=\sum_{j=0}^{J-1}A^j\varepsilon_{t-j}+A^JX_{t-J}$. Si los valores propios de $A$ están dentro del círculo unidad, $A^J\to0$ (diagonaliza o usa la forma de Jordan: cada columna decae como $|\lambda|^J$ por una potencia de $J$), así que el resto se anula y queda la serie infinita. La respuesta de $X_{t+j}$ a $\varepsilon_t$ es la derivada $\partial X_{t+j}/\partial\varepsilon_t^\top=A^j$. Para $p$ rezagos, derivando la ecuación se obtiene $\Psi_j=A_1\Psi_{j-1}+\cdots+A_p\Psi_{j-p}$ con $\Psi_s=0$ si $s<0$, que es la fórmula del enunciado. $\blacksquare$
+**Demostración · [Proposición 11.3](https://aaramirez.github.io/mate-econometria/11-var-y-johansen.html#eco11-psi).** Sustituir repetidamente: $X_t=\varepsilon_t+AX_{t-1}=\varepsilon_t+A\varepsilon_{t-1}+A^2X_{t-2}=\cdots=\sum_{j=0}^{J-1}A^j\varepsilon_{t-j}+A^JX_{t-J}$. Si los valores propios de $A$ están dentro del círculo unidad, $A^J\to0$ (diagonaliza o usa la forma de Jordan: cada columna decae como $|\lambda|^J$ por una potencia de $J$), así que el resto se anula y queda la serie infinita. La respuesta de $X_{t+j}$ a $\varepsilon_t$ es la derivada $\partial X_{t+j}/\partial\varepsilon_t^\top=A^j$. Para $p$ rezagos, derivando la ecuación se obtiene $\Psi_j=A_1\Psi_{j-1}+\cdots+A_p\Psi_{j-p}$ con $\Psi_s=0$ si $s<0$, que es la fórmula del enunciado.
 
 ∎
 
@@ -104,7 +104,7 @@ Hay un problema: los errores están correlacionados ($\hat\rho=0{,}51$ entre cos
 
 **Proposición 11.4** (Cholesky con dos variables: el orden importa). Sea $\Sigma=\begin{pmatrix}\sigma_{11}&\sigma_{12}\\\sigma_{12}&\sigma_{22}\end{pmatrix}$ definida positiva. Con las variables en el orden $(x_1,x_2)$, $P=\begin{pmatrix}\sqrt{\sigma_{11}}&0\\\sigma_{12}/\sqrt{\sigma_{11}}&\sqrt{\sigma_{22}-\sigma_{12}^2/\sigma_{11}}\end{pmatrix}$. El choque $u_1$ mueve a las dos variables en el mismo instante y el choque $u_2$ solo mueve a $x_2$. Si se invierte el orden, la parte común $\sigma_{12}$ se atribuye a $x_2$, y las respuestas de impacto cambian salvo que $\sigma_{12}=0$.
 
-**Demostración · [Proposición 11.4](https://aaramirez.github.io/mate-econometria/11-var-y-johansen.html#eco11-cholesky).** Con $P=\begin{pmatrix}a&0\\b&c\end{pmatrix}$, $PP^\top=\begin{pmatrix}a^2&ab\\ab&b^2+c^2\end{pmatrix}$. Igualar a $\Sigma$ da $a=\sqrt{\sigma_{11}}$, $b=\sigma_{12}/a$ y $c^2=\sigma_{22}-b^2=\sigma_{22}-\sigma_{12}^2/\sigma_{11}$, positivo porque $\Sigma$ es definida positiva ($\sigma_{11}\sigma_{22}>\sigma_{12}^2$). Las respuestas de impacto son las columnas de $P$: $(a,b)^\top$ para $u_1$ y $(0,c)^\top$ para $u_2$. Con el orden invertido, la matriz es la del mismo cálculo con $\sigma_{11}$ y $\sigma_{22}$ cambiados: el choque $u_2'$ ahora es el que mueve a las dos variables, con efecto $\sqrt{\sigma_{22}}$ en $x_2$ y $\sigma_{12}/\sqrt{\sigma_{22}}$ en $x_1$. Los efectos de impacto de la primera variable coinciden en los dos órdenes solo si $b=0$, es decir, si $\sigma_{12}=0$. $\blacksquare$
+**Demostración · [Proposición 11.4](https://aaramirez.github.io/mate-econometria/11-var-y-johansen.html#eco11-cholesky).** Con $P=\begin{pmatrix}a&0\\b&c\end{pmatrix}$, $PP^\top=\begin{pmatrix}a^2&ab\\ab&b^2+c^2\end{pmatrix}$. Igualar a $\Sigma$ da $a=\sqrt{\sigma_{11}}$, $b=\sigma_{12}/a$ y $c^2=\sigma_{22}-b^2=\sigma_{22}-\sigma_{12}^2/\sigma_{11}$, positivo porque $\Sigma$ es definida positiva ($\sigma_{11}\sigma_{22}>\sigma_{12}^2$). Las respuestas de impacto son las columnas de $P$: $(a,b)^\top$ para $u_1$ y $(0,c)^\top$ para $u_2$. Con el orden invertido, la matriz es la del mismo cálculo con $\sigma_{11}$ y $\sigma_{22}$ cambiados: el choque $u_2'$ ahora es el que mueve a las dos variables, con efecto $\sqrt{\sigma_{22}}$ en $x_2$ y $\sigma_{12}/\sqrt{\sigma_{22}}$ en $x_1$. Los efectos de impacto de la primera variable coinciden en los dos órdenes solo si $b=0$, es decir, si $\sigma_{12}=0$.
 
 ∎
 
@@ -157,7 +157,7 @@ $$
 
 con $\Pi=-(I-A_1-\cdots-A_p)$ y $\Gamma_i=-\sum_{j=i+1}^{p}A_j$.
 
-**Demostración · [Teorema 11.5](https://aaramirez.github.io/mate-econometria/11-var-y-johansen.html#eco11-vecm).** Resta $X_{t-1}$ de los dos lados: $\Delta X_t=c+(A_1+\cdots+A_p-I)X_{t-1}+\sum_{j=2}^{p}A_j(X_{t-j}-X_{t-1})+\varepsilon_t$, porque $\sum_{j=1}^pA_jX_{t-j}=\sum_jA_jX_{t-1}+\sum_{j=2}^pA_j(X_{t-j}-X_{t-1})$. Cada diferencia de niveles es una suma de diferencias: $X_{t-j}-X_{t-1}=-(\Delta X_{t-1}+\cdots+\Delta X_{t-j+1})$. Entonces $\sum_{j=2}^{p}A_j(X_{t-j}-X_{t-1})=-\sum_{j=2}^pA_j\sum_{i=1}^{j-1}\Delta X_{t-i}$, y al cambiar el orden de las sumas, el coeficiente de $\Delta X_{t-i}$ es $-\sum_{j=i+1}^pA_j=\Gamma_i$. El coeficiente de $X_{t-1}$ es $A_1+\cdots+A_p-I=\Pi$. $\blacksquare$
+**Demostración · [Teorema 11.5](https://aaramirez.github.io/mate-econometria/11-var-y-johansen.html#eco11-vecm).** Resta $X_{t-1}$ de los dos lados: $\Delta X_t=c+(A_1+\cdots+A_p-I)X_{t-1}+\sum_{j=2}^{p}A_j(X_{t-j}-X_{t-1})+\varepsilon_t$, porque $\sum_{j=1}^pA_jX_{t-j}=\sum_jA_jX_{t-1}+\sum_{j=2}^pA_j(X_{t-j}-X_{t-1})$. Cada diferencia de niveles es una suma de diferencias: $X_{t-j}-X_{t-1}=-(\Delta X_{t-1}+\cdots+\Delta X_{t-j+1})$. Entonces $\sum_{j=2}^{p}A_j(X_{t-j}-X_{t-1})=-\sum_{j=2}^pA_j\sum_{i=1}^{j-1}\Delta X_{t-i}$, y al cambiar el orden de las sumas, el coeficiente de $\Delta X_{t-i}$ es $-\sum_{j=i+1}^pA_j=\Gamma_i$. El coeficiente de $X_{t-1}$ es $A_1+\cdots+A_p-I=\Pi$.
 
 ∎
 
@@ -181,7 +181,7 @@ Si el rango de $\Pi$ es $r$, la matriz se factoriza en dos de rango $r$: $\Pi=\a
 
 **Teorema 11.6** (rango de Π y relaciones estacionarias). Sea $X_t$ un vector I(1) (cada $\Delta X_t$ es estacionario) que sigue el VECM [(11.3)](https://aaramirez.github.io/mate-econometria/11-var-y-johansen.html#eq:eco11-vecm). Si $\operatorname{rango}\Pi=r$, entonces $\Pi=\alpha\beta^\top$ y las $r$ combinaciones $\beta^\top X_t$ son estacionarias. Además, $r<n$: un sistema I(1) no puede tener $\Pi$ invertible.
 
-**Demostración · [Teorema 11.6](https://aaramirez.github.io/mate-econometria/11-var-y-johansen.html#eco11-rango).** La factorización existe por la definición de rango. Despeja el término de largo plazo de [(11.3)](https://aaramirez.github.io/mate-econometria/11-var-y-johansen.html#eq:eco11-vecm): $\alpha\beta^\top X_{t-1}=\Delta X_t-c-\sum\Gamma_i\Delta X_{t-i}-\varepsilon_t$. El lado derecho es estacionario (suma de procesos estacionarios y una constante). Como $\alpha$ tiene rango columna completo, $\alpha^\top\alpha$ es invertible y $\beta^\top X_{t-1}=(\alpha^\top\alpha)^{-1}\alpha^\top\bigl(\Delta X_t-c-\sum\Gamma_i\Delta X_{t-i}-\varepsilon_t\bigr)$, que es estacionario. Si $r=n$, $\Pi$ es invertible y $X_{t-1}=\Pi^{-1}(\Delta X_t-c-\cdots-\varepsilon_t)$ sería estacionario, contra la hipótesis de que es I(1). $\blacksquare$
+**Demostración · [Teorema 11.6](https://aaramirez.github.io/mate-econometria/11-var-y-johansen.html#eco11-rango).** La factorización existe por la definición de rango. Despeja el término de largo plazo de [(11.3)](https://aaramirez.github.io/mate-econometria/11-var-y-johansen.html#eq:eco11-vecm): $\alpha\beta^\top X_{t-1}=\Delta X_t-c-\sum\Gamma_i\Delta X_{t-i}-\varepsilon_t$. El lado derecho es estacionario (suma de procesos estacionarios y una constante). Como $\alpha$ tiene rango columna completo, $\alpha^\top\alpha$ es invertible y $\beta^\top X_{t-1}=(\alpha^\top\alpha)^{-1}\alpha^\top\bigl(\Delta X_t-c-\sum\Gamma_i\Delta X_{t-i}-\varepsilon_t\bigr)$, que es estacionario. Si $r=n$, $\Pi$ es invertible y $X_{t-1}=\Pi^{-1}(\Delta X_t-c-\cdots-\varepsilon_t)$ sería estacionario, contra la hipótesis de que es I(1).
 
 ∎
 

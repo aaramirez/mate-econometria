@@ -96,7 +96,7 @@ $$
 E[XY]=b_Xb_YE[U^2]+b_XE[Ue_2]+b_YE[e_1U]+E[e_1e_2].
 $$
 
-Los tres últimos términos son covarianzas entre variables no correlacionadas, es decir, cero, y $E[U^2]=\operatorname{Var}(U)$. Luego $\operatorname{Cov}(X,Y)=b_Xb_Y\operatorname{Var}(U)$. Por el mismo argumento, $\operatorname{Var}(X)=b_X^2\operatorname{Var}(U)+\operatorname{Var}(e_1)$, y la pendiente de la regresión simple de $Y$ sobre $X$ es $\operatorname{Cov}(X,Y)/\operatorname{Var}(X)$. $\blacksquare$
+Los tres últimos términos son covarianzas entre variables no correlacionadas, es decir, cero, y $E[U^2]=\operatorname{Var}(U)$. Luego $\operatorname{Cov}(X,Y)=b_Xb_Y\operatorname{Var}(U)$. Por el mismo argumento, $\operatorname{Var}(X)=b_X^2\operatorname{Var}(U)+\operatorname{Var}(e_1)$, y la pendiente de la regresión simple de $Y$ sobre $X$ es $\operatorname{Cov}(X,Y)/\operatorname{Var}(X)$.
 
 ∎
 
@@ -142,7 +142,7 @@ $$
 b=\frac{\operatorname{Cov}(d-s,\ \sigma d-\delta s)}{\operatorname{Var}(d-s)}.
 $$
 
-El numerador es $\sigma V_d-\delta c-\sigma c+\delta V_s=\sigma(V_d-c)+\delta(V_s-c)$. El denominador es $V_d+V_s-2c=(V_d-c)+(V_s-c)$. Como $V_d>c$ y $V_s>c$, los dos pesos son positivos y suman uno al dividir. $\blacksquare$
+El numerador es $\sigma V_d-\delta c-\sigma c+\delta V_s=\sigma(V_d-c)+\delta(V_s-c)$. El denominador es $V_d+V_s-2c=(V_d-c)+(V_s-c)$. Como $V_d>c$ y $V_s>c$, los dos pesos son positivos y suman uno al dividir.
 
 ∎
 
@@ -170,7 +170,7 @@ $$
 \operatorname{Var}(p)=\frac{V_d+V_s}{D},\quad \operatorname{Cov}(p,q)=\frac{\sigma V_d+\delta V_s}{D},\quad \operatorname{Var}(q)=\frac{\sigma^2V_d+\delta^2V_s}{D}.
 $$
 
-Son tres ecuaciones para cuatro incógnitas. Un ejemplo explícito: con $\delta=-0{,}90$, $\sigma=0{,}60$ y $V_d=V_s=0{,}01$ los tres momentos valen $0{,}008889$, $-0{,}001333$ y $0{,}005200$. Una segunda estructura con $\delta=-0{,}70$, $\sigma=0{,}8727$, $V_d=0{,}00769$ y $V_s=0{,}01430$ da **exactamente** los mismos tres números (se comprueba sustituyendo). La primera tiene una demanda más elástica y una oferta más rígida; la segunda, al revés; los datos no las distinguen. $\blacksquare$
+Son tres ecuaciones para cuatro incógnitas. Un ejemplo explícito: con $\delta=-0{,}90$, $\sigma=0{,}60$ y $V_d=V_s=0{,}01$ los tres momentos valen $0{,}008889$, $-0{,}001333$ y $0{,}005200$. Una segunda estructura con $\delta=-0{,}70$, $\sigma=0{,}8727$, $V_d=0{,}00769$ y $V_s=0{,}01430$ da **exactamente** los mismos tres números (se comprueba sustituyendo). La primera tiene una demanda más elástica y una oferta más rígida; la segunda, al revés; los datos no las distinguen.
 
 ∎
 
@@ -369,7 +369,7 @@ En general, si una fracción $\lambda$ ajusta sus expectativas y el resto sigue 
 
 **Proposición 1.8** (el error de la recta vieja). $\text{predicción}-\text{realidad}=\beta\,\lambda\,(m_B-m_A)$.
 
-**Demostración · [Proposición 1.8](https://aaramirez.github.io/mate-econometria/01-naturaleza-de-la-econometria.html#eco01-error-lucas).** La recta vieja es $y=(\alpha-\beta m_A)+\beta\pi$, y con $E\pi=m_B$ predice $\alpha-\beta m_A+\beta m_B=\alpha+\beta(m_B-m_A)$. La realidad es $E[y]=\alpha+\beta(E\pi-\pi^e)=\alpha+\beta\bigl(m_B-(1-\lambda)m_A-\lambda m_B\bigr)=\alpha+\beta(1-\lambda)(m_B-m_A)$. Restando, queda $\beta(m_B-m_A)-\beta(1-\lambda)(m_B-m_A)=\beta\lambda(m_B-m_A)$. $\blacksquare$
+**Demostración · [Proposición 1.8](https://aaramirez.github.io/mate-econometria/01-naturaleza-de-la-econometria.html#eco01-error-lucas).** La recta vieja es $y=(\alpha-\beta m_A)+\beta\pi$, y con $E\pi=m_B$ predice $\alpha-\beta m_A+\beta m_B=\alpha+\beta(m_B-m_A)$. La realidad es $E[y]=\alpha+\beta(E\pi-\pi^e)=\alpha+\beta\bigl(m_B-(1-\lambda)m_A-\lambda m_B\bigr)=\alpha+\beta(1-\lambda)(m_B-m_A)$. Restando, queda $\beta(m_B-m_A)-\beta(1-\lambda)(m_B-m_A)=\beta\lambda(m_B-m_A)$.
 
 ∎
 

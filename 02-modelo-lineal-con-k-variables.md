@@ -80,7 +80,7 @@ $$
 -\frac{n}{2\sigma^2}+\frac{e^\top e}{2\sigma^4}=0\quad\Longrightarrow\quad\hat\sigma^2_{MV}=\frac{e^\top e}{n}.
 $$
 
-La segunda derivada es negativa en ese punto, así que es un máximo. Como $E[e^\top e]=\sigma^2(n-k)$ ([Modelos lineales](https://aaramirez.github.io/mate-modelos-lineales/04-gauss-markov.html)), $E[\hat\sigma^2_{MV}]=\sigma^2(n-k)/n$: es sesgado hacia abajo, aunque consistente. $\blacksquare$
+La segunda derivada es negativa en ese punto, así que es un máximo. Como $E[e^\top e]=\sigma^2(n-k)$ ([Modelos lineales](https://aaramirez.github.io/mate-modelos-lineales/04-gauss-markov.html)), $E[\hat\sigma^2_{MV}]=\sigma^2(n-k)/n$: es sesgado hacia abajo, aunque consistente.
 
 ∎
 
@@ -96,7 +96,7 @@ $$
 E[\psi(T)^2]=\frac{(\nu+1)^2}{\nu}\cdot\frac{\nu}{(\nu+1)(\nu+3)}=\frac{\nu+1}{\nu+3},
 $$
 
-y la varianza asintótica de MV es $\sigma^2\frac{\nu+3}{\nu+1}\,Q^{-1}$. El cociente de las dos varianzas es $\dfrac{\nu/(\nu-2)}{(\nu+3)/(\nu+1)}=\dfrac{\nu(\nu+1)}{(\nu-2)(\nu+3)}$. $\blacksquare$
+y la varianza asintótica de MV es $\sigma^2\frac{\nu+3}{\nu+1}\,Q^{-1}$. El cociente de las dos varianzas es $\dfrac{\nu/(\nu-2)}{(\nu+3)/(\nu+1)}=\dfrac{\nu(\nu+1)}{(\nu-2)(\nu+3)}$.
 
 ∎
 
@@ -130,7 +130,7 @@ $$
 X_1^\top X_1\hat\beta_1+X_1^\top X_2\hat\beta_2=X_1^\top y,\qquad X_2^\top X_1\hat\beta_1+X_2^\top X_2\hat\beta_2=X_2^\top y.
 $$
 
-De la primera, $\hat\beta_1=(X_1^\top X_1)^{-1}X_1^\top (y-X_2\hat\beta_2)$. Al sustituir en la segunda y agrupar, $X_2^\top \bigl[I-X_1(X_1^\top X_1)^{-1}X_1^\top \bigr](y-X_2\hat\beta_2)=0$, esto es, $X_2^\top M_1(y-X_2\hat\beta_2)=0$, de donde $X_2^\top M_1X_2\hat\beta_2=X_2^\top M_1y$ y sigue la fórmula (la inversa existe porque $X$ tiene rango completo: si $M_1X_2c=0$, entonces $X_2c$ estaría en el espacio de $X_1$ y las columnas de $X$ serían dependientes). Como $M_1$ es simétrica e idempotente, $X_2^\top M_1y=(M_1X_2)^\top (M_1y)$ y $X_2^\top M_1X_2=(M_1X_2)^\top (M_1X_2)$: es la regresión MCO de $M_1y$ sobre $M_1X_2$. Para los residuos, $e=y-X_1\hat\beta_1-X_2\hat\beta_2=M_1y-M_1X_2\hat\beta_2$, que es el residuo de la regresión de $M_1y$ sobre $M_1X_2$. $\blacksquare$
+De la primera, $\hat\beta_1=(X_1^\top X_1)^{-1}X_1^\top (y-X_2\hat\beta_2)$. Al sustituir en la segunda y agrupar, $X_2^\top \bigl[I-X_1(X_1^\top X_1)^{-1}X_1^\top \bigr](y-X_2\hat\beta_2)=0$, esto es, $X_2^\top M_1(y-X_2\hat\beta_2)=0$, de donde $X_2^\top M_1X_2\hat\beta_2=X_2^\top M_1y$ y sigue la fórmula (la inversa existe porque $X$ tiene rango completo: si $M_1X_2c=0$, entonces $X_2c$ estaría en el espacio de $X_1$ y las columnas de $X$ serían dependientes). Como $M_1$ es simétrica e idempotente, $X_2^\top M_1y=(M_1X_2)^\top (M_1y)$ y $X_2^\top M_1X_2=(M_1X_2)^\top (M_1X_2)$: es la regresión MCO de $M_1y$ sobre $M_1X_2$. Para los residuos, $e=y-X_1\hat\beta_1-X_2\hat\beta_2=M_1y-M_1X_2\hat\beta_2$, que es el residuo de la regresión de $M_1y$ sobre $M_1X_2$.
 
 ∎
 
@@ -172,7 +172,7 @@ La **elasticidad** (*elasticity*) del consumo respecto del precio es $\varepsilo
 **Demostración · [Proposición 2.4](https://aaramirez.github.io/mate-econometria/02-modelo-lineal-con-k-variables.html#eco02-elasticidad).** Con $\varepsilon$ fijo, $q=e^{\beta_0+\gamma^\top z+\varepsilon}\,p^{\beta_1}=Ap^{\beta_1}$ con $A$ independiente de $p$. Luego $\partial q/\partial p=\beta_1Ap^{\beta_1-1}$ y
 
 $$
-\varepsilon_{q,p}=\frac{\partial q}{\partial p}\cdot\frac pq=\beta_1Ap^{\beta_1-1}\cdot\frac{p}{Ap^{\beta_1}}=\beta_1.\qquad\blacksquare
+\varepsilon_{q,p}=\frac{\partial q}{\partial p}\cdot\frac pq=\beta_1Ap^{\beta_1-1}\cdot\frac{p}{Ap^{\beta_1}}=\beta_1.
 $$
 
 ∎
@@ -181,7 +181,7 @@ En el semilog, $\ln q=\beta_0+\beta_1p+\cdots$, el coeficiente es una **semielas
 
 **Proposición 2.5** (el efecto exacto en el modelo semilog). En $\ln q=\beta_0+\beta_1p+\cdots$ un aumento de una unidad de $p$ multiplica $q$ por $e^{\beta_1}$: el cambio porcentual exacto es $100(e^{\beta_1}-1)\,\%$, que difiere de $100\beta_1\,\%$ en el término $100(\beta_1^2/2+\cdots)$. Para un cambio $\Delta p$ el factor es $e^{\beta_1\Delta p}$.
 
-**Demostración · [Proposición 2.5](https://aaramirez.github.io/mate-econometria/02-modelo-lineal-con-k-variables.html#eco02-semilog).** La razón entre los consumos antes y después, con todo lo demás fijo, es $q_1/q_0=e^{\beta_0+\beta_1(p+1)+\cdots}/e^{\beta_0+\beta_1p+\cdots}=e^{\beta_1}$, de modo que el cambio relativo es $e^{\beta_1}-1$. El desarrollo $e^{\beta_1}-1=\beta_1+\beta_1^2/2+\beta_1^3/6+\cdots$ muestra la diferencia con la aproximación $\beta_1$. $\blacksquare$
+**Demostración · [Proposición 2.5](https://aaramirez.github.io/mate-econometria/02-modelo-lineal-con-k-variables.html#eco02-semilog).** La razón entre los consumos antes y después, con todo lo demás fijo, es $q_1/q_0=e^{\beta_0+\beta_1(p+1)+\cdots}/e^{\beta_0+\beta_1p+\cdots}=e^{\beta_1}$, de modo que el cambio relativo es $e^{\beta_1}-1$. El desarrollo $e^{\beta_1}-1=\beta_1+\beta_1^2/2+\beta_1^3/6+\cdots$ muestra la diferencia con la aproximación $\beta_1$.
 
 ∎
 
@@ -231,7 +231,7 @@ Lo que hace una ficticia es **desplazar el intercepto**: cada trimestre tiene su
 
 **Proposición 2.6** (la trampa de las variables ficticias). Si $X$ contiene la constante y las $m$ ficticias de una variable con $m$ categorías exhaustivas y excluyentes, sus columnas son linealmente dependientes: $\operatorname{rango}(X)<k$, la matriz $X^\top X$ es singular y las ecuaciones normales tienen infinitas soluciones. Sin la constante (o sin una ficticia), el rango es completo.
 
-**Demostración · [Proposición 2.6](https://aaramirez.github.io/mate-econometria/02-modelo-lineal-con-k-variables.html#eco02-ficticias).** En cada fila exactamente una ficticia vale $1$ y las demás $0$, de modo que $D_1+\cdots+D_m=\mathbf 1$, la columna de unos. Entonces $\mathbf 1-D_1-\cdots-D_m=0$ es una combinación lineal no trivial de las columnas, y $\operatorname{rango}(X)\le k-1$. Si $X^\top Xc=0$ entonces $c^\top X^\top Xc=\|Xc\|^2=0$, luego $Xc=0$ y el núcleo de $X^\top X$ es el de $X$: no vacío, de modo que $X^\top X$ no es invertible. Si $\hat\beta$ resuelve las ecuaciones normales, también $\hat\beta+\lambda c$ con $Xc=0$ para cualquier $\lambda$, y todas dan el mismo ajuste $X\hat\beta$. Quitando una columna, el rango se recupera si las restantes son independientes, que es el caso con la constante y $m-1$ ficticias. $\blacksquare$
+**Demostración · [Proposición 2.6](https://aaramirez.github.io/mate-econometria/02-modelo-lineal-con-k-variables.html#eco02-ficticias).** En cada fila exactamente una ficticia vale $1$ y las demás $0$, de modo que $D_1+\cdots+D_m=\mathbf 1$, la columna de unos. Entonces $\mathbf 1-D_1-\cdots-D_m=0$ es una combinación lineal no trivial de las columnas, y $\operatorname{rango}(X)\le k-1$. Si $X^\top Xc=0$ entonces $c^\top X^\top Xc=\|Xc\|^2=0$, luego $Xc=0$ y el núcleo de $X^\top X$ es el de $X$: no vacío, de modo que $X^\top X$ no es invertible. Si $\hat\beta$ resuelve las ecuaciones normales, también $\hat\beta+\lambda c$ con $Xc=0$ para cualquier $\lambda$, y todas dan el mismo ajuste $X\hat\beta$. Quitando una columna, el rango se recupera si las restantes son independientes, que es el caso con la constante y $m-1$ ficticias.
 
 ∎
 

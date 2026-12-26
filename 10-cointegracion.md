@@ -67,7 +67,7 @@ Es la idea de la correa: cada serie lleva su propio paseo, pero el paseo es **co
 
 **Proposición 10.3** (unicidad del vector de cointegración (dos variables)). Si $x_t\sim I(1)$ y $y_t-\beta x_t\sim I(0)$, entonces para cualquier $\beta'\ne\beta$ la combinación $y_t-\beta'x_t$ **no** es estacionaria. El vector de cointegración es único salvo un factor de escala.
 
-**Demostración · [Proposición 10.3](https://aaramirez.github.io/mate-econometria/10-cointegracion.html#eco10-unico).** Suponga que $y_t-\beta x_t=z_t$ e $y_t-\beta'x_t=z_t'$ son las dos estacionarias. Restando, $(\beta'-\beta)\,x_t=z_t-z_t'$. El lado derecho es estacionario, pues es diferencia de dos estacionarias. El lado izquierdo es $(\beta'-\beta)\,x_t$, y $x_t$ es I(1), no estacionario: un múltiplo no nulo de una serie no estacionaria no es estacionario. Esto es una contradicción, a menos que $\beta'-\beta=0$. $\blacksquare$
+**Demostración · [Proposición 10.3](https://aaramirez.github.io/mate-econometria/10-cointegracion.html#eco10-unico).** Suponga que $y_t-\beta x_t=z_t$ e $y_t-\beta'x_t=z_t'$ son las dos estacionarias. Restando, $(\beta'-\beta)\,x_t=z_t-z_t'$. El lado derecho es estacionario, pues es diferencia de dos estacionarias. El lado izquierdo es $(\beta'-\beta)\,x_t$, y $x_t$ es I(1), no estacionario: un múltiplo no nulo de una serie no estacionaria no es estacionario. Esto es una contradicción, a menos que $\beta'-\beta=0$.
 
 ∎
 
@@ -159,7 +159,7 @@ $$
 \Delta z_t=(\alpha_y-\beta\alpha_x)\,z_{t-1}+w_t,\qquad w_t=\varepsilon_{y,t}-\beta\varepsilon_{x,t},
 $$
 
-es decir, $z_t=\rho\,z_{t-1}+w_t$ con $\rho=1+(\alpha_y-\beta\alpha_x)$. El error $w_t$ es estacionario (combinación de dos estacionarios). Si $|\rho|<1$, esto es, si $-2<\alpha_y-\beta\alpha_x<0$, se despeja $z_t=\sum_{j\ge0}\rho^j\,w_{t-j}$, una suma con pesos que decrecen geométricamente de un proceso estacionario: $z_t$ es estacionario. Entonces $z_t$ es I(0). Como $x_t$ e $y_t$ son I(1) por hipótesis, $y_t-\beta x_t=z_t$ es I(0): están cointegradas. $\blacksquare$
+es decir, $z_t=\rho\,z_{t-1}+w_t$ con $\rho=1+(\alpha_y-\beta\alpha_x)$. El error $w_t$ es estacionario (combinación de dos estacionarios). Si $|\rho|<1$, esto es, si $-2<\alpha_y-\beta\alpha_x<0$, se despeja $z_t=\sum_{j\ge0}\rho^j\,w_{t-j}$, una suma con pesos que decrecen geométricamente de un proceso estacionario: $z_t$ es estacionario. Entonces $z_t$ es I(0). Como $x_t$ e $y_t$ son I(1) por hipótesis, $y_t-\beta x_t=z_t$ es I(0): están cointegradas.
 
 ∎
 
@@ -197,7 +197,7 @@ $$
 
 El efecto de **impacto** es $y_0=b_0d$ y el de **largo plazo** es $\lim_t y_t=\beta d$, que no depende ni de $b_0$ ni de $\lambda$.
 
-**Demostración · [Proposición 10.7](https://aaramirez.github.io/mate-econometria/10-cointegracion.html#eco10-largo).** Sea $w_t=y_t-\beta x_t$ la distancia. En $t=0$, $\Delta y_0=b_0d-\lambda w_{-1}=b_0d$, porque $w_{-1}=0$; entonces $y_0=b_0d$ y $w_0=y_0-\beta d=(b_0-\beta)d$. Para $t\ge1$, $\Delta x_t=0$ y $\Delta y_t=-\lambda w_{t-1}$, de modo que $w_t=w_{t-1}+\Delta y_t-\beta\Delta x_t=(1-\lambda)w_{t-1}$, y por inducción $w_t=(1-\lambda)^t(b_0-\beta)d$. Como $x_t=d$ para $t\ge0$, $y_t=\beta d+w_t$, que es [(10.3)](https://aaramirez.github.io/mate-econometria/10-cointegracion.html#eco10-trayectoria). Con $0<\lambda<1$, $(1-\lambda)^t\to0$ y $y_t\to\beta d$. $\blacksquare$
+**Demostración · [Proposición 10.7](https://aaramirez.github.io/mate-econometria/10-cointegracion.html#eco10-largo).** Sea $w_t=y_t-\beta x_t$ la distancia. En $t=0$, $\Delta y_0=b_0d-\lambda w_{-1}=b_0d$, porque $w_{-1}=0$; entonces $y_0=b_0d$ y $w_0=y_0-\beta d=(b_0-\beta)d$. Para $t\ge1$, $\Delta x_t=0$ y $\Delta y_t=-\lambda w_{t-1}$, de modo que $w_t=w_{t-1}+\Delta y_t-\beta\Delta x_t=(1-\lambda)w_{t-1}$, y por inducción $w_t=(1-\lambda)^t(b_0-\beta)d$. Como $x_t=d$ para $t\ge0$, $y_t=\beta d+w_t$, que es [(10.3)](https://aaramirez.github.io/mate-econometria/10-cointegracion.html#eco10-trayectoria). Con $0<\lambda<1$, $(1-\lambda)^t\to0$ y $y_t\to\beta d$.
 
 ∎
 

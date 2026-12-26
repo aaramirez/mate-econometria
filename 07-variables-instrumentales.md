@@ -41,7 +41,7 @@ Se usan la ley de los grandes números y el límite en probabilidad ([Probabilid
 
 **Teorema 7.1** (inconsistencia de MCO). Si $\operatorname{E}[x_iu_i]=q$, entonces $\operatorname{plim}\hat\beta_{MCO}=\beta+Q^{-1}q$. En regresión simple con constante, la pendiente converge a $\beta+\operatorname{Cov}(x,u)/\operatorname{Var}(x)$. Si $q=0$, MCO es consistente; si $q\ne0$, no lo es, por grande que sea $n$.
 
-**Demostración · [Teorema 7.1](https://aaramirez.github.io/mate-econometria/07-variables-instrumentales.html#eco07-incons).** Se sustituye $y=X\beta+u$ en $\hat\beta=(X^\top X)^{-1}X^\top y$ y queda $\hat\beta-\beta=\bigl(\tfrac1nX^\top X\bigr)^{-1}\tfrac1nX^\top u$. Por la ley de los grandes números, $\frac1nX^\top X\to Q$ y $\frac1nX^\top u\to q$ en probabilidad. La inversa de matrices es continua en las matrices invertibles, y el producto de límites en probabilidad es el límite del producto (teorema de Slutsky), de modo que $\hat\beta-\beta\to Q^{-1}q$. En regresión simple con constante, $Q$ se reduce a $\operatorname{Var}(x)$ y $q$ a $\operatorname{Cov}(x,u)$ una vez centrados los datos. $\blacksquare$
+**Demostración · [Teorema 7.1](https://aaramirez.github.io/mate-econometria/07-variables-instrumentales.html#eco07-incons).** Se sustituye $y=X\beta+u$ en $\hat\beta=(X^\top X)^{-1}X^\top y$ y queda $\hat\beta-\beta=\bigl(\tfrac1nX^\top X\bigr)^{-1}\tfrac1nX^\top u$. Por la ley de los grandes números, $\frac1nX^\top X\to Q$ y $\frac1nX^\top u\to q$ en probabilidad. La inversa de matrices es continua en las matrices invertibles, y el producto de límites en probabilidad es el límite del producto (teorema de Slutsky), de modo que $\hat\beta-\beta\to Q^{-1}q$. En regresión simple con constante, $Q$ se reduce a $\operatorname{Var}(x)$ y $q$ a $\operatorname{Cov}(x,u)$ una vez centrados los datos.
 
 ∎
 
@@ -55,7 +55,7 @@ $$
 \operatorname{plim}\hat\beta=\beta\,\frac{\sigma_*^2}{\sigma_*^2+\sigma_e^2}=\lambda\beta,\qquad 0<\lambda\le1 .\tag{7.1}
 $$
 
-**Demostración · [Proposición 7.2](https://aaramirez.github.io/mate-econometria/07-variables-instrumentales.html#eco07-atenua).** Como $x^{*}=x-e$, el modelo en términos de lo observado es $y=\beta x+(u-\beta e)$: el error es $v=u-\beta e$. Entonces $\operatorname{Cov}(x,v)=\operatorname{Cov}(x^{*}+e,\,u-\beta e)=-\beta\sigma_e^2$, porque $x^{*}$ y $u$ son independientes de $e$ y de $u$, y $\operatorname{Var}(x)=\sigma_*^2+\sigma_e^2$. Por el teorema [Teorema 7.1](https://aaramirez.github.io/mate-econometria/07-variables-instrumentales.html#eco07-incons), $\operatorname{plim}\hat\beta=\beta-\beta\sigma_e^2/(\sigma_*^2+\sigma_e^2)=\beta\sigma_*^2/(\sigma_*^2+\sigma_e^2)$. $\blacksquare$
+**Demostración · [Proposición 7.2](https://aaramirez.github.io/mate-econometria/07-variables-instrumentales.html#eco07-atenua).** Como $x^{*}=x-e$, el modelo en términos de lo observado es $y=\beta x+(u-\beta e)$: el error es $v=u-\beta e$. Entonces $\operatorname{Cov}(x,v)=\operatorname{Cov}(x^{*}+e,\,u-\beta e)=-\beta\sigma_e^2$, porque $x^{*}$ y $u$ son independientes de $e$ y de $u$, y $\operatorname{Var}(x)=\sigma_*^2+\sigma_e^2$. Por el teorema [Teorema 7.1](https://aaramirez.github.io/mate-econometria/07-variables-instrumentales.html#eco07-incons), $\operatorname{plim}\hat\beta=\beta-\beta\sigma_e^2/(\sigma_*^2+\sigma_e^2)=\beta\sigma_*^2/(\sigma_*^2+\sigma_e^2)$.
 
 ∎
 
@@ -103,7 +103,7 @@ Si hay tantos instrumentos como regresores ($m=k$), la condición de momentos $\
 
 **Teorema 7.5** (consistencia de VI). Si $\operatorname{E}[z_iu_i]=0$ y $\operatorname{E}[z_ix_i^\top]=\Sigma_{zx}$ es invertible, $\hat\beta_{VI}$ es consistente. Si además $\operatorname{Var}(u\mid z)=\sigma^2$, su varianza asintótica se estima con $\hat\sigma^2(Z^\top X)^{-1}Z^\top Z(X^\top Z)^{-1}$, con $\hat\sigma^2=\frac1{n-k}\sum(y_i-x_i^\top\hat\beta_{VI})^2$.
 
-**Demostración · [Teorema 7.5](https://aaramirez.github.io/mate-econometria/07-variables-instrumentales.html#eco07-vi-cons).** Con $y=X\beta+u$, $\hat\beta_{VI}-\beta=(Z^\top X)^{-1}Z^\top u=\bigl(\tfrac1nZ^\top X\bigr)^{-1}\tfrac1nZ^\top u$. Por la ley de los grandes números, $\frac1nZ^\top X\to\Sigma_{zx}$ y $\frac1nZ^\top u\to\operatorname{E}[z_iu_i]=0$. Como $\Sigma_{zx}$ es invertible, el límite del producto es $\Sigma_{zx}^{-1}\cdot0=0$. Para la varianza, $\hat\beta_{VI}-\beta=(Z^\top X)^{-1}Z^\top u$ tiene covarianza $\sigma^2(Z^\top X)^{-1}Z^\top Z(X^\top Z)^{-1}$ si $\operatorname{Var}(u)=\sigma^2I$. $\blacksquare$
+**Demostración · [Teorema 7.5](https://aaramirez.github.io/mate-econometria/07-variables-instrumentales.html#eco07-vi-cons).** Con $y=X\beta+u$, $\hat\beta_{VI}-\beta=(Z^\top X)^{-1}Z^\top u=\bigl(\tfrac1nZ^\top X\bigr)^{-1}\tfrac1nZ^\top u$. Por la ley de los grandes números, $\frac1nZ^\top X\to\Sigma_{zx}$ y $\frac1nZ^\top u\to\operatorname{E}[z_iu_i]=0$. Como $\Sigma_{zx}$ es invertible, el límite del producto es $\Sigma_{zx}^{-1}\cdot0=0$. Para la varianza, $\hat\beta_{VI}-\beta=(Z^\top X)^{-1}Z^\top u$ tiene covarianza $\sigma^2(Z^\top X)^{-1}Z^\top Z(X^\top Z)^{-1}$ si $\operatorname{Var}(u)=\sigma^2I$.
 
 ∎
 
@@ -115,7 +115,7 @@ Cuando hay **más instrumentos que regresores** ($m>k$), $Z^\top X$ no es cuadra
 
 **Proposición 7.7** (MC2E es VI con los ajustados como instrumento). $\hat\beta_{MC2E}=(\hat X^\top X)^{-1}\hat X^\top y=(\hat X^\top\hat X)^{-1}\hat X^\top y$. Es decir: MC2E es el estimador VI que usa $\hat X$ como instrumento, y es la regresión de $y$ sobre $\hat X$. Si $m=k$, coincide con $\hat\beta_{VI}$.
 
-**Demostración · [Proposición 7.7](https://aaramirez.github.io/mate-econometria/07-variables-instrumentales.html#eco07-equiv).** $P_Z$ es simétrica e idempotente, así que $\hat X^\top X=X^\top P_ZX$ y $\hat X^\top\hat X=X^\top P_Z^\top P_ZX=X^\top P_ZX$. Por tanto, $(X^\top P_ZX)^{-1}X^\top P_Zy=(\hat X^\top X)^{-1}\hat X^\top y=(\hat X^\top\hat X)^{-1}\hat X^\top y$. Si $m=k$ y $Z^\top X$ es invertible, $X^\top P_ZX=X^\top Z(Z^\top Z)^{-1}Z^\top X$ se factoriza como producto de tres matrices cuadradas invertibles, y $(X^\top P_ZX)^{-1}X^\top P_Zy=(Z^\top X)^{-1}Z^\top Z\,(X^\top Z)^{-1}X^\top Z(Z^\top Z)^{-1}Z^\top y=(Z^\top X)^{-1}Z^\top y$. $\blacksquare$
+**Demostración · [Proposición 7.7](https://aaramirez.github.io/mate-econometria/07-variables-instrumentales.html#eco07-equiv).** $P_Z$ es simétrica e idempotente, así que $\hat X^\top X=X^\top P_ZX$ y $\hat X^\top\hat X=X^\top P_Z^\top P_ZX=X^\top P_ZX$. Por tanto, $(X^\top P_ZX)^{-1}X^\top P_Zy=(\hat X^\top X)^{-1}\hat X^\top y=(\hat X^\top\hat X)^{-1}\hat X^\top y$. Si $m=k$ y $Z^\top X$ es invertible, $X^\top P_ZX=X^\top Z(Z^\top Z)^{-1}Z^\top X$ se factoriza como producto de tres matrices cuadradas invertibles, y $(X^\top P_ZX)^{-1}X^\top P_Zy=(Z^\top X)^{-1}Z^\top Z\,(X^\top Z)^{-1}X^\top Z(Z^\top Z)^{-1}Z^\top y=(Z^\top X)^{-1}Z^\top y$.
 
 ∎
 
@@ -258,7 +258,7 @@ Si el regresor resultara exógeno, MCO sería preferible: es más preciso. ¿Có
 
 **Lema 7.9** (varianza de la diferencia). Sea $\hat\beta_0$ un estimador eficiente bajo $H_0$ y $\hat\beta_1$ otro consistente bajo $H_0$ y bajo la alternativa. Bajo $H_0$, $\operatorname{Cov}(\hat\beta_0,\hat\beta_1)=\operatorname{Var}(\hat\beta_0)$ y por tanto $\operatorname{Var}(\hat\beta_1-\hat\beta_0)=\operatorname{Var}(\hat\beta_1)-\operatorname{Var}(\hat\beta_0)$.
 
-**Demostración · [Lema 7.9](https://aaramirez.github.io/mate-econometria/07-variables-instrumentales.html#eco07-hausman).** Sea $q=\hat\beta_1-\hat\beta_0$ y, para un escalar $a$, $\hat\beta_a=\hat\beta_0+aq$, que también es consistente bajo $H_0$. Su varianza es $\operatorname{Var}(\hat\beta_0)+2a\operatorname{Cov}(\hat\beta_0,q)+a^2\operatorname{Var}(q)$. Como $\hat\beta_0$ es eficiente, $a=0$ la minimiza; la derivada en $a=0$ debe anularse, y es $2\operatorname{Cov}(\hat\beta_0,q)$. Entonces $\operatorname{Cov}(\hat\beta_0,q)=0$, es decir $\operatorname{Cov}(\hat\beta_0,\hat\beta_1)=\operatorname{Var}(\hat\beta_0)$. Luego $\operatorname{Var}(q)=\operatorname{Var}(\hat\beta_1)+\operatorname{Var}(\hat\beta_0)-2\operatorname{Cov}(\hat\beta_0,\hat\beta_1)=\operatorname{Var}(\hat\beta_1)-\operatorname{Var}(\hat\beta_0)$. $\blacksquare$
+**Demostración · [Lema 7.9](https://aaramirez.github.io/mate-econometria/07-variables-instrumentales.html#eco07-hausman).** Sea $q=\hat\beta_1-\hat\beta_0$ y, para un escalar $a$, $\hat\beta_a=\hat\beta_0+aq$, que también es consistente bajo $H_0$. Su varianza es $\operatorname{Var}(\hat\beta_0)+2a\operatorname{Cov}(\hat\beta_0,q)+a^2\operatorname{Var}(q)$. Como $\hat\beta_0$ es eficiente, $a=0$ la minimiza; la derivada en $a=0$ debe anularse, y es $2\operatorname{Cov}(\hat\beta_0,q)$. Entonces $\operatorname{Cov}(\hat\beta_0,q)=0$, es decir $\operatorname{Cov}(\hat\beta_0,\hat\beta_1)=\operatorname{Var}(\hat\beta_0)$. Luego $\operatorname{Var}(q)=\operatorname{Var}(\hat\beta_1)+\operatorname{Var}(\hat\beta_0)-2\operatorname{Cov}(\hat\beta_0,\hat\beta_1)=\operatorname{Var}(\hat\beta_1)-\operatorname{Var}(\hat\beta_0)$.
 
 ∎
 
@@ -320,7 +320,7 @@ $$
 
 **Proposición 7.10** (VI, MC2E y MCO son casos del MGM). (a) Si $m=k$ y $Z^\top X$ es invertible, cualquier $W$ da $\hat\beta_{VI}$. (b) Con $W=(\frac1nZ^\top Z)^{-1}$, $\hat\beta_{MGM}=\hat\beta_{MC2E}$. (c) Con $Z=X$, es MCO.
 
-**Demostración · [Proposición 7.10](https://aaramirez.github.io/mate-econometria/07-variables-instrumentales.html#eco07-mgm-casos).** (a) $g_n(\beta)=0$ tiene la solución $\beta=(Z^\top X)^{-1}Z^\top y$, y ahí el criterio vale cero, su mínimo, para cualquier $W$ definida positiva; esa solución es única porque $Z^\top X$ es invertible. (b) El criterio es $\frac1n(y-X\beta)^\top Z(Z^\top Z)^{-1}Z^\top(y-X\beta)=\frac1n(y-X\beta)^\top P_Z(y-X\beta)$. Se deriva respecto de $\beta$ y se iguala a cero: $X^\top P_Z(y-X\beta)=0$, es decir $\beta=(X^\top P_ZX)^{-1}X^\top P_Zy$. (c) Con $Z=X$, $P_Z=P_X$ y la condición del caso (b) se reduce a $X^\top(y-X\beta)=0$, las ecuaciones normales. $\blacksquare$
+**Demostración · [Proposición 7.10](https://aaramirez.github.io/mate-econometria/07-variables-instrumentales.html#eco07-mgm-casos).** (a) $g_n(\beta)=0$ tiene la solución $\beta=(Z^\top X)^{-1}Z^\top y$, y ahí el criterio vale cero, su mínimo, para cualquier $W$ definida positiva; esa solución es única porque $Z^\top X$ es invertible. (b) El criterio es $\frac1n(y-X\beta)^\top Z(Z^\top Z)^{-1}Z^\top(y-X\beta)=\frac1n(y-X\beta)^\top P_Z(y-X\beta)$. Se deriva respecto de $\beta$ y se iguala a cero: $X^\top P_Z(y-X\beta)=0$, es decir $\beta=(X^\top P_ZX)^{-1}X^\top P_Zy$. (c) Con $Z=X$, $P_Z=P_X$ y la condición del caso (b) se reduce a $X^\top(y-X\beta)=0$, las ecuaciones normales.
 
 ∎
 

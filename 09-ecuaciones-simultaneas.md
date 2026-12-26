@@ -37,7 +37,7 @@ $$
 \operatorname{plim}\hat\beta_d^{\,\text{MCO}}=\beta_d+\frac{\sigma_u^2\,(\beta_s-\beta_d)}{\delta^2\sigma_L^2+\sigma_u^2+\sigma_v^2}.\tag{9.2}
 $$
 
-**Demostración · [Proposición 9.1](https://aaramirez.github.io/mate-econometria/09-ecuaciones-simultaneas.html#eco09-sesgo).** Se iguala la demanda con la oferta: $\beta_dp+u=\beta_sp+\delta L+v$ (las constantes se omiten, trabajando con variables centradas). Despejando, $p=\dfrac{\delta L+v-u}{\beta_d-\beta_s}$. MCO converge a $\beta_d+\operatorname{Cov}(p,u)/\operatorname{Var}(p)$, porque $q=\beta_dp+u$ y $\hat\beta=\operatorname{Cov}(p,q)/\operatorname{Var}(p)$. Como $L$, $u$ y $v$ son independientes, $\operatorname{Cov}(p,u)=\dfrac{-\sigma_u^2}{\beta_d-\beta_s}=\dfrac{\sigma_u^2}{\beta_s-\beta_d}$ y $\operatorname{Var}(p)=\dfrac{\delta^2\sigma_L^2+\sigma_v^2+\sigma_u^2}{(\beta_d-\beta_s)^2}$. Al dividir, $\operatorname{Cov}(p,u)/\operatorname{Var}(p)=\dfrac{\sigma_u^2(\beta_s-\beta_d)}{\delta^2\sigma_L^2+\sigma_u^2+\sigma_v^2}$. $\blacksquare$
+**Demostración · [Proposición 9.1](https://aaramirez.github.io/mate-econometria/09-ecuaciones-simultaneas.html#eco09-sesgo).** Se iguala la demanda con la oferta: $\beta_dp+u=\beta_sp+\delta L+v$ (las constantes se omiten, trabajando con variables centradas). Despejando, $p=\dfrac{\delta L+v-u}{\beta_d-\beta_s}$. MCO converge a $\beta_d+\operatorname{Cov}(p,u)/\operatorname{Var}(p)$, porque $q=\beta_dp+u$ y $\hat\beta=\operatorname{Cov}(p,q)/\operatorname{Var}(p)$. Como $L$, $u$ y $v$ son independientes, $\operatorname{Cov}(p,u)=\dfrac{-\sigma_u^2}{\beta_d-\beta_s}=\dfrac{\sigma_u^2}{\beta_s-\beta_d}$ y $\operatorname{Var}(p)=\dfrac{\delta^2\sigma_L^2+\sigma_v^2+\sigma_u^2}{(\beta_d-\beta_s)^2}$. Al dividir, $\operatorname{Cov}(p,u)/\operatorname{Var}(p)=\dfrac{\sigma_u^2(\beta_s-\beta_d)}{\delta^2\sigma_L^2+\sigma_u^2+\sigma_v^2}$.
 
 ∎
 
@@ -81,7 +81,7 @@ $$
 
 con $\operatorname{Var}(v_t)=B^{-1}\Sigma B^{-\top}$ y $v_t$ no correlacionado con $x_t$.
 
-**Demostración · [Proposición 9.3](https://aaramirez.github.io/mate-econometria/09-ecuaciones-simultaneas.html#eco09-reducida).** Se despeja $y_t$ premultiplicando [(9.3)](https://aaramirez.github.io/mate-econometria/09-ecuaciones-simultaneas.html#eco09-estruct) por $B^{-1}$: $y_t=-B^{-1}\Gamma x_t+B^{-1}u_t$. El error $v_t=B^{-1}u_t$ es combinación lineal de $u_t$, así que tiene media cero, no se correlaciona con $x_t$ y su varianza es $B^{-1}\Sigma(B^{-1})^\top$. $\blacksquare$
+**Demostración · [Proposición 9.3](https://aaramirez.github.io/mate-econometria/09-ecuaciones-simultaneas.html#eco09-reducida).** Se despeja $y_t$ premultiplicando [(9.3)](https://aaramirez.github.io/mate-econometria/09-ecuaciones-simultaneas.html#eco09-estruct) por $B^{-1}$: $y_t=-B^{-1}\Gamma x_t+B^{-1}u_t$. El error $v_t=B^{-1}u_t$ es combinación lineal de $u_t$, así que tiene media cero, no se correlaciona con $x_t$ y su varianza es $B^{-1}\Sigma(B^{-1})^\top$.
 
 ∎
 
@@ -106,7 +106,7 @@ Dos economistas ven los mismos datos y escriben estructuras distintas con la mis
 
 **Proposición 9.4** (estructuras observacionalmente equivalentes). Sea $F$ cualquier matriz $G\times G$ invertible. El sistema $FB\,y_t+F\Gamma\,x_t=Fu_t$ tiene la misma forma reducida que [(9.3)](https://aaramirez.github.io/mate-econometria/09-ecuaciones-simultaneas.html#eco09-estruct): $-(FB)^{-1}F\Gamma=-B^{-1}\Gamma=\Pi$.
 
-**Demostración · [Proposición 9.4](https://aaramirez.github.io/mate-econometria/09-ecuaciones-simultaneas.html#eco09-equivalentes).** $(FB)^{-1}=B^{-1}F^{-1}$, así que $-(FB)^{-1}F\Gamma=-B^{-1}F^{-1}F\Gamma=-B^{-1}\Gamma$. El error $Fu_t$ tiene covarianza $F\Sigma F^\top$, otra matriz, pero los datos solo ven $y_t$ y $x_t$ y producen la misma $\Pi$ y la misma $\operatorname{Var}(v_t)$ con otra $\Sigma$ compatible. $\blacksquare$
+**Demostración · [Proposición 9.4](https://aaramirez.github.io/mate-econometria/09-ecuaciones-simultaneas.html#eco09-equivalentes).** $(FB)^{-1}=B^{-1}F^{-1}$, así que $-(FB)^{-1}F\Gamma=-B^{-1}F^{-1}F\Gamma=-B^{-1}\Gamma$. El error $Fu_t$ tiene covarianza $F\Sigma F^\top$, otra matriz, pero los datos solo ven $y_t$ y $x_t$ y producen la misma $\Pi$ y la misma $\operatorname{Var}(v_t)$ con otra $\Sigma$ compatible.
 
 ∎
 
@@ -130,7 +130,7 @@ La primera fila de $A_E$ es cero (la ecuación 1 las excluye), así que $f^\top 
 
 ($\Leftarrow$) Si $\operatorname{rango}(A_1^*)=G-1$, sus $G-1$ filas son linealmente independientes y $\tilde f^\top A_1^*=0$ solo tiene la solución $\tilde f=0$. Entonces la fila admisible es $f_1\cdot(\text{fila 1 de }A)$, y la normalización fija $f_1=1$: la ecuación es la original, única. Está identificada.
 
-($\Rightarrow$) Si $\operatorname{rango}(A_1^*)<G-1$, las filas de $A_1^*$ son linealmente dependientes y existe $\tilde f\ne0$ con $\tilde f^\top A_1^*=0$. Con $f_1=1$, $f^\top A$ es una ecuación distinta de la 1 (mezcla de las otras con la 1), que respeta las mismas exclusiones y es compatible con $\Pi$. Si su coeficiente en la variable normalizada no valiera 1, se reescala. Hay entonces dos ecuaciones admisibles con los mismos datos: no está identificada. $\blacksquare$
+($\Rightarrow$) Si $\operatorname{rango}(A_1^*)<G-1$, las filas de $A_1^*$ son linealmente dependientes y existe $\tilde f\ne0$ con $\tilde f^\top A_1^*=0$. Con $f_1=1$, $f^\top A$ es una ecuación distinta de la 1 (mezcla de las otras con la 1), que respeta las mismas exclusiones y es compatible con $\Pi$. Si su coeficiente en la variable normalizada no valiera 1, se reescala. Hay entonces dos ecuaciones admisibles con los mismos datos: no está identificada.
 
 ∎
 
@@ -138,7 +138,7 @@ El rango es un cálculo con los coeficientes verdaderos, que no se conocen. En l
 
 **Corolario 9.7** (condición de orden). Si la ecuación 1 está identificada, entonces $m\ge G-1$: debe excluir al menos $G-1$ variables. Equivalentemente, $K-K_1\ge G_1-1$: las exógenas excluidas deben ser al menos tantas como las endógenas incluidas del lado derecho.
 
-**Demostración · [Corolario 9.7](https://aaramirez.github.io/mate-econometria/09-ecuaciones-simultaneas.html#eco09-orden).** $A_1^*$ tiene $G-1$ filas y $m$ columnas, y su rango es a lo sumo $\min(G-1,m)$. Para que sea $G-1$ (teorema [Teorema 9.6](https://aaramirez.github.io/mate-econometria/09-ecuaciones-simultaneas.html#eco09-rango)) hace falta $m\ge G-1$. Como $m=(G-G_1)+(K-K_1)$, la desigualdad equivale a $K-K_1\ge G_1-1$. $\blacksquare$
+**Demostración · [Corolario 9.7](https://aaramirez.github.io/mate-econometria/09-ecuaciones-simultaneas.html#eco09-orden).** $A_1^*$ tiene $G-1$ filas y $m$ columnas, y su rango es a lo sumo $\min(G-1,m)$. Para que sea $G-1$ (teorema [Teorema 9.6](https://aaramirez.github.io/mate-econometria/09-ecuaciones-simultaneas.html#eco09-rango)) hace falta $m\ge G-1$. Como $m=(G-G_1)+(K-K_1)$, la desigualdad equivale a $K-K_1\ge G_1-1$.
 
 ∎
 
@@ -172,7 +172,7 @@ El nombre «indirecto» sugiere un método aparte, pero es uno que ya se conoce.
 
 **Proposición 9.8** (MCI es VI cuando la ecuación es exacta). Sea la ecuación $y_1=\beta\,y_2+x_1^\top\gamma+u$ con una endógena a la derecha, exactamente identificada por una exógena excluida $z$ (la que está en el sistema, pero no en esta ecuación). El estimador de MCI de $\beta$ es el de variables instrumentales con $z$ como instrumento de $y_2$.
 
-**Demostración · [Proposición 9.8](https://aaramirez.github.io/mate-econometria/09-ecuaciones-simultaneas.html#eco09-mci-vi).** Sean $\tilde y_1$, $\tilde y_2$ y $\tilde z$ los residuos de regresar cada una sobre las exógenas incluidas $x_1$ (Frisch-Waugh-Lovell, [cap. 2](https://aaramirez.github.io/mate-econometria/02-modelo-lineal-con-k-variables.html)). Como la ecuación es exacta, las exógenas del sistema son $x_1$ y $z$ (hay una sola excluida) y la forma reducida de cada endógena es una regresión sobre $[x_1\ z]$. Por Frisch-Waugh-Lovell, el coeficiente de $z$ vale $\hat\pi_{1}=\tilde z^\top\tilde y_1/\tilde z^\top\tilde z$ en la de $y_1$ y $\hat\pi_{2}=\tilde z^\top\tilde y_2/\tilde z^\top\tilde z$ en la de $y_2$. El cociente es $\hat\pi_1/\hat\pi_2=\tilde z^\top\tilde y_1/\tilde z^\top\tilde y_2$. El estimador de VI con instrumento $z$ es $\hat\beta_{VI}=(\tilde z^\top\tilde y_2)^{-1}\tilde z^\top\tilde y_1$ (cap. 7) y se obtiene del mismo cociente. $\blacksquare$
+**Demostración · [Proposición 9.8](https://aaramirez.github.io/mate-econometria/09-ecuaciones-simultaneas.html#eco09-mci-vi).** Sean $\tilde y_1$, $\tilde y_2$ y $\tilde z$ los residuos de regresar cada una sobre las exógenas incluidas $x_1$ (Frisch-Waugh-Lovell, [cap. 2](https://aaramirez.github.io/mate-econometria/02-modelo-lineal-con-k-variables.html)). Como la ecuación es exacta, las exógenas del sistema son $x_1$ y $z$ (hay una sola excluida) y la forma reducida de cada endógena es una regresión sobre $[x_1\ z]$. Por Frisch-Waugh-Lovell, el coeficiente de $z$ vale $\hat\pi_{1}=\tilde z^\top\tilde y_1/\tilde z^\top\tilde z$ en la de $y_1$ y $\hat\pi_{2}=\tilde z^\top\tilde y_2/\tilde z^\top\tilde z$ en la de $y_2$. El cociente es $\hat\pi_1/\hat\pi_2=\tilde z^\top\tilde y_1/\tilde z^\top\tilde y_2$. El estimador de VI con instrumento $z$ es $\hat\beta_{VI}=(\tilde z^\top\tilde y_2)^{-1}\tilde z^\top\tilde y_1$ (cap. 7) y se obtiene del mismo cociente.
 
 ∎
 
@@ -205,7 +205,7 @@ $$
 \hat\beta_{MC2E}=\sum_{k=1}^rw_k\,r_k,\qquad w_k=\frac{\hat\pi_{2k}^{\,2}\,s_k}{\sum_j\hat\pi_{2j}^{\,2}\,s_j}.\tag{9.5}
 $$
 
-**Demostración · [Proposición 9.9](https://aaramirez.github.io/mate-econometria/09-ecuaciones-simultaneas.html#eco09-promedio).** Con tildes se indican los residuos de regresar sobre $x_1$. Por Frisch-Waugh-Lovell, la primera etapa produce $\tilde y_2^{\,\text{aj}}=\sum_k\hat\pi_{2k}\tilde z_k$ y $\hat\beta_{MC2E}=\dfrac{(\tilde y_2^{\text{aj}})^\top\tilde y_1}{(\tilde y_2^{\text{aj}})^\top\tilde y_2}$. Por ortogonalidad, $\tilde z_k^\top\tilde y_1=\hat\pi_{1k}s_k$ y $\tilde z_k^\top\tilde y_2=\hat\pi_{2k}s_k$. Entonces el numerador es $\sum_k\hat\pi_{2k}\hat\pi_{1k}s_k$ y el denominador $\sum_k\hat\pi_{2k}^2s_k$; como $\hat\pi_{1k}=r_k\hat\pi_{2k}$, el numerador es $\sum_kr_k\hat\pi_{2k}^2s_k$ y queda [(9.5)](https://aaramirez.github.io/mate-econometria/09-ecuaciones-simultaneas.html#eco09-pesos). $\blacksquare$
+**Demostración · [Proposición 9.9](https://aaramirez.github.io/mate-econometria/09-ecuaciones-simultaneas.html#eco09-promedio).** Con tildes se indican los residuos de regresar sobre $x_1$. Por Frisch-Waugh-Lovell, la primera etapa produce $\tilde y_2^{\,\text{aj}}=\sum_k\hat\pi_{2k}\tilde z_k$ y $\hat\beta_{MC2E}=\dfrac{(\tilde y_2^{\text{aj}})^\top\tilde y_1}{(\tilde y_2^{\text{aj}})^\top\tilde y_2}$. Por ortogonalidad, $\tilde z_k^\top\tilde y_1=\hat\pi_{1k}s_k$ y $\tilde z_k^\top\tilde y_2=\hat\pi_{2k}s_k$. Entonces el numerador es $\sum_k\hat\pi_{2k}\hat\pi_{1k}s_k$ y el denominador $\sum_k\hat\pi_{2k}^2s_k$; como $\hat\pi_{1k}=r_k\hat\pi_{2k}$, el numerador es $\sum_kr_k\hat\pi_{2k}^2s_k$ y queda [(9.5)](https://aaramirez.github.io/mate-econometria/09-ecuaciones-simultaneas.html#eco09-pesos).
 
 ∎
 
@@ -233,7 +233,7 @@ donde $M_X$ es la matriz aniquiladora de las exógenas del sistema.
 
 **Proposición 9.10** (MCO y MC2E como casos de la familia κ). Con $\kappa=0$ se obtiene MCO y con $\kappa=1$, MC2E.
 
-**Demostración · [Proposición 9.10](https://aaramirez.github.io/mate-econometria/09-ecuaciones-simultaneas.html#eco09-kappa).** Con $\kappa=0$, $I-\kappa M_X=I$ y queda $(Z^\top Z)^{-1}Z^\top y$, MCO. Con $\kappa=1$, $I-M_X=P_X$, la proyección sobre las exógenas, y el estimador es $(Z^\top P_XZ)^{-1}Z^\top P_Xy=(\hat Z^\top Z)^{-1}\hat Z^\top y$ (porque $P_X$ es simétrica e idempotente), que es el de MC2E. $\blacksquare$
+**Demostración · [Proposición 9.10](https://aaramirez.github.io/mate-econometria/09-ecuaciones-simultaneas.html#eco09-kappa).** Con $\kappa=0$, $I-\kappa M_X=I$ y queda $(Z^\top Z)^{-1}Z^\top y$, MCO. Con $\kappa=1$, $I-M_X=P_X$, la proyección sobre las exógenas, y el estimador es $(Z^\top P_XZ)^{-1}Z^\top P_Xy=(\hat Z^\top Z)^{-1}\hat Z^\top y$ (porque $P_X$ es simétrica e idempotente), que es el de MC2E.
 
 ∎
 

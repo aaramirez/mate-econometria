@@ -419,7 +419,7 @@ $$
 E[XY]=b_Xb_YE[U^2]+b_XE[Ue_2]+b_YE[e_1U]+E[e_1e_2].
 $$
 
-Los tres últimos términos son covarianzas entre variables no correlacionadas, es decir, cero, y $E[U^2]=\operatorname{Var}(U)$. Luego $\operatorname{Cov}(X,Y)=b_Xb_Y\operatorname{Var}(U)$. Por el mismo argumento, $\operatorname{Var}(X)=b_X^2\operatorname{Var}(U)+\operatorname{Var}(e_1)$, y la pendiente de la regresión simple de $Y$ sobre $X$ es $\operatorname{Cov}(X,Y)/\operatorname{Var}(X)$. $\blacksquare$
+Los tres últimos términos son covarianzas entre variables no correlacionadas, es decir, cero, y $E[U^2]=\operatorname{Var}(U)$. Luego $\operatorname{Cov}(X,Y)=b_Xb_Y\operatorname{Var}(U)$. Por el mismo argumento, $\operatorname{Var}(X)=b_X^2\operatorname{Var}(U)+\operatorname{Var}(e_1)$, y la pendiente de la regresión simple de $Y$ sobre $X$ es $\operatorname{Cov}(X,Y)/\operatorname{Var}(X)$.
 
 ∎
 
@@ -465,7 +465,7 @@ $$
 b=\frac{\operatorname{Cov}(d-s,\ \sigma d-\delta s)}{\operatorname{Var}(d-s)}.
 $$
 
-El numerador es $\sigma V_d-\delta c-\sigma c+\delta V_s=\sigma(V_d-c)+\delta(V_s-c)$. El denominador es $V_d+V_s-2c=(V_d-c)+(V_s-c)$. Como $V_d>c$ y $V_s>c$, los dos pesos son positivos y suman uno al dividir. $\blacksquare$
+El numerador es $\sigma V_d-\delta c-\sigma c+\delta V_s=\sigma(V_d-c)+\delta(V_s-c)$. El denominador es $V_d+V_s-2c=(V_d-c)+(V_s-c)$. Como $V_d>c$ y $V_s>c$, los dos pesos son positivos y suman uno al dividir.
 
 ∎
 
@@ -493,7 +493,7 @@ $$
 \operatorname{Var}(p)=\frac{V_d+V_s}{D},\quad \operatorname{Cov}(p,q)=\frac{\sigma V_d+\delta V_s}{D},\quad \operatorname{Var}(q)=\frac{\sigma^2V_d+\delta^2V_s}{D}.
 $$
 
-Son tres ecuaciones para cuatro incógnitas. Un ejemplo explícito: con $\delta=-0{,}90$, $\sigma=0{,}60$ y $V_d=V_s=0{,}01$ los tres momentos valen $0{,}008889$, $-0{,}001333$ y $0{,}005200$. Una segunda estructura con $\delta=-0{,}70$, $\sigma=0{,}8727$, $V_d=0{,}00769$ y $V_s=0{,}01430$ da **exactamente** los mismos tres números (se comprueba sustituyendo). La primera tiene una demanda más elástica y una oferta más rígida; la segunda, al revés; los datos no las distinguen. $\blacksquare$
+Son tres ecuaciones para cuatro incógnitas. Un ejemplo explícito: con $\delta=-0{,}90$, $\sigma=0{,}60$ y $V_d=V_s=0{,}01$ los tres momentos valen $0{,}008889$, $-0{,}001333$ y $0{,}005200$. Una segunda estructura con $\delta=-0{,}70$, $\sigma=0{,}8727$, $V_d=0{,}00769$ y $V_s=0{,}01430$ da **exactamente** los mismos tres números (se comprueba sustituyendo). La primera tiene una demanda más elástica y una oferta más rígida; la segunda, al revés; los datos no las distinguen.
 
 ∎
 
@@ -692,7 +692,7 @@ En general, si una fracción $\lambda$ ajusta sus expectativas y el resto sigue 
 
 **Proposición 1.8** (el error de la recta vieja). $\text{predicción}-\text{realidad}=\beta\,\lambda\,(m_B-m_A)$.
 
-**Demostración · [Proposición 1.8](https://aaramirez.github.io/mate-econometria/01-naturaleza-de-la-econometria.html#eco01-error-lucas).** La recta vieja es $y=(\alpha-\beta m_A)+\beta\pi$, y con $E\pi=m_B$ predice $\alpha-\beta m_A+\beta m_B=\alpha+\beta(m_B-m_A)$. La realidad es $E[y]=\alpha+\beta(E\pi-\pi^e)=\alpha+\beta\bigl(m_B-(1-\lambda)m_A-\lambda m_B\bigr)=\alpha+\beta(1-\lambda)(m_B-m_A)$. Restando, queda $\beta(m_B-m_A)-\beta(1-\lambda)(m_B-m_A)=\beta\lambda(m_B-m_A)$. $\blacksquare$
+**Demostración · [Proposición 1.8](https://aaramirez.github.io/mate-econometria/01-naturaleza-de-la-econometria.html#eco01-error-lucas).** La recta vieja es $y=(\alpha-\beta m_A)+\beta\pi$, y con $E\pi=m_B$ predice $\alpha-\beta m_A+\beta m_B=\alpha+\beta(m_B-m_A)$. La realidad es $E[y]=\alpha+\beta(E\pi-\pi^e)=\alpha+\beta\bigl(m_B-(1-\lambda)m_A-\lambda m_B\bigr)=\alpha+\beta(1-\lambda)(m_B-m_A)$. Restando, queda $\beta(m_B-m_A)-\beta(1-\lambda)(m_B-m_A)=\beta\lambda(m_B-m_A)$.
 
 ∎
 
@@ -873,7 +873,7 @@ $$
 -\frac{n}{2\sigma^2}+\frac{e^\top e}{2\sigma^4}=0\quad\Longrightarrow\quad\hat\sigma^2_{MV}=\frac{e^\top e}{n}.
 $$
 
-La segunda derivada es negativa en ese punto, así que es un máximo. Como $E[e^\top e]=\sigma^2(n-k)$ ([Modelos lineales](https://aaramirez.github.io/mate-modelos-lineales/04-gauss-markov.html)), $E[\hat\sigma^2_{MV}]=\sigma^2(n-k)/n$: es sesgado hacia abajo, aunque consistente. $\blacksquare$
+La segunda derivada es negativa en ese punto, así que es un máximo. Como $E[e^\top e]=\sigma^2(n-k)$ ([Modelos lineales](https://aaramirez.github.io/mate-modelos-lineales/04-gauss-markov.html)), $E[\hat\sigma^2_{MV}]=\sigma^2(n-k)/n$: es sesgado hacia abajo, aunque consistente.
 
 ∎
 
@@ -889,7 +889,7 @@ $$
 E[\psi(T)^2]=\frac{(\nu+1)^2}{\nu}\cdot\frac{\nu}{(\nu+1)(\nu+3)}=\frac{\nu+1}{\nu+3},
 $$
 
-y la varianza asintótica de MV es $\sigma^2\frac{\nu+3}{\nu+1}\,Q^{-1}$. El cociente de las dos varianzas es $\dfrac{\nu/(\nu-2)}{(\nu+3)/(\nu+1)}=\dfrac{\nu(\nu+1)}{(\nu-2)(\nu+3)}$. $\blacksquare$
+y la varianza asintótica de MV es $\sigma^2\frac{\nu+3}{\nu+1}\,Q^{-1}$. El cociente de las dos varianzas es $\dfrac{\nu/(\nu-2)}{(\nu+3)/(\nu+1)}=\dfrac{\nu(\nu+1)}{(\nu-2)(\nu+3)}$.
 
 ∎
 
@@ -923,7 +923,7 @@ $$
 X_1^\top X_1\hat\beta_1+X_1^\top X_2\hat\beta_2=X_1^\top y,\qquad X_2^\top X_1\hat\beta_1+X_2^\top X_2\hat\beta_2=X_2^\top y.
 $$
 
-De la primera, $\hat\beta_1=(X_1^\top X_1)^{-1}X_1^\top (y-X_2\hat\beta_2)$. Al sustituir en la segunda y agrupar, $X_2^\top \bigl[I-X_1(X_1^\top X_1)^{-1}X_1^\top \bigr](y-X_2\hat\beta_2)=0$, esto es, $X_2^\top M_1(y-X_2\hat\beta_2)=0$, de donde $X_2^\top M_1X_2\hat\beta_2=X_2^\top M_1y$ y sigue la fórmula (la inversa existe porque $X$ tiene rango completo: si $M_1X_2c=0$, entonces $X_2c$ estaría en el espacio de $X_1$ y las columnas de $X$ serían dependientes). Como $M_1$ es simétrica e idempotente, $X_2^\top M_1y=(M_1X_2)^\top (M_1y)$ y $X_2^\top M_1X_2=(M_1X_2)^\top (M_1X_2)$: es la regresión MCO de $M_1y$ sobre $M_1X_2$. Para los residuos, $e=y-X_1\hat\beta_1-X_2\hat\beta_2=M_1y-M_1X_2\hat\beta_2$, que es el residuo de la regresión de $M_1y$ sobre $M_1X_2$. $\blacksquare$
+De la primera, $\hat\beta_1=(X_1^\top X_1)^{-1}X_1^\top (y-X_2\hat\beta_2)$. Al sustituir en la segunda y agrupar, $X_2^\top \bigl[I-X_1(X_1^\top X_1)^{-1}X_1^\top \bigr](y-X_2\hat\beta_2)=0$, esto es, $X_2^\top M_1(y-X_2\hat\beta_2)=0$, de donde $X_2^\top M_1X_2\hat\beta_2=X_2^\top M_1y$ y sigue la fórmula (la inversa existe porque $X$ tiene rango completo: si $M_1X_2c=0$, entonces $X_2c$ estaría en el espacio de $X_1$ y las columnas de $X$ serían dependientes). Como $M_1$ es simétrica e idempotente, $X_2^\top M_1y=(M_1X_2)^\top (M_1y)$ y $X_2^\top M_1X_2=(M_1X_2)^\top (M_1X_2)$: es la regresión MCO de $M_1y$ sobre $M_1X_2$. Para los residuos, $e=y-X_1\hat\beta_1-X_2\hat\beta_2=M_1y-M_1X_2\hat\beta_2$, que es el residuo de la regresión de $M_1y$ sobre $M_1X_2$.
 
 ∎
 
@@ -965,7 +965,7 @@ La **elasticidad** (*elasticity*) del consumo respecto del precio es $\varepsilo
 **Demostración · [Proposición 2.4](https://aaramirez.github.io/mate-econometria/02-modelo-lineal-con-k-variables.html#eco02-elasticidad).** Con $\varepsilon$ fijo, $q=e^{\beta_0+\gamma^\top z+\varepsilon}\,p^{\beta_1}=Ap^{\beta_1}$ con $A$ independiente de $p$. Luego $\partial q/\partial p=\beta_1Ap^{\beta_1-1}$ y
 
 $$
-\varepsilon_{q,p}=\frac{\partial q}{\partial p}\cdot\frac pq=\beta_1Ap^{\beta_1-1}\cdot\frac{p}{Ap^{\beta_1}}=\beta_1.\qquad\blacksquare
+\varepsilon_{q,p}=\frac{\partial q}{\partial p}\cdot\frac pq=\beta_1Ap^{\beta_1-1}\cdot\frac{p}{Ap^{\beta_1}}=\beta_1.
 $$
 
 ∎
@@ -974,7 +974,7 @@ En el semilog, $\ln q=\beta_0+\beta_1p+\cdots$, el coeficiente es una **semielas
 
 **Proposición 2.5** (el efecto exacto en el modelo semilog). En $\ln q=\beta_0+\beta_1p+\cdots$ un aumento de una unidad de $p$ multiplica $q$ por $e^{\beta_1}$: el cambio porcentual exacto es $100(e^{\beta_1}-1)\,\%$, que difiere de $100\beta_1\,\%$ en el término $100(\beta_1^2/2+\cdots)$. Para un cambio $\Delta p$ el factor es $e^{\beta_1\Delta p}$.
 
-**Demostración · [Proposición 2.5](https://aaramirez.github.io/mate-econometria/02-modelo-lineal-con-k-variables.html#eco02-semilog).** La razón entre los consumos antes y después, con todo lo demás fijo, es $q_1/q_0=e^{\beta_0+\beta_1(p+1)+\cdots}/e^{\beta_0+\beta_1p+\cdots}=e^{\beta_1}$, de modo que el cambio relativo es $e^{\beta_1}-1$. El desarrollo $e^{\beta_1}-1=\beta_1+\beta_1^2/2+\beta_1^3/6+\cdots$ muestra la diferencia con la aproximación $\beta_1$. $\blacksquare$
+**Demostración · [Proposición 2.5](https://aaramirez.github.io/mate-econometria/02-modelo-lineal-con-k-variables.html#eco02-semilog).** La razón entre los consumos antes y después, con todo lo demás fijo, es $q_1/q_0=e^{\beta_0+\beta_1(p+1)+\cdots}/e^{\beta_0+\beta_1p+\cdots}=e^{\beta_1}$, de modo que el cambio relativo es $e^{\beta_1}-1$. El desarrollo $e^{\beta_1}-1=\beta_1+\beta_1^2/2+\beta_1^3/6+\cdots$ muestra la diferencia con la aproximación $\beta_1$.
 
 ∎
 
@@ -1024,7 +1024,7 @@ Lo que hace una ficticia es **desplazar el intercepto**: cada trimestre tiene su
 
 **Proposición 2.6** (la trampa de las variables ficticias). Si $X$ contiene la constante y las $m$ ficticias de una variable con $m$ categorías exhaustivas y excluyentes, sus columnas son linealmente dependientes: $\operatorname{rango}(X)<k$, la matriz $X^\top X$ es singular y las ecuaciones normales tienen infinitas soluciones. Sin la constante (o sin una ficticia), el rango es completo.
 
-**Demostración · [Proposición 2.6](https://aaramirez.github.io/mate-econometria/02-modelo-lineal-con-k-variables.html#eco02-ficticias).** En cada fila exactamente una ficticia vale $1$ y las demás $0$, de modo que $D_1+\cdots+D_m=\mathbf 1$, la columna de unos. Entonces $\mathbf 1-D_1-\cdots-D_m=0$ es una combinación lineal no trivial de las columnas, y $\operatorname{rango}(X)\le k-1$. Si $X^\top Xc=0$ entonces $c^\top X^\top Xc=\|Xc\|^2=0$, luego $Xc=0$ y el núcleo de $X^\top X$ es el de $X$: no vacío, de modo que $X^\top X$ no es invertible. Si $\hat\beta$ resuelve las ecuaciones normales, también $\hat\beta+\lambda c$ con $Xc=0$ para cualquier $\lambda$, y todas dan el mismo ajuste $X\hat\beta$. Quitando una columna, el rango se recupera si las restantes son independientes, que es el caso con la constante y $m-1$ ficticias. $\blacksquare$
+**Demostración · [Proposición 2.6](https://aaramirez.github.io/mate-econometria/02-modelo-lineal-con-k-variables.html#eco02-ficticias).** En cada fila exactamente una ficticia vale $1$ y las demás $0$, de modo que $D_1+\cdots+D_m=\mathbf 1$, la columna de unos. Entonces $\mathbf 1-D_1-\cdots-D_m=0$ es una combinación lineal no trivial de las columnas, y $\operatorname{rango}(X)\le k-1$. Si $X^\top Xc=0$ entonces $c^\top X^\top Xc=\|Xc\|^2=0$, luego $Xc=0$ y el núcleo de $X^\top X$ es el de $X$: no vacío, de modo que $X^\top X$ no es invertible. Si $\hat\beta$ resuelve las ecuaciones normales, también $\hat\beta+\lambda c$ con $Xc=0$ para cualquier $\lambda$, y todas dan el mismo ajuste $X\hat\beta$. Quitando una columna, el rango se recupera si las restantes son independientes, que es el caso con la constante y $m-1$ ficticias.
 
 ∎
 
@@ -1253,7 +1253,7 @@ $$
 \hat\beta_R=\hat\beta-(X^\top X)^{-1}R^\top Q^{-1}\,(R\hat\beta-r).\tag{3.1}
 $$
 
-**Demostración · [Teorema 3.1](https://aaramirez.github.io/mate-econometria/03-restricciones-y-especificacion.html#eco03-mcr).** Se forma el lagrangiano $\mathcal L(\beta,\lambda)=\tfrac12(y-X\beta)^\top(y-X\beta)+\lambda^\top(R\beta-r)$, con un **multiplicador de Lagrange** (*Lagrange multiplier*) $\lambda\in\mathbb R^J$ por restricción. La condición de primer orden en $\beta$ es $-X^\top(y-X\beta)+R^\top\lambda=0$, es decir $X^\top X\beta=X^\top y-R^\top\lambda$, y al multiplicar por $(X^\top X)^{-1}$ queda $\beta=\hat\beta-(X^\top X)^{-1}R^\top\lambda$. Se impone la restricción: $R\beta=R\hat\beta-Q\lambda=r$, de donde $\lambda=Q^{-1}(R\hat\beta-r)$. La matriz $Q$ es invertible: $(X^\top X)^{-1}$ es definida positiva y $R$ tiene rango $J$, luego $v^\top Qv=(R^\top v)^\top(X^\top X)^{-1}(R^\top v)>0$ si $v\ne0$. Al sustituir $\lambda$ aparece [(3.1)](https://aaramirez.github.io/mate-econometria/03-restricciones-y-especificacion.html#eq:eco03-mcr). Es un mínimo global y único: la función objetivo es estrictamente convexa (su hessiano $X^\top X$ es definido positivo) y el conjunto $\{R\beta=r\}$ es un subespacio afín, de modo que el único punto estacionario es el mínimo. $\blacksquare$
+**Demostración · [Teorema 3.1](https://aaramirez.github.io/mate-econometria/03-restricciones-y-especificacion.html#eco03-mcr).** Se forma el lagrangiano $\mathcal L(\beta,\lambda)=\tfrac12(y-X\beta)^\top(y-X\beta)+\lambda^\top(R\beta-r)$, con un **multiplicador de Lagrange** (*Lagrange multiplier*) $\lambda\in\mathbb R^J$ por restricción. La condición de primer orden en $\beta$ es $-X^\top(y-X\beta)+R^\top\lambda=0$, es decir $X^\top X\beta=X^\top y-R^\top\lambda$, y al multiplicar por $(X^\top X)^{-1}$ queda $\beta=\hat\beta-(X^\top X)^{-1}R^\top\lambda$. Se impone la restricción: $R\beta=R\hat\beta-Q\lambda=r$, de donde $\lambda=Q^{-1}(R\hat\beta-r)$. La matriz $Q$ es invertible: $(X^\top X)^{-1}$ es definida positiva y $R$ tiene rango $J$, luego $v^\top Qv=(R^\top v)^\top(X^\top X)^{-1}(R^\top v)>0$ si $v\ne0$. Al sustituir $\lambda$ aparece [(3.1)](https://aaramirez.github.io/mate-econometria/03-restricciones-y-especificacion.html#eq:eco03-mcr). Es un mínimo global y único: la función objetivo es estrictamente convexa (su hessiano $X^\top X$ es definido positivo) y el conjunto $\{R\beta=r\}$ es un subespacio afín, de modo que el único punto estacionario es el mínimo.
 
 ∎
 
@@ -1269,7 +1269,7 @@ $$
 
 con igualdad si y solo si $\hat\beta$ cumple la restricción.
 
-**Demostración · [Corolario 3.2](https://aaramirez.github.io/mate-econometria/03-restricciones-y-especificacion.html#eco03-pitagoras).** Se escribe $e_R=y-X\hat\beta_R=e+X(\hat\beta-\hat\beta_R)$. Como $X^\top e=0$, el producto cruzado $2\,e^\top X(\hat\beta-\hat\beta_R)$ se anula y $e_R^\top e_R=e^\top e+(\hat\beta-\hat\beta_R)^\top X^\top X(\hat\beta-\hat\beta_R)$: es la primera igualdad. Para la segunda, con $d=R\hat\beta-r$ y $A=(X^\top X)^{-1}$, la fórmula [(3.1)](https://aaramirez.github.io/mate-econometria/03-restricciones-y-especificacion.html#eq:eco03-mcr) da $\hat\beta-\hat\beta_R=AR^\top Q^{-1}d$, y entonces $(\hat\beta-\hat\beta_R)^\top X^\top X(\hat\beta-\hat\beta_R)=d^\top Q^{-1}RA\,(X^\top X)\,AR^\top Q^{-1}d=d^\top Q^{-1}(RAR^\top)Q^{-1}d=d^\top Q^{-1}d$, porque $RAR^\top=Q$. Es no negativa porque $Q^{-1}$ es definida positiva, y se anula solo si $d=0$. $\blacksquare$
+**Demostración · [Corolario 3.2](https://aaramirez.github.io/mate-econometria/03-restricciones-y-especificacion.html#eco03-pitagoras).** Se escribe $e_R=y-X\hat\beta_R=e+X(\hat\beta-\hat\beta_R)$. Como $X^\top e=0$, el producto cruzado $2\,e^\top X(\hat\beta-\hat\beta_R)$ se anula y $e_R^\top e_R=e^\top e+(\hat\beta-\hat\beta_R)^\top X^\top X(\hat\beta-\hat\beta_R)$: es la primera igualdad. Para la segunda, con $d=R\hat\beta-r$ y $A=(X^\top X)^{-1}$, la fórmula [(3.1)](https://aaramirez.github.io/mate-econometria/03-restricciones-y-especificacion.html#eq:eco03-mcr) da $\hat\beta-\hat\beta_R=AR^\top Q^{-1}d$, y entonces $(\hat\beta-\hat\beta_R)^\top X^\top X(\hat\beta-\hat\beta_R)=d^\top Q^{-1}RA\,(X^\top X)\,AR^\top Q^{-1}d=d^\top Q^{-1}(RAR^\top)Q^{-1}d=d^\top Q^{-1}d$, porque $RAR^\top=Q$. Es no negativa porque $Q^{-1}$ es definida positiva, y se anula solo si $d=0$.
 
 ∎
 
@@ -1297,7 +1297,7 @@ $$
 
 tiene las dos formas iguales, y si además $\varepsilon\sim N(0,\sigma^2I)$ y $H_0$ es cierta, $F\sim F_{J,\,n-k}$ (la distribución de Snedecor, *F distribution*).
 
-**Demostración · [Teorema 3.3](https://aaramirez.github.io/mate-econometria/03-restricciones-y-especificacion.html#eco03-f).** La igualdad de las dos formas es exactamente el corolario [Corolario 3.2](https://aaramirez.github.io/mate-econometria/03-restricciones-y-especificacion.html#eco03-pitagoras): el numerador del primer cociente es $\text{SCR}_R-\text{SCR}_L$. Para la distribución, bajo $H_0$ se tiene $R\hat\beta-r=R(\hat\beta-\beta)=R(X^\top X)^{-1}X^\top\varepsilon$, un vector normal de media cero y covarianza $\sigma^2Q$; la forma cuadrática $d^\top Q^{-1}d/\sigma^2$ de un normal con su propia covarianza es una $\chi^2_J$. Por otro lado, $\text{SCR}_L=\varepsilon^\top M_X\varepsilon$ y $\text{SCR}_L/\sigma^2\sim\chi^2_{n-k}$. Los dos vectores $\hat\beta-\beta=(X^\top X)^{-1}X^\top\varepsilon$ y $e=M_X\varepsilon$ son conjuntamente normales y no correlacionados, porque $(X^\top X)^{-1}X^\top\sigma^2M_X=0$, así que son independientes, y también lo son sus formas cuadráticas. Un cociente de dos $\chi^2$ independientes, cada una dividida entre sus grados de libertad, es una $F_{J,n-k}$. $\blacksquare$
+**Demostración · [Teorema 3.3](https://aaramirez.github.io/mate-econometria/03-restricciones-y-especificacion.html#eco03-f).** La igualdad de las dos formas es exactamente el corolario [Corolario 3.2](https://aaramirez.github.io/mate-econometria/03-restricciones-y-especificacion.html#eco03-pitagoras): el numerador del primer cociente es $\text{SCR}_R-\text{SCR}_L$. Para la distribución, bajo $H_0$ se tiene $R\hat\beta-r=R(\hat\beta-\beta)=R(X^\top X)^{-1}X^\top\varepsilon$, un vector normal de media cero y covarianza $\sigma^2Q$; la forma cuadrática $d^\top Q^{-1}d/\sigma^2$ de un normal con su propia covarianza es una $\chi^2_J$. Por otro lado, $\text{SCR}_L=\varepsilon^\top M_X\varepsilon$ y $\text{SCR}_L/\sigma^2\sim\chi^2_{n-k}$. Los dos vectores $\hat\beta-\beta=(X^\top X)^{-1}X^\top\varepsilon$ y $e=M_X\varepsilon$ son conjuntamente normales y no correlacionados, porque $(X^\top X)^{-1}X^\top\sigma^2M_X=0$, así que son independientes, y también lo son sus formas cuadráticas. Un cociente de dos $\chi^2$ independientes, cada una dividida entre sus grados de libertad, es una $F_{J,n-k}$.
 
 ∎
 
@@ -1390,7 +1390,7 @@ $$
 W=n\,\frac{\text{SCR}_R-\text{SCR}_L}{\text{SCR}_L},\qquad \text{LR}=n\ln\frac{\text{SCR}_R}{\text{SCR}_L},\qquad \text{LM}=n\,\frac{\text{SCR}_R-\text{SCR}_L}{\text{SCR}_R}.\tag{3.4}
 $$
 
-**Demostración · [Teorema 3.5](https://aaramirez.github.io/mate-econometria/03-restricciones-y-especificacion.html#eco03-forma).** **Wald.** Como $\hat\sigma^2R(X^\top X)^{-1}R^\top=(\text{SCR}_L/n)\,Q$, $W=n\,d^\top Q^{-1}d/\text{SCR}_L$, y por [(3.2)](https://aaramirez.github.io/mate-econometria/03-restricciones-y-especificacion.html#eq:eco03-costo) $d^\top Q^{-1}d=\text{SCR}_R-\text{SCR}_L$. **Razón de verosimilitudes.** De la expresión de $\hat\ell$, $\hat\ell_L-\hat\ell_R=-\tfrac n2[\ln(\text{SCR}_L/n)-\ln(\text{SCR}_R/n)]=\tfrac n2\ln(\text{SCR}_R/\text{SCR}_L)$, y al multiplicar por 2 queda LR. **Multiplicador de Lagrange.** Como $e_R=e+X(\hat\beta-\hat\beta_R)$ y $P_Xe=0$, $P_Xe_R=X(\hat\beta-\hat\beta_R)$, y entonces $e_R^\top P_Xe_R=(\hat\beta-\hat\beta_R)^\top X^\top X(\hat\beta-\hat\beta_R)=\text{SCR}_R-\text{SCR}_L$ por el corolario [Corolario 3.2](https://aaramirez.github.io/mate-econometria/03-restricciones-y-especificacion.html#eco03-pitagoras). Dividido entre $\tilde\sigma^2=\text{SCR}_R/n$ da LM. $\blacksquare$
+**Demostración · [Teorema 3.5](https://aaramirez.github.io/mate-econometria/03-restricciones-y-especificacion.html#eco03-forma).** **Wald.** Como $\hat\sigma^2R(X^\top X)^{-1}R^\top=(\text{SCR}_L/n)\,Q$, $W=n\,d^\top Q^{-1}d/\text{SCR}_L$, y por [(3.2)](https://aaramirez.github.io/mate-econometria/03-restricciones-y-especificacion.html#eq:eco03-costo) $d^\top Q^{-1}d=\text{SCR}_R-\text{SCR}_L$. **Razón de verosimilitudes.** De la expresión de $\hat\ell$, $\hat\ell_L-\hat\ell_R=-\tfrac n2[\ln(\text{SCR}_L/n)-\ln(\text{SCR}_R/n)]=\tfrac n2\ln(\text{SCR}_R/\text{SCR}_L)$, y al multiplicar por 2 queda LR. **Multiplicador de Lagrange.** Como $e_R=e+X(\hat\beta-\hat\beta_R)$ y $P_Xe=0$, $P_Xe_R=X(\hat\beta-\hat\beta_R)$, y entonces $e_R^\top P_Xe_R=(\hat\beta-\hat\beta_R)^\top X^\top X(\hat\beta-\hat\beta_R)=\text{SCR}_R-\text{SCR}_L$ por el corolario [Corolario 3.2](https://aaramirez.github.io/mate-econometria/03-restricciones-y-especificacion.html#eco03-pitagoras). Dividido entre $\tilde\sigma^2=\text{SCR}_R/n$ da LM.
 
 ∎
 
@@ -1398,7 +1398,7 @@ Dos consecuencias. Primero, las tres son funciones de la misma razón $x=(\text{
 
 **Teorema 3.6** (W ≥ LR ≥ LM). En el modelo lineal con errores normales, $W\ge\text{LR}\ge\text{LM}$, con igualdad solo si $\text{SCR}_R=\text{SCR}_L$.
 
-**Demostración · [Teorema 3.6](https://aaramirez.github.io/mate-econometria/03-restricciones-y-especificacion.html#eco03-orden).** Sea $x\ge0$ como arriba. Basta con ver que $\dfrac{x}{1+x}\le\ln(1+x)\le x$, porque multiplicando por $n$ salen $\text{LM}\le\text{LR}\le W$. Sea $g(x)=x-\ln(1+x)$: $g(0)=0$ y $g'(x)=1-\tfrac1{1+x}=\tfrac x{1+x}\ge0$, así que $g\ge0$ y $\ln(1+x)\le x$. Sea $h(x)=\ln(1+x)-\tfrac x{1+x}$: $h(0)=0$ y $h'(x)=\tfrac1{1+x}-\tfrac1{(1+x)^2}=\tfrac x{(1+x)^2}\ge0$, así que $h\ge0$ y $\tfrac x{1+x}\le\ln(1+x)$. Las dos funciones crecen estrictamente para $x>0$, de modo que las desigualdades son estrictas salvo en $x=0$. $\blacksquare$
+**Demostración · [Teorema 3.6](https://aaramirez.github.io/mate-econometria/03-restricciones-y-especificacion.html#eco03-orden).** Sea $x\ge0$ como arriba. Basta con ver que $\dfrac{x}{1+x}\le\ln(1+x)\le x$, porque multiplicando por $n$ salen $\text{LM}\le\text{LR}\le W$. Sea $g(x)=x-\ln(1+x)$: $g(0)=0$ y $g'(x)=1-\tfrac1{1+x}=\tfrac x{1+x}\ge0$, así que $g\ge0$ y $\ln(1+x)\le x$. Sea $h(x)=\ln(1+x)-\tfrac x{1+x}$: $h(0)=0$ y $h'(x)=\tfrac1{1+x}-\tfrac1{(1+x)^2}=\tfrac x{(1+x)^2}\ge0$, así que $h\ge0$ y $\tfrac x{1+x}\le\ln(1+x)$. Las dos funciones crecen estrictamente para $x>0$, de modo que las desigualdades son estrictas salvo en $x=0$.
 
 ∎
 
@@ -1426,7 +1426,7 @@ $$
 
 donde $\Delta=(X_1^\top X_1)^{-1}X_1^\top X_2$ reúne los coeficientes de regresar cada columna de $X_2$ sobre $X_1$. El sesgo es cero si $\Delta\beta_2=0$, lo que ocurre, por ejemplo, si la omitida no afecta a $y$ ($\beta_2=0$) o si no se mueve con las incluidas ($X_1^\top X_2=0$).
 
-**Demostración · [Teorema 3.7](https://aaramirez.github.io/mate-econometria/03-restricciones-y-especificacion.html#eco03-omitida).** Se sustituye $y=X_1\beta_1+X_2\beta_2+\varepsilon$: $\tilde\beta_1=(X_1^\top X_1)^{-1}X_1^\top(X_1\beta_1+X_2\beta_2+\varepsilon)=\beta_1+\Delta\beta_2+(X_1^\top X_1)^{-1}X_1^\top\varepsilon$. El último término tiene esperanza cero condicionada a $X$. $\blacksquare$
+**Demostración · [Teorema 3.7](https://aaramirez.github.io/mate-econometria/03-restricciones-y-especificacion.html#eco03-omitida).** Se sustituye $y=X_1\beta_1+X_2\beta_2+\varepsilon$: $\tilde\beta_1=(X_1^\top X_1)^{-1}X_1^\top(X_1\beta_1+X_2\beta_2+\varepsilon)=\beta_1+\Delta\beta_2+(X_1^\top X_1)^{-1}X_1^\top\varepsilon$. El último término tiene esperanza cero condicionada a $X$.
 
 ∎
 
@@ -1458,7 +1458,7 @@ El error contrario es incluir variables que no pertenecen. Suponga que el modelo
 
 **Proposición 3.8** (variables irrelevantes). El estimador de $\beta_1$ del modelo largo es insesgado, y su varianza es mayor o igual que la del corto: $\operatorname{Var}(\hat\beta_1)=\sigma^2(X_1^\top M_2X_1)^{-1}\succeq\sigma^2(X_1^\top X_1)^{-1}=\operatorname{Var}(\tilde\beta_1)$, con $M_2=I-P_{X_2}$, donde $A\succeq B$ significa que $A-B$ es semidefinida positiva.
 
-**Demostración · [Proposición 3.8](https://aaramirez.github.io/mate-econometria/03-restricciones-y-especificacion.html#eco03-irrelevante).** Como $y=X\beta+\varepsilon$ con $\beta=(\beta_1,0)$, el MCO del modelo largo es insesgado para $\beta$ completo, luego $E\hat\beta_1=\beta_1$ y $E\hat\beta_2=0$. Por Frisch-Waugh-Lovell ([cap. 2](https://aaramirez.github.io/mate-econometria/02-modelo-lineal-con-k-variables.html)), $\hat\beta_1=(X_1^\top M_2X_1)^{-1}X_1^\top M_2y$ y su varianza es $\sigma^2(X_1^\top M_2X_1)^{-1}$. Además $X_1^\top X_1-X_1^\top M_2X_1=X_1^\top P_{X_2}X_1=(P_{X_2}X_1)^\top(P_{X_2}X_1)$, que es semidefinida positiva; luego $X_1^\top M_2X_1\preceq X_1^\top X_1$, y como la inversión invierte el orden entre matrices definidas positivas, $(X_1^\top X_1)^{-1}\preceq(X_1^\top M_2X_1)^{-1}$. $\blacksquare$
+**Demostración · [Proposición 3.8](https://aaramirez.github.io/mate-econometria/03-restricciones-y-especificacion.html#eco03-irrelevante).** Como $y=X\beta+\varepsilon$ con $\beta=(\beta_1,0)$, el MCO del modelo largo es insesgado para $\beta$ completo, luego $E\hat\beta_1=\beta_1$ y $E\hat\beta_2=0$. Por Frisch-Waugh-Lovell ([cap. 2](https://aaramirez.github.io/mate-econometria/02-modelo-lineal-con-k-variables.html)), $\hat\beta_1=(X_1^\top M_2X_1)^{-1}X_1^\top M_2y$ y su varianza es $\sigma^2(X_1^\top M_2X_1)^{-1}$. Además $X_1^\top X_1-X_1^\top M_2X_1=X_1^\top P_{X_2}X_1=(P_{X_2}X_1)^\top(P_{X_2}X_1)$, que es semidefinida positiva; luego $X_1^\top M_2X_1\preceq X_1^\top X_1$, y como la inversión invierte el orden entre matrices definidas positivas, $(X_1^\top X_1)^{-1}\preceq(X_1^\top M_2X_1)^{-1}$.
 
 ∎
 
@@ -1506,7 +1506,7 @@ $$
 
 bajo $H_0$ y con errores normales de la misma varianza en los dos períodos.
 
-**Demostración · [Proposición 3.9](https://aaramirez.github.io/mate-econometria/03-restricciones-y-especificacion.html#eco03-chow).** El modelo con coeficientes distintos se escribe apilado: $\begin{pmatrix}y_1\\y_2\end{pmatrix}=\begin{pmatrix}X_1&0\\0&X_2\end{pmatrix}\begin{pmatrix}\beta^{(1)}\\\beta^{(2)}\end{pmatrix}+\varepsilon$, con $2k$ parámetros. Su matriz $X^\top X$ es diagonal por bloques, de modo que el MCO del modelo apilado es el MCO de cada submuestra por separado y su suma de cuadrados es $\text{SCR}_L=\text{SCR}_1+\text{SCR}_2$. La hipótesis $\beta^{(1)}=\beta^{(2)}$ es $R\beta=0$ con $R=(I_k\;\,-I_k)$, de $J=k$ filas y rango $k$, y el modelo que la impone es la regresión conjunta, de suma $\text{SCR}_R=\text{SCR}_P$. Se aplica el teorema [Teorema 3.3](https://aaramirez.github.io/mate-econometria/03-restricciones-y-especificacion.html#eco03-f) con $J=k$ y $n-2k$ grados de libertad del modelo libre. $\blacksquare$
+**Demostración · [Proposición 3.9](https://aaramirez.github.io/mate-econometria/03-restricciones-y-especificacion.html#eco03-chow).** El modelo con coeficientes distintos se escribe apilado: $\begin{pmatrix}y_1\\y_2\end{pmatrix}=\begin{pmatrix}X_1&0\\0&X_2\end{pmatrix}\begin{pmatrix}\beta^{(1)}\\\beta^{(2)}\end{pmatrix}+\varepsilon$, con $2k$ parámetros. Su matriz $X^\top X$ es diagonal por bloques, de modo que el MCO del modelo apilado es el MCO de cada submuestra por separado y su suma de cuadrados es $\text{SCR}_L=\text{SCR}_1+\text{SCR}_2$. La hipótesis $\beta^{(1)}=\beta^{(2)}$ es $R\beta=0$ con $R=(I_k\;\,-I_k)$, de $J=k$ filas y rango $k$, y el modelo que la impone es la regresión conjunta, de suma $\text{SCR}_R=\text{SCR}_P$. Se aplica el teorema [Teorema 3.3](https://aaramirez.github.io/mate-econometria/03-restricciones-y-especificacion.html#eco03-f) con $J=k$ y $n-2k$ grados de libertad del modelo libre.
 
 ∎
 
@@ -1675,7 +1675,7 @@ $$
 \operatorname{Var}(\hat\beta\mid X)=\sigma^2\,(X^\top X)^{-1}X^\top\Omega X\,(X^\top X)^{-1}.\tag{4.1}
 $$
 
-**Demostración · [Teorema 4.1](https://aaramirez.github.io/mate-econometria/04-minimos-cuadrados-generalizados.html#eco04-mco).** Se sustituye $y=X\beta+\varepsilon$ y queda $\hat\beta=\beta+(X^\top X)^{-1}X^\top\varepsilon$. Tomando esperanza condicional, el segundo término vale cero, así que $E(\hat\beta\mid X)=\beta$ (la hipótesis sobre Ω no se usa). Para la varianza, con $A=(X^\top X)^{-1}X^\top$ se tiene $\hat\beta-\beta=A\varepsilon$, y $\operatorname{Var}(A\varepsilon\mid X)=A\,\sigma^2\Omega\,A^\top=\sigma^2(X^\top X)^{-1}X^\top\Omega X(X^\top X)^{-1}$, porque $A^\top=X(X^\top X)^{-1}$ por la simetría de $X^\top X$. $\blacksquare$
+**Demostración · [Teorema 4.1](https://aaramirez.github.io/mate-econometria/04-minimos-cuadrados-generalizados.html#eco04-mco).** Se sustituye $y=X\beta+\varepsilon$ y queda $\hat\beta=\beta+(X^\top X)^{-1}X^\top\varepsilon$. Tomando esperanza condicional, el segundo término vale cero, así que $E(\hat\beta\mid X)=\beta$ (la hipótesis sobre Ω no se usa). Para la varianza, con $A=(X^\top X)^{-1}X^\top$ se tiene $\hat\beta-\beta=A\varepsilon$, y $\operatorname{Var}(A\varepsilon\mid X)=A\,\sigma^2\Omega\,A^\top=\sigma^2(X^\top X)^{-1}X^\top\Omega X(X^\top X)^{-1}$, porque $A^\top=X(X^\top X)^{-1}$ por la simetría de $X^\top X$.
 
 ∎
 
@@ -1718,7 +1718,7 @@ Que la fórmula final no dependa de la elección de $P$ se ve porque $X^{*\top}X
 
 **Teorema 4.3** (Aitken). Con $E(\varepsilon\mid X)=0$ y $\operatorname{Var}(\varepsilon\mid X)=\sigma^2\Omega$, con $\Omega$ conocida y definida positiva, el estimador $\tilde\beta$ de [(4.2)](https://aaramirez.github.io/mate-econometria/04-minimos-cuadrados-generalizados.html#eq:eco04-mcg) es insesgado, tiene varianza $\sigma^2(X^\top\Omega^{-1}X)^{-1}$ y es el **mejor estimador lineal insesgado** (*best linear unbiased estimator*, BLUE): para cualquier otro estimador lineal insesgado $\check\beta$, la matriz $\operatorname{Var}(\check\beta\mid X)-\operatorname{Var}(\tilde\beta\mid X)$ es semidefinida positiva. En particular, la varianza de MCO supera o iguala la de MCG en cada coeficiente.
 
-**Demostración · [Teorema 4.3](https://aaramirez.github.io/mate-econometria/04-minimos-cuadrados-generalizados.html#eco04-aitken).** Sea $\check\beta=Cy$ lineal en $y$ e insesgado, es decir $CX=I$. Como $y=P^{-1}y^*$, también es lineal en $y^*$: $\check\beta=CP^{-1}y^*$, y la condición $CX=I$ se escribe $(CP^{-1})X^*=I$. Es decir, $\check\beta$ es un estimador lineal insesgado del modelo transformado. A la inversa, todo estimador lineal insesgado en $y^*$, $C^*y^*=C^*Py$, lo es en $y$. Las dos clases coinciden. El modelo transformado cumple Gauss-Markov con errores esféricos, de modo que por ese teorema ([cap. 2](https://aaramirez.github.io/mate-econometria/02-modelo-lineal-con-k-variables.html)) MCO sobre $(y^*,X^*)$, es decir $\tilde\beta$, es el mejor de la clase. Insesgadez: $E(\tilde\beta\mid X)=\beta+(X^{*\top}X^*)^{-1}X^{*\top}E(\varepsilon^*\mid X)=\beta$. Varianza: $\sigma^2(X^{*\top}X^*)^{-1}=\sigma^2(X^\top\Omega^{-1}X)^{-1}$. Como MCO es lineal e insesgado (teorema [Teorema 4.1](https://aaramirez.github.io/mate-econometria/04-minimos-cuadrados-generalizados.html#eco04-mco)), pertenece a la clase y su varianza supera a la de $\tilde\beta$ en el orden de matrices. $\blacksquare$
+**Demostración · [Teorema 4.3](https://aaramirez.github.io/mate-econometria/04-minimos-cuadrados-generalizados.html#eco04-aitken).** Sea $\check\beta=Cy$ lineal en $y$ e insesgado, es decir $CX=I$. Como $y=P^{-1}y^*$, también es lineal en $y^*$: $\check\beta=CP^{-1}y^*$, y la condición $CX=I$ se escribe $(CP^{-1})X^*=I$. Es decir, $\check\beta$ es un estimador lineal insesgado del modelo transformado. A la inversa, todo estimador lineal insesgado en $y^*$, $C^*y^*=C^*Py$, lo es en $y$. Las dos clases coinciden. El modelo transformado cumple Gauss-Markov con errores esféricos, de modo que por ese teorema ([cap. 2](https://aaramirez.github.io/mate-econometria/02-modelo-lineal-con-k-variables.html)) MCO sobre $(y^*,X^*)$, es decir $\tilde\beta$, es el mejor de la clase. Insesgadez: $E(\tilde\beta\mid X)=\beta+(X^{*\top}X^*)^{-1}X^{*\top}E(\varepsilon^*\mid X)=\beta$. Varianza: $\sigma^2(X^{*\top}X^*)^{-1}=\sigma^2(X^\top\Omega^{-1}X)^{-1}$. Como MCO es lineal e insesgado (teorema [Teorema 4.1](https://aaramirez.github.io/mate-econometria/04-minimos-cuadrados-generalizados.html#eco04-mco)), pertenece a la clase y su varianza supera a la de $\tilde\beta$ en el orden de matrices.
 
 ∎
 
@@ -1798,7 +1798,7 @@ $$
 
 y el estimador ingenuo de la varianza, $s^2(X^\top X)^{-1}$, tiene esperanza $\sigma^2\frac{\operatorname{tr}(M\Omega)}{n-k}(X^\top X)^{-1}$, que en general no coincide con la varianza verdadera [(4.1)](https://aaramirez.github.io/mate-econometria/04-minimos-cuadrados-generalizados.html#eq:eco04-sandwich).
 
-**Demostración · [Proposición 4.5](https://aaramirez.github.io/mate-econometria/04-minimos-cuadrados-generalizados.html#eco04-sesgo-s2).** Los residuos son $e=M\varepsilon$ y $e^\top e=\varepsilon^\top M\varepsilon$, un escalar, igual a su traza: $\operatorname{tr}(\varepsilon^\top M\varepsilon)=\operatorname{tr}(M\varepsilon\varepsilon^\top)$. Se toma esperanza: $E(e^\top e\mid X)=\operatorname{tr}(M\,\sigma^2\Omega)$, y se divide entre $n-k$. Con $\Omega=I$ la traza es $\operatorname{tr}(M)=n-k$ y se recupera $E(s^2)=\sigma^2$. $\blacksquare$
+**Demostración · [Proposición 4.5](https://aaramirez.github.io/mate-econometria/04-minimos-cuadrados-generalizados.html#eco04-sesgo-s2).** Los residuos son $e=M\varepsilon$ y $e^\top e=\varepsilon^\top M\varepsilon$, un escalar, igual a su traza: $\operatorname{tr}(\varepsilon^\top M\varepsilon)=\operatorname{tr}(M\varepsilon\varepsilon^\top)$. Se toma esperanza: $E(e^\top e\mid X)=\operatorname{tr}(M\,\sigma^2\Omega)$, y se divide entre $n-k$. Con $\Omega=I$ la traza es $\operatorname{tr}(M)=n-k$ y se recupera $E(s^2)=\sigma^2$.
 
 ∎
 
@@ -2064,7 +2064,7 @@ $$
 
 En cambio, la fórmula clásica $s^2(X^\top X)^{-1}$ estima otra cosa: $\sigma^2(X^\top X)^{-1}$, que coincide con la anterior solo si $\sum\sigma_i^2x_ix_i^\top=\sigma^2X^\top X$.
 
-**Demostración · [Proposición 5.2](https://aaramirez.github.io/mate-econometria/05-heterocedasticidad.html#eco05-var).** De $y=X\beta+\varepsilon$ sale $\hat\beta-\beta=(X^\top X)^{-1}X^\top\varepsilon$, de media cero. Entonces $\operatorname{Var}(\hat\beta\mid X)=(X^\top X)^{-1}X^\top\,E(\varepsilon\varepsilon^\top)\,X(X^\top X)^{-1}$, y $E(\varepsilon\varepsilon^\top)=\operatorname{diag}(\sigma_i^2)$ por la independencia. Como $X^\top\operatorname{diag}(\sigma_i^2)X=\sum_i\sigma_i^2x_ix_i^\top$, queda la fórmula. Si todas las $\sigma_i^2$ valen $\sigma^2$, la suma es $\sigma^2X^\top X$ y se recupera $\sigma^2(X^\top X)^{-1}$. $\blacksquare$
+**Demostración · [Proposición 5.2](https://aaramirez.github.io/mate-econometria/05-heterocedasticidad.html#eco05-var).** De $y=X\beta+\varepsilon$ sale $\hat\beta-\beta=(X^\top X)^{-1}X^\top\varepsilon$, de media cero. Entonces $\operatorname{Var}(\hat\beta\mid X)=(X^\top X)^{-1}X^\top\,E(\varepsilon\varepsilon^\top)\,X(X^\top X)^{-1}$, y $E(\varepsilon\varepsilon^\top)=\operatorname{diag}(\sigma_i^2)$ por la independencia. Como $X^\top\operatorname{diag}(\sigma_i^2)X=\sum_i\sigma_i^2x_ix_i^\top$, queda la fórmula. Si todas las $\sigma_i^2$ valen $\sigma^2$, la suma es $\sigma^2X^\top X$ y se recupera $\sigma^2(X^\top X)^{-1}$.
 
 ∎
 
@@ -2108,7 +2108,7 @@ $$
 LM=n\,R^2\ \xrightarrow{d}\ \chi^2_q\quad\text{bajo }H_0.\tag{5.3}
 $$
 
-**Demostración · [Teorema 5.3](https://aaramirez.github.io/mate-econometria/05-heterocedasticidad.html#eco05-bp).** **Forma LM con errores normales.** Con $\varepsilon_i\sim N(0,\sigma_i^2)$ independientes, la log-verosimilitud es $\ell=-\tfrac12\sum\log\sigma_i^2-\tfrac12\sum\varepsilon_i^2/\sigma_i^2$. Sea $\tilde z_i=(1,z_i^\top)^\top$. Como $\partial\sigma_i^2/\partial\tilde\gamma=h'\,\tilde z_i$, el puntaje respecto de $\tilde\gamma$ es $\tfrac12\sum(\varepsilon_i^2/\sigma_i^4-1/\sigma_i^2)\,h'\,\tilde z_i$. Evaluado en la hipótesis nula (donde todas las varianzas valen $\sigma^2=h(\gamma_0)$, con los estimadores de máxima verosimilitud restringidos $\hat\beta$ de MCO y $\hat\sigma^2=\text{SCR}/n$), queda $s=\dfrac{h'}{2\hat\sigma^2}\sum g_i\tilde z_i$, con $g_i=e_i^2/\hat\sigma^2-1$. Cada observación normal aporta a la información por una varianza la cantidad $\tfrac12(\partial\sigma_i^2/\partial\tilde\gamma)(\partial\sigma_i^2/\partial\tilde\gamma)^\top/\sigma^4$, y la información cruzada con $\beta$ es cero bajo normalidad; así la información de $\tilde\gamma$ es $\mathcal I=\tfrac12(h'/\hat\sigma^2)^2\sum\tilde z_i\tilde z_i^\top$. El estadístico LM es $s^\top\mathcal I^{-1}s=\tfrac12\bigl(\sum g_i\tilde z_i\bigr)^\top\bigl(\sum\tilde z_i\tilde z_i^\top\bigr)^{-1}\bigl(\sum g_i\tilde z_i\bigr)$: $h'$ se cancela (la prueba no depende de la forma de $h$) y lo que queda es $\tfrac12\,g^\top\tilde Z(\tilde Z^\top\tilde Z)^{-1}\tilde Z^\top g=\tfrac12\text{SCE}$ de la regresión de $g$ sobre $\tilde Z$. **Versión de Koenker.** El factor $\tfrac12$ es $1/\operatorname{Var}(g_i)$ cuando los errores son normales ($\operatorname{Var}(\varepsilon^2)=2\sigma^4$). Si no lo son, se reemplaza por el inverso de la varianza muestral de $g$, $\bigl(\tfrac1n\sum g_i^2\bigr)^{-1}$ (la media de $g$ es cero porque $\sum e_i^2=n\hat\sigma^2$). Queda $LM=\text{SCE}\big/\bigl(\tfrac1n\text{STC}\bigr)=n\,\text{SCE}/\text{STC}=nR^2$, con la suma total de cuadrados (*total sum of squares*, STC) de la regresión, porque $g_i$ es una transformación afín de $e_i^2$ y el $R^2$ no cambia. La distribución $\chi^2_q$ es la asintótica de un LM con $q$ restricciones ($\gamma=0$). $\blacksquare$
+**Demostración · [Teorema 5.3](https://aaramirez.github.io/mate-econometria/05-heterocedasticidad.html#eco05-bp).** **Forma LM con errores normales.** Con $\varepsilon_i\sim N(0,\sigma_i^2)$ independientes, la log-verosimilitud es $\ell=-\tfrac12\sum\log\sigma_i^2-\tfrac12\sum\varepsilon_i^2/\sigma_i^2$. Sea $\tilde z_i=(1,z_i^\top)^\top$. Como $\partial\sigma_i^2/\partial\tilde\gamma=h'\,\tilde z_i$, el puntaje respecto de $\tilde\gamma$ es $\tfrac12\sum(\varepsilon_i^2/\sigma_i^4-1/\sigma_i^2)\,h'\,\tilde z_i$. Evaluado en la hipótesis nula (donde todas las varianzas valen $\sigma^2=h(\gamma_0)$, con los estimadores de máxima verosimilitud restringidos $\hat\beta$ de MCO y $\hat\sigma^2=\text{SCR}/n$), queda $s=\dfrac{h'}{2\hat\sigma^2}\sum g_i\tilde z_i$, con $g_i=e_i^2/\hat\sigma^2-1$. Cada observación normal aporta a la información por una varianza la cantidad $\tfrac12(\partial\sigma_i^2/\partial\tilde\gamma)(\partial\sigma_i^2/\partial\tilde\gamma)^\top/\sigma^4$, y la información cruzada con $\beta$ es cero bajo normalidad; así la información de $\tilde\gamma$ es $\mathcal I=\tfrac12(h'/\hat\sigma^2)^2\sum\tilde z_i\tilde z_i^\top$. El estadístico LM es $s^\top\mathcal I^{-1}s=\tfrac12\bigl(\sum g_i\tilde z_i\bigr)^\top\bigl(\sum\tilde z_i\tilde z_i^\top\bigr)^{-1}\bigl(\sum g_i\tilde z_i\bigr)$: $h'$ se cancela (la prueba no depende de la forma de $h$) y lo que queda es $\tfrac12\,g^\top\tilde Z(\tilde Z^\top\tilde Z)^{-1}\tilde Z^\top g=\tfrac12\text{SCE}$ de la regresión de $g$ sobre $\tilde Z$. **Versión de Koenker.** El factor $\tfrac12$ es $1/\operatorname{Var}(g_i)$ cuando los errores son normales ($\operatorname{Var}(\varepsilon^2)=2\sigma^4$). Si no lo son, se reemplaza por el inverso de la varianza muestral de $g$, $\bigl(\tfrac1n\sum g_i^2\bigr)^{-1}$ (la media de $g$ es cero porque $\sum e_i^2=n\hat\sigma^2$). Queda $LM=\text{SCE}\big/\bigl(\tfrac1n\text{STC}\bigr)=n\,\text{SCE}/\text{STC}=nR^2$, con la suma total de cuadrados (*total sum of squares*, STC) de la regresión, porque $g_i$ es una transformación afín de $e_i^2$ y el $R^2$ no cambia. La distribución $\chi^2_q$ es la asintótica de un LM con $q$ restricciones ($\gamma=0$).
 
 ∎
 
@@ -2143,7 +2143,7 @@ $$
 
 (1) minimiza $\sum_i(y_i-x_i^\top\beta)^2/k_i$; (2) es MCO sobre los datos transformados $y_i/\sqrt{k_i}$, $x_i/\sqrt{k_i}$; (3) es el mejor estimador lineal insesgado, con $\operatorname{Var}(\tilde\beta)=\sigma^2(X^\top WX)^{-1}$.
 
-**Demostración · [Teorema 5.4](https://aaramirez.github.io/mate-econometria/05-heterocedasticidad.html#eco05-mcp).** Sea $P=\operatorname{diag}(1/\sqrt{k_i})$, de modo que $P^\top P=W=\Omega^{-1}$. Con $y^*=Py$, $X^*=PX$ y $\varepsilon^*=P\varepsilon$ se tiene $y^*=X^*\beta+\varepsilon^*$ y $\operatorname{Var}(\varepsilon^*)=\sigma^2P\Omega P^\top=\sigma^2I$: el modelo transformado es esférico. (2) MCO sobre él es $(X^{*\top}X^*)^{-1}X^{*\top}y^*=(X^\top P^\top PX)^{-1}X^\top P^\top Py=(X^\top WX)^{-1}X^\top Wy=\tilde\beta$. (1) La suma de cuadrados de $y^*-X^*\beta$ es $\sum(y_i-x_i^\top\beta)^2/k_i$, de modo que MCO transformado y esa suma se minimizan en el mismo punto. (3) Un estimador lineal e insesgado de $\beta$ en función de $y$ lo es también en función de $y^*=Py$, porque $P$ es invertible, y al revés. Las dos clases coinciden, y por Gauss-Markov ([Modelos lineales](https://aaramirez.github.io/mate-modelos-lineales/04-gauss-markov.html)) en el modelo esférico transformado MCO tiene varianza mínima, $\sigma^2(X^{*\top}X^*)^{-1}=\sigma^2(X^\top WX)^{-1}$. $\blacksquare$
+**Demostración · [Teorema 5.4](https://aaramirez.github.io/mate-econometria/05-heterocedasticidad.html#eco05-mcp).** Sea $P=\operatorname{diag}(1/\sqrt{k_i})$, de modo que $P^\top P=W=\Omega^{-1}$. Con $y^*=Py$, $X^*=PX$ y $\varepsilon^*=P\varepsilon$ se tiene $y^*=X^*\beta+\varepsilon^*$ y $\operatorname{Var}(\varepsilon^*)=\sigma^2P\Omega P^\top=\sigma^2I$: el modelo transformado es esférico. (2) MCO sobre él es $(X^{*\top}X^*)^{-1}X^{*\top}y^*=(X^\top P^\top PX)^{-1}X^\top P^\top Py=(X^\top WX)^{-1}X^\top Wy=\tilde\beta$. (1) La suma de cuadrados de $y^*-X^*\beta$ es $\sum(y_i-x_i^\top\beta)^2/k_i$, de modo que MCO transformado y esa suma se minimizan en el mismo punto. (3) Un estimador lineal e insesgado de $\beta$ en función de $y$ lo es también en función de $y^*=Py$, porque $P$ es invertible, y al revés. Las dos clases coinciden, y por Gauss-Markov ([Modelos lineales](https://aaramirez.github.io/mate-modelos-lineales/04-gauss-markov.html)) en el modelo esférico transformado MCO tiene varianza mínima, $\sigma^2(X^{*\top}X^*)^{-1}=\sigma^2(X^\top WX)^{-1}$.
 
 ∎
 
@@ -2197,7 +2197,7 @@ $e_i^2$ subestima $\varepsilon_i^2$ porque MCO ajusta la recta a esos mismos dat
 
 **Proposición 5.7** (HC2 es insesgado bajo homocedasticidad). Si $\operatorname{Var}(\varepsilon)=\sigma^2I$, entonces $\operatorname{Var}(e_i)=\sigma^2(1-h_{ii})$, y el estimador con $e_i^2/(1-h_{ii})$ en lugar de $e_i^2$ (HC2) tiene esperanza exactamente $\sigma^2(X^\top X)^{-1}$.
 
-**Demostración · [Proposición 5.7](https://aaramirez.github.io/mate-econometria/05-heterocedasticidad.html#eco05-hc2).** Con $M=I-P_X$ simétrica e idempotente, $e=My=M\varepsilon$ (porque $MX=0$). Luego $\operatorname{Var}(e)=\sigma^2MM^\top=\sigma^2M$ y $\operatorname{Var}(e_i)=\sigma^2M_{ii}=\sigma^2(1-h_{ii})$; como $E e_i=0$, $E\,e_i^2=\sigma^2(1-h_{ii})$. Entonces $E\bigl[\sum e_i^2x_ix_i^\top/(1-h_{ii})\bigr]=\sigma^2\sum x_ix_i^\top=\sigma^2X^\top X$, y multiplicando por el pan a ambos lados queda $\sigma^2(X^\top X)^{-1}$. $\blacksquare$
+**Demostración · [Proposición 5.7](https://aaramirez.github.io/mate-econometria/05-heterocedasticidad.html#eco05-hc2).** Con $M=I-P_X$ simétrica e idempotente, $e=My=M\varepsilon$ (porque $MX=0$). Luego $\operatorname{Var}(e)=\sigma^2MM^\top=\sigma^2M$ y $\operatorname{Var}(e_i)=\sigma^2M_{ii}=\sigma^2(1-h_{ii})$; como $E e_i=0$, $E\,e_i^2=\sigma^2(1-h_{ii})$. Entonces $E\bigl[\sum e_i^2x_ix_i^\top/(1-h_{ii})\bigr]=\sigma^2\sum x_ix_i^\top=\sigma^2X^\top X$, y multiplicando por el pan a ambos lados queda $\sigma^2(X^\top X)^{-1}$.
 
 ∎
 
@@ -2212,7 +2212,7 @@ Las variantes son, entonces, factores que multiplican $e_i^2$ en el relleno:
 
 **Proposición 5.8** (HC3 y el residuo que deja uno fuera). Sea $\hat\beta_{(i)}$ el estimador de MCO calculado sin la observación $i$. Entonces $y_i-x_i^\top\hat\beta_{(i)}=e_i/(1-h_{ii})$.
 
-**Demostración · [Proposición 5.8](https://aaramirez.github.io/mate-econometria/05-heterocedasticidad.html#eco05-hc3).** Por la fórmula de Sherman-Morrison, $(X^\top X-x_ix_i^\top)^{-1}=(X^\top X)^{-1}+\dfrac{(X^\top X)^{-1}x_ix_i^\top(X^\top X)^{-1}}{1-h_{ii}}$. Además $X_{(i)}^\top y_{(i)}=X^\top y-x_iy_i$. Entonces $\hat\beta_{(i)}=\hat\beta-(X^\top X)^{-1}x_iy_i+\dfrac{(X^\top X)^{-1}x_i\,(x_i^\top\hat\beta-h_{ii}y_i)}{1-h_{ii}}=\hat\beta-\dfrac{(X^\top X)^{-1}x_i\,e_i}{1-h_{ii}}$ (se agrupan los términos en $y_i$ y se usa $e_i=y_i-x_i^\top\hat\beta$). Multiplicando por $x_i^\top$ y restando de $y_i$: $y_i-x_i^\top\hat\beta_{(i)}=e_i+\dfrac{h_{ii}e_i}{1-h_{ii}}=\dfrac{e_i}{1-h_{ii}}$. $\blacksquare$
+**Demostración · [Proposición 5.8](https://aaramirez.github.io/mate-econometria/05-heterocedasticidad.html#eco05-hc3).** Por la fórmula de Sherman-Morrison, $(X^\top X-x_ix_i^\top)^{-1}=(X^\top X)^{-1}+\dfrac{(X^\top X)^{-1}x_ix_i^\top(X^\top X)^{-1}}{1-h_{ii}}$. Además $X_{(i)}^\top y_{(i)}=X^\top y-x_iy_i$. Entonces $\hat\beta_{(i)}=\hat\beta-(X^\top X)^{-1}x_iy_i+\dfrac{(X^\top X)^{-1}x_i\,(x_i^\top\hat\beta-h_{ii}y_i)}{1-h_{ii}}=\hat\beta-\dfrac{(X^\top X)^{-1}x_i\,e_i}{1-h_{ii}}$ (se agrupan los términos en $y_i$ y se usa $e_i=y_i-x_i^\top\hat\beta$). Multiplicando por $x_i^\top$ y restando de $y_i$: $y_i-x_i^\top\hat\beta_{(i)}=e_i+\dfrac{h_{ii}e_i}{1-h_{ii}}=\dfrac{e_i}{1-h_{ii}}$.
 
 ∎
 
@@ -2506,7 +2506,7 @@ $$
 
 Es decir, $\operatorname{Var}(\varepsilon)=\sigma_\varepsilon^2\,\Omega$ con $\Omega_{ij}=\rho^{|i-j|}$ y $\sigma_\varepsilon^2=\sigma_u^2/(1-\rho^2)$.
 
-**Demostración · [Proposición 6.2](https://aaramirez.github.io/mate-econometria/06-autocorrelacion.html#eco06-ar1).** Por estacionariedad $\operatorname{Var}(\varepsilon_t)=\operatorname{Var}(\varepsilon_{t-1})=\gamma_0$. Tomando varianza en la definición, y como $u_t$ no se correlaciona con $\varepsilon_{t-1}$, $\gamma_0=\rho^2\gamma_0+\sigma_u^2$, de donde $\gamma_0=\sigma_u^2/(1-\rho^2)$. Multiplicando la definición por $\varepsilon_{t-h}$ ($h\ge1$) y tomando esperanza, $\gamma_h=\rho\gamma_{h-1}+E(u_t\varepsilon_{t-h})=\rho\gamma_{h-1}$, porque $u_t$ no se correlaciona con el pasado. Iterando, $\gamma_h=\rho^h\gamma_0$. $\blacksquare$
+**Demostración · [Proposición 6.2](https://aaramirez.github.io/mate-econometria/06-autocorrelacion.html#eco06-ar1).** Por estacionariedad $\operatorname{Var}(\varepsilon_t)=\operatorname{Var}(\varepsilon_{t-1})=\gamma_0$. Tomando varianza en la definición, y como $u_t$ no se correlaciona con $\varepsilon_{t-1}$, $\gamma_0=\rho^2\gamma_0+\sigma_u^2$, de donde $\gamma_0=\sigma_u^2/(1-\rho^2)$. Multiplicando la definición por $\varepsilon_{t-h}$ ($h\ge1$) y tomando esperanza, $\gamma_h=\rho\gamma_{h-1}+E(u_t\varepsilon_{t-h})=\rho\gamma_{h-1}$, porque $u_t$ no se correlaciona con el pasado. Iterando, $\gamma_h=\rho^h\gamma_0$.
 
 ∎
 
@@ -2544,7 +2544,7 @@ $$
 
 **Proposición 6.3** (Durbin-Watson ≈ 2(1 − ρ̂)). Sea $r_1=\sum_{t=2}^ne_te_{t-1}\big/\sum_{t=1}^ne_t^2$. Entonces $d=2(1-r_1)-\dfrac{e_1^2+e_n^2}{\sum e_t^2}$, de modo que $d\approx2(1-r_1)$ con $0\le d\le4$ en esencia: cerca de 2 no hay autocorrelación, cerca de 0 es positiva y fuerte, cerca de 4 es negativa y fuerte.
 
-**Demostración · [Proposición 6.3](https://aaramirez.github.io/mate-econometria/06-autocorrelacion.html#eco06-dw).** Se desarrolla el cuadrado: $\sum_{t=2}^n(e_t-e_{t-1})^2=\sum_{t=2}^ne_t^2+\sum_{t=2}^ne_{t-1}^2-2\sum_{t=2}^ne_te_{t-1}$. Pero $\sum_{t=2}^ne_t^2=S-e_1^2$ y $\sum_{t=2}^ne_{t-1}^2=S-e_n^2$, con $S=\sum_{t=1}^ne_t^2$. Entonces el numerador es $2S-e_1^2-e_n^2-2\sum e_te_{t-1}$, y dividiendo entre $S$ sale la fórmula. Como $e_1^2+e_n^2$ es un término de dos datos entre $n$, se pierde con $n$ grande. $\blacksquare$
+**Demostración · [Proposición 6.3](https://aaramirez.github.io/mate-econometria/06-autocorrelacion.html#eco06-dw).** Se desarrolla el cuadrado: $\sum_{t=2}^n(e_t-e_{t-1})^2=\sum_{t=2}^ne_t^2+\sum_{t=2}^ne_{t-1}^2-2\sum_{t=2}^ne_te_{t-1}$. Pero $\sum_{t=2}^ne_t^2=S-e_1^2$ y $\sum_{t=2}^ne_{t-1}^2=S-e_n^2$, con $S=\sum_{t=1}^ne_t^2$. Entonces el numerador es $2S-e_1^2-e_n^2-2\sum e_te_{t-1}$, y dividiendo entre $S$ sale la fórmula. Como $e_1^2+e_n^2$ es un término de dos datos entre $n$, se pierde con $n$ grande.
 
 ∎
 
@@ -2615,7 +2615,7 @@ El inconveniente es la **primera observación**: no hay $y_0$ y se pierde. En mu
 
 **Proposición 6.5** (la transformación de Prais-Winsten). Sea $P$ la matriz de $n\times n$ con primera fila $\bigl(\sqrt{1-\rho^2},0,\dots,0\bigr)$ y, para $t\ge2$, fila $t$ con $-\rho$ en la columna $t-1$ y $1$ en la columna $t$. Si $\varepsilon$ es AR(1) estacionario con $\operatorname{Var}(\varepsilon)=\sigma_\varepsilon^2\Omega$, entonces $P\Omega P^\top=(1-\rho^2)I$, es decir, $\Omega^{-1}=P^\top P/(1-\rho^2)$, y $P\varepsilon$ tiene varianza $\sigma_u^2I$.
 
-**Demostración · [Proposición 6.5](https://aaramirez.github.io/mate-econometria/06-autocorrelacion.html#eco06-pw).** Sea $\varepsilon^*=P\varepsilon$. Para $t\ge2$, $\varepsilon^*_t=\varepsilon_t-\rho\varepsilon_{t-1}=u_t$, con varianza $\sigma_u^2$. Para $t=1$, $\varepsilon^*_1=\sqrt{1-\rho^2}\,\varepsilon_1$ con varianza $(1-\rho^2)\sigma_u^2/(1-\rho^2)=\sigma_u^2$, por [(6.1)](https://aaramirez.github.io/mate-econometria/06-autocorrelacion.html#eq:eco06-ar1). Falta que no se correlacionen: para $t\ge2$ y $s<t$, $\operatorname{Cov}(u_t,\varepsilon_s)=0$ porque $u_t$ no se correlaciona con el pasado; como $\varepsilon^*_s$ es combinación de $\varepsilon_s$ y $\varepsilon_{s-1}$, $\operatorname{Cov}(u_t,\varepsilon^*_s)=0$ para $s<t$. Entonces $\operatorname{Var}(\varepsilon^*)=\sigma_u^2I$. Como $\operatorname{Var}(\varepsilon^*)=P\operatorname{Var}(\varepsilon)P^\top=\sigma_\varepsilon^2P\Omega P^\top$ y $\sigma_\varepsilon^2=\sigma_u^2/(1-\rho^2)$, resulta $P\Omega P^\top=(1-\rho^2)I$. $\blacksquare$
+**Demostración · [Proposición 6.5](https://aaramirez.github.io/mate-econometria/06-autocorrelacion.html#eco06-pw).** Sea $\varepsilon^*=P\varepsilon$. Para $t\ge2$, $\varepsilon^*_t=\varepsilon_t-\rho\varepsilon_{t-1}=u_t$, con varianza $\sigma_u^2$. Para $t=1$, $\varepsilon^*_1=\sqrt{1-\rho^2}\,\varepsilon_1$ con varianza $(1-\rho^2)\sigma_u^2/(1-\rho^2)=\sigma_u^2$, por [(6.1)](https://aaramirez.github.io/mate-econometria/06-autocorrelacion.html#eq:eco06-ar1). Falta que no se correlacionen: para $t\ge2$ y $s<t$, $\operatorname{Cov}(u_t,\varepsilon_s)=0$ porque $u_t$ no se correlaciona con el pasado; como $\varepsilon^*_s$ es combinación de $\varepsilon_s$ y $\varepsilon_{s-1}$, $\operatorname{Cov}(u_t,\varepsilon^*_s)=0$ para $s<t$. Entonces $\operatorname{Var}(\varepsilon^*)=\sigma_u^2I$. Como $\operatorname{Var}(\varepsilon^*)=P\operatorname{Var}(\varepsilon)P^\top=\sigma_\varepsilon^2P\Omega P^\top$ y $\sigma_\varepsilon^2=\sigma_u^2/(1-\rho^2)$, resulta $P\Omega P^\top=(1-\rho^2)I$.
 
 ∎
 
@@ -2907,7 +2907,7 @@ Se usan la ley de los grandes números y el límite en probabilidad ([Probabilid
 
 **Teorema 7.1** (inconsistencia de MCO). Si $\operatorname{E}[x_iu_i]=q$, entonces $\operatorname{plim}\hat\beta_{MCO}=\beta+Q^{-1}q$. En regresión simple con constante, la pendiente converge a $\beta+\operatorname{Cov}(x,u)/\operatorname{Var}(x)$. Si $q=0$, MCO es consistente; si $q\ne0$, no lo es, por grande que sea $n$.
 
-**Demostración · [Teorema 7.1](https://aaramirez.github.io/mate-econometria/07-variables-instrumentales.html#eco07-incons).** Se sustituye $y=X\beta+u$ en $\hat\beta=(X^\top X)^{-1}X^\top y$ y queda $\hat\beta-\beta=\bigl(\tfrac1nX^\top X\bigr)^{-1}\tfrac1nX^\top u$. Por la ley de los grandes números, $\frac1nX^\top X\to Q$ y $\frac1nX^\top u\to q$ en probabilidad. La inversa de matrices es continua en las matrices invertibles, y el producto de límites en probabilidad es el límite del producto (teorema de Slutsky), de modo que $\hat\beta-\beta\to Q^{-1}q$. En regresión simple con constante, $Q$ se reduce a $\operatorname{Var}(x)$ y $q$ a $\operatorname{Cov}(x,u)$ una vez centrados los datos. $\blacksquare$
+**Demostración · [Teorema 7.1](https://aaramirez.github.io/mate-econometria/07-variables-instrumentales.html#eco07-incons).** Se sustituye $y=X\beta+u$ en $\hat\beta=(X^\top X)^{-1}X^\top y$ y queda $\hat\beta-\beta=\bigl(\tfrac1nX^\top X\bigr)^{-1}\tfrac1nX^\top u$. Por la ley de los grandes números, $\frac1nX^\top X\to Q$ y $\frac1nX^\top u\to q$ en probabilidad. La inversa de matrices es continua en las matrices invertibles, y el producto de límites en probabilidad es el límite del producto (teorema de Slutsky), de modo que $\hat\beta-\beta\to Q^{-1}q$. En regresión simple con constante, $Q$ se reduce a $\operatorname{Var}(x)$ y $q$ a $\operatorname{Cov}(x,u)$ una vez centrados los datos.
 
 ∎
 
@@ -2921,7 +2921,7 @@ $$
 \operatorname{plim}\hat\beta=\beta\,\frac{\sigma_*^2}{\sigma_*^2+\sigma_e^2}=\lambda\beta,\qquad 0<\lambda\le1 .\tag{7.1}
 $$
 
-**Demostración · [Proposición 7.2](https://aaramirez.github.io/mate-econometria/07-variables-instrumentales.html#eco07-atenua).** Como $x^{*}=x-e$, el modelo en términos de lo observado es $y=\beta x+(u-\beta e)$: el error es $v=u-\beta e$. Entonces $\operatorname{Cov}(x,v)=\operatorname{Cov}(x^{*}+e,\,u-\beta e)=-\beta\sigma_e^2$, porque $x^{*}$ y $u$ son independientes de $e$ y de $u$, y $\operatorname{Var}(x)=\sigma_*^2+\sigma_e^2$. Por el teorema [Teorema 7.1](https://aaramirez.github.io/mate-econometria/07-variables-instrumentales.html#eco07-incons), $\operatorname{plim}\hat\beta=\beta-\beta\sigma_e^2/(\sigma_*^2+\sigma_e^2)=\beta\sigma_*^2/(\sigma_*^2+\sigma_e^2)$. $\blacksquare$
+**Demostración · [Proposición 7.2](https://aaramirez.github.io/mate-econometria/07-variables-instrumentales.html#eco07-atenua).** Como $x^{*}=x-e$, el modelo en términos de lo observado es $y=\beta x+(u-\beta e)$: el error es $v=u-\beta e$. Entonces $\operatorname{Cov}(x,v)=\operatorname{Cov}(x^{*}+e,\,u-\beta e)=-\beta\sigma_e^2$, porque $x^{*}$ y $u$ son independientes de $e$ y de $u$, y $\operatorname{Var}(x)=\sigma_*^2+\sigma_e^2$. Por el teorema [Teorema 7.1](https://aaramirez.github.io/mate-econometria/07-variables-instrumentales.html#eco07-incons), $\operatorname{plim}\hat\beta=\beta-\beta\sigma_e^2/(\sigma_*^2+\sigma_e^2)=\beta\sigma_*^2/(\sigma_*^2+\sigma_e^2)$.
 
 ∎
 
@@ -2969,7 +2969,7 @@ Si hay tantos instrumentos como regresores ($m=k$), la condición de momentos $\
 
 **Teorema 7.5** (consistencia de VI). Si $\operatorname{E}[z_iu_i]=0$ y $\operatorname{E}[z_ix_i^\top]=\Sigma_{zx}$ es invertible, $\hat\beta_{VI}$ es consistente. Si además $\operatorname{Var}(u\mid z)=\sigma^2$, su varianza asintótica se estima con $\hat\sigma^2(Z^\top X)^{-1}Z^\top Z(X^\top Z)^{-1}$, con $\hat\sigma^2=\frac1{n-k}\sum(y_i-x_i^\top\hat\beta_{VI})^2$.
 
-**Demostración · [Teorema 7.5](https://aaramirez.github.io/mate-econometria/07-variables-instrumentales.html#eco07-vi-cons).** Con $y=X\beta+u$, $\hat\beta_{VI}-\beta=(Z^\top X)^{-1}Z^\top u=\bigl(\tfrac1nZ^\top X\bigr)^{-1}\tfrac1nZ^\top u$. Por la ley de los grandes números, $\frac1nZ^\top X\to\Sigma_{zx}$ y $\frac1nZ^\top u\to\operatorname{E}[z_iu_i]=0$. Como $\Sigma_{zx}$ es invertible, el límite del producto es $\Sigma_{zx}^{-1}\cdot0=0$. Para la varianza, $\hat\beta_{VI}-\beta=(Z^\top X)^{-1}Z^\top u$ tiene covarianza $\sigma^2(Z^\top X)^{-1}Z^\top Z(X^\top Z)^{-1}$ si $\operatorname{Var}(u)=\sigma^2I$. $\blacksquare$
+**Demostración · [Teorema 7.5](https://aaramirez.github.io/mate-econometria/07-variables-instrumentales.html#eco07-vi-cons).** Con $y=X\beta+u$, $\hat\beta_{VI}-\beta=(Z^\top X)^{-1}Z^\top u=\bigl(\tfrac1nZ^\top X\bigr)^{-1}\tfrac1nZ^\top u$. Por la ley de los grandes números, $\frac1nZ^\top X\to\Sigma_{zx}$ y $\frac1nZ^\top u\to\operatorname{E}[z_iu_i]=0$. Como $\Sigma_{zx}$ es invertible, el límite del producto es $\Sigma_{zx}^{-1}\cdot0=0$. Para la varianza, $\hat\beta_{VI}-\beta=(Z^\top X)^{-1}Z^\top u$ tiene covarianza $\sigma^2(Z^\top X)^{-1}Z^\top Z(X^\top Z)^{-1}$ si $\operatorname{Var}(u)=\sigma^2I$.
 
 ∎
 
@@ -2981,7 +2981,7 @@ Cuando hay **más instrumentos que regresores** ($m>k$), $Z^\top X$ no es cuadra
 
 **Proposición 7.7** (MC2E es VI con los ajustados como instrumento). $\hat\beta_{MC2E}=(\hat X^\top X)^{-1}\hat X^\top y=(\hat X^\top\hat X)^{-1}\hat X^\top y$. Es decir: MC2E es el estimador VI que usa $\hat X$ como instrumento, y es la regresión de $y$ sobre $\hat X$. Si $m=k$, coincide con $\hat\beta_{VI}$.
 
-**Demostración · [Proposición 7.7](https://aaramirez.github.io/mate-econometria/07-variables-instrumentales.html#eco07-equiv).** $P_Z$ es simétrica e idempotente, así que $\hat X^\top X=X^\top P_ZX$ y $\hat X^\top\hat X=X^\top P_Z^\top P_ZX=X^\top P_ZX$. Por tanto, $(X^\top P_ZX)^{-1}X^\top P_Zy=(\hat X^\top X)^{-1}\hat X^\top y=(\hat X^\top\hat X)^{-1}\hat X^\top y$. Si $m=k$ y $Z^\top X$ es invertible, $X^\top P_ZX=X^\top Z(Z^\top Z)^{-1}Z^\top X$ se factoriza como producto de tres matrices cuadradas invertibles, y $(X^\top P_ZX)^{-1}X^\top P_Zy=(Z^\top X)^{-1}Z^\top Z\,(X^\top Z)^{-1}X^\top Z(Z^\top Z)^{-1}Z^\top y=(Z^\top X)^{-1}Z^\top y$. $\blacksquare$
+**Demostración · [Proposición 7.7](https://aaramirez.github.io/mate-econometria/07-variables-instrumentales.html#eco07-equiv).** $P_Z$ es simétrica e idempotente, así que $\hat X^\top X=X^\top P_ZX$ y $\hat X^\top\hat X=X^\top P_Z^\top P_ZX=X^\top P_ZX$. Por tanto, $(X^\top P_ZX)^{-1}X^\top P_Zy=(\hat X^\top X)^{-1}\hat X^\top y=(\hat X^\top\hat X)^{-1}\hat X^\top y$. Si $m=k$ y $Z^\top X$ es invertible, $X^\top P_ZX=X^\top Z(Z^\top Z)^{-1}Z^\top X$ se factoriza como producto de tres matrices cuadradas invertibles, y $(X^\top P_ZX)^{-1}X^\top P_Zy=(Z^\top X)^{-1}Z^\top Z\,(X^\top Z)^{-1}X^\top Z(Z^\top Z)^{-1}Z^\top y=(Z^\top X)^{-1}Z^\top y$.
 
 ∎
 
@@ -3124,7 +3124,7 @@ Si el regresor resultara exógeno, MCO sería preferible: es más preciso. ¿Có
 
 **Lema 7.9** (varianza de la diferencia). Sea $\hat\beta_0$ un estimador eficiente bajo $H_0$ y $\hat\beta_1$ otro consistente bajo $H_0$ y bajo la alternativa. Bajo $H_0$, $\operatorname{Cov}(\hat\beta_0,\hat\beta_1)=\operatorname{Var}(\hat\beta_0)$ y por tanto $\operatorname{Var}(\hat\beta_1-\hat\beta_0)=\operatorname{Var}(\hat\beta_1)-\operatorname{Var}(\hat\beta_0)$.
 
-**Demostración · [Lema 7.9](https://aaramirez.github.io/mate-econometria/07-variables-instrumentales.html#eco07-hausman).** Sea $q=\hat\beta_1-\hat\beta_0$ y, para un escalar $a$, $\hat\beta_a=\hat\beta_0+aq$, que también es consistente bajo $H_0$. Su varianza es $\operatorname{Var}(\hat\beta_0)+2a\operatorname{Cov}(\hat\beta_0,q)+a^2\operatorname{Var}(q)$. Como $\hat\beta_0$ es eficiente, $a=0$ la minimiza; la derivada en $a=0$ debe anularse, y es $2\operatorname{Cov}(\hat\beta_0,q)$. Entonces $\operatorname{Cov}(\hat\beta_0,q)=0$, es decir $\operatorname{Cov}(\hat\beta_0,\hat\beta_1)=\operatorname{Var}(\hat\beta_0)$. Luego $\operatorname{Var}(q)=\operatorname{Var}(\hat\beta_1)+\operatorname{Var}(\hat\beta_0)-2\operatorname{Cov}(\hat\beta_0,\hat\beta_1)=\operatorname{Var}(\hat\beta_1)-\operatorname{Var}(\hat\beta_0)$. $\blacksquare$
+**Demostración · [Lema 7.9](https://aaramirez.github.io/mate-econometria/07-variables-instrumentales.html#eco07-hausman).** Sea $q=\hat\beta_1-\hat\beta_0$ y, para un escalar $a$, $\hat\beta_a=\hat\beta_0+aq$, que también es consistente bajo $H_0$. Su varianza es $\operatorname{Var}(\hat\beta_0)+2a\operatorname{Cov}(\hat\beta_0,q)+a^2\operatorname{Var}(q)$. Como $\hat\beta_0$ es eficiente, $a=0$ la minimiza; la derivada en $a=0$ debe anularse, y es $2\operatorname{Cov}(\hat\beta_0,q)$. Entonces $\operatorname{Cov}(\hat\beta_0,q)=0$, es decir $\operatorname{Cov}(\hat\beta_0,\hat\beta_1)=\operatorname{Var}(\hat\beta_0)$. Luego $\operatorname{Var}(q)=\operatorname{Var}(\hat\beta_1)+\operatorname{Var}(\hat\beta_0)-2\operatorname{Cov}(\hat\beta_0,\hat\beta_1)=\operatorname{Var}(\hat\beta_1)-\operatorname{Var}(\hat\beta_0)$.
 
 ∎
 
@@ -3186,7 +3186,7 @@ $$
 
 **Proposición 7.10** (VI, MC2E y MCO son casos del MGM). (a) Si $m=k$ y $Z^\top X$ es invertible, cualquier $W$ da $\hat\beta_{VI}$. (b) Con $W=(\frac1nZ^\top Z)^{-1}$, $\hat\beta_{MGM}=\hat\beta_{MC2E}$. (c) Con $Z=X$, es MCO.
 
-**Demostración · [Proposición 7.10](https://aaramirez.github.io/mate-econometria/07-variables-instrumentales.html#eco07-mgm-casos).** (a) $g_n(\beta)=0$ tiene la solución $\beta=(Z^\top X)^{-1}Z^\top y$, y ahí el criterio vale cero, su mínimo, para cualquier $W$ definida positiva; esa solución es única porque $Z^\top X$ es invertible. (b) El criterio es $\frac1n(y-X\beta)^\top Z(Z^\top Z)^{-1}Z^\top(y-X\beta)=\frac1n(y-X\beta)^\top P_Z(y-X\beta)$. Se deriva respecto de $\beta$ y se iguala a cero: $X^\top P_Z(y-X\beta)=0$, es decir $\beta=(X^\top P_ZX)^{-1}X^\top P_Zy$. (c) Con $Z=X$, $P_Z=P_X$ y la condición del caso (b) se reduce a $X^\top(y-X\beta)=0$, las ecuaciones normales. $\blacksquare$
+**Demostración · [Proposición 7.10](https://aaramirez.github.io/mate-econometria/07-variables-instrumentales.html#eco07-mgm-casos).** (a) $g_n(\beta)=0$ tiene la solución $\beta=(Z^\top X)^{-1}Z^\top y$, y ahí el criterio vale cero, su mínimo, para cualquier $W$ definida positiva; esa solución es única porque $Z^\top X$ es invertible. (b) El criterio es $\frac1n(y-X\beta)^\top Z(Z^\top Z)^{-1}Z^\top(y-X\beta)=\frac1n(y-X\beta)^\top P_Z(y-X\beta)$. Se deriva respecto de $\beta$ y se iguala a cero: $X^\top P_Z(y-X\beta)=0$, es decir $\beta=(X^\top P_ZX)^{-1}X^\top P_Zy$. (c) Con $Z=X$, $P_Z=P_X$ y la condición del caso (b) se reduce a $X^\top(y-X\beta)=0$, las ecuaciones normales.
 
 ∎
 
@@ -3344,7 +3344,7 @@ El coeficiente $\beta_j$ es el efecto sobre $y_t$ de $x_{t-j}$, y la sucesión $
 
 **Proposición 8.2** (multiplicadores). En [(8.1)](https://aaramirez.github.io/mate-econometria/08-modelos-dinamicos.html#eq:eco08-dl), (a) un aumento de una unidad de $x$ solo en el periodo $s$ cambia $y_{s+j}$ en $\beta_j$; el **multiplicador de impacto** (*impact multiplier*) es $\beta_0$. (b) Un aumento permanente de una unidad desde $s$ cambia $y_{s+k}$ en $\sum_{j=0}^{k}\beta_j$ (el **multiplicador intermedio** de $k$ periodos), que desde $k=m$ vale $\beta(1)=\sum_{j=0}^m\beta_j$, el **multiplicador de largo plazo** (*long-run multiplier*).
 
-**Demostración · [Proposición 8.2](https://aaramirez.github.io/mate-econometria/08-modelos-dinamicos.html#eco08-mult).** (a) Se compara dos trayectorias de $x$ que difieren en $\delta=1$ solo en $s$. El único término de $y_{s+j}$ que cambia es $\beta_jx_{s}$, porque $x_s$ aparece en $y_{s+j}$ solo con el coeficiente $\beta_j$. (b) Con un aumento permanente, $x_{s+k-j}$ aumenta en $1$ para todos los $j$ tales que $s+k-j\ge s$, es decir $j\le k$, y no cambia para $j>k$. Entonces $y_{s+k}$ cambia en $\sum_{j\le k}\beta_j$. Para $k\ge m$ entran todos los coeficientes. $\blacksquare$
+**Demostración · [Proposición 8.2](https://aaramirez.github.io/mate-econometria/08-modelos-dinamicos.html#eco08-mult).** (a) Se compara dos trayectorias de $x$ que difieren en $\delta=1$ solo en $s$. El único término de $y_{s+j}$ que cambia es $\beta_jx_{s}$, porque $x_s$ aparece en $y_{s+j}$ solo con el coeficiente $\beta_j$. (b) Con un aumento permanente, $x_{s+k-j}$ aumenta en $1$ para todos los $j$ tales que $s+k-j\ge s$, es decir $j\le k$, y no cambia para $j>k$. Entonces $y_{s+k}$ cambia en $\sum_{j\le k}\beta_j$. Para $k\ge m$ entran todos los coeficientes.
 
 ∎
 
@@ -3366,7 +3366,7 @@ $$
 
 El multiplicador de largo plazo es $\beta_0/(1-\lambda)$.
 
-**Demostración · [Proposición 8.3](https://aaramirez.github.io/mate-econometria/08-modelos-dinamicos.html#eco08-koyck).** Se rezaga la ecuación un periodo y se multiplica por $\lambda$: $\lambda y_{t-1}=\lambda\alpha+\beta_0\sum_{j\ge0}\lambda^{j+1}x_{t-1-j}+\lambda u_{t-1}$. La suma de la derecha es $\sum_{i\ge1}\lambda^{i}x_{t-i}$. Se resta de la original: las sumas se cancelan salvo el primer término, $\beta_0x_t$. Queda $y_t-\lambda y_{t-1}=\alpha(1-\lambda)+\beta_0x_t+u_t-\lambda u_{t-1}$. El multiplicador de largo plazo es $\sum_j\beta_0\lambda^j=\beta_0/(1-\lambda)$, la suma de una serie geométrica. $\blacksquare$
+**Demostración · [Proposición 8.3](https://aaramirez.github.io/mate-econometria/08-modelos-dinamicos.html#eco08-koyck).** Se rezaga la ecuación un periodo y se multiplica por $\lambda$: $\lambda y_{t-1}=\lambda\alpha+\beta_0\sum_{j\ge0}\lambda^{j+1}x_{t-1-j}+\lambda u_{t-1}$. La suma de la derecha es $\sum_{i\ge1}\lambda^{i}x_{t-i}$. Se resta de la original: las sumas se cancelan salvo el primer término, $\beta_0x_t$. Queda $y_t-\lambda y_{t-1}=\alpha(1-\lambda)+\beta_0x_t+u_t-\lambda u_{t-1}$. El multiplicador de largo plazo es $\sum_j\beta_0\lambda^j=\beta_0/(1-\lambda)$, la suma de una serie geométrica.
 
 ∎
 
@@ -3374,7 +3374,7 @@ Dos resúmenes del perfil: cuánto tarda en ocurrir el efecto. El **rezago medio
 
 **Proposición 8.4** (rezago medio y mediano de Koyck). Con pesos $w_j=(1-\lambda)\lambda^j$ (los $\beta_j$ divididos entre $\sum\beta_j$), el rezago medio es $\sum_jjw_j=\lambda/(1-\lambda)$. Si el efecto de $j$ se reparte en el intervalo $[j,j+1)$, la fracción del efecto ocurrida antes de $m$ es $1-\lambda^m$, y la **mediana** es $m=-\log2/\log\lambda$.
 
-**Demostración · [Proposición 8.4](https://aaramirez.github.io/mate-econometria/08-modelos-dinamicos.html#eco08-medio).** Sea $S(\lambda)=\sum_{j\ge0}\lambda^j=1/(1-\lambda)$. Derivando término a término, $\sum_{j\ge1}j\lambda^{j-1}=1/(1-\lambda)^2$, así que $\sum_jj\lambda^j=\lambda/(1-\lambda)^2$. Entonces $\sum_jjw_j=(1-\lambda)\lambda/(1-\lambda)^2=\lambda/(1-\lambda)$. Para la mediana, $\sum_{j<m}w_j=(1-\lambda)(1-\lambda^m)/(1-\lambda)=1-\lambda^m$; igualada a $1/2$ da $\lambda^m=1/2$ y $m=\log(1/2)/\log\lambda$. $\blacksquare$
+**Demostración · [Proposición 8.4](https://aaramirez.github.io/mate-econometria/08-modelos-dinamicos.html#eco08-medio).** Sea $S(\lambda)=\sum_{j\ge0}\lambda^j=1/(1-\lambda)$. Derivando término a término, $\sum_{j\ge1}j\lambda^{j-1}=1/(1-\lambda)^2$, así que $\sum_jj\lambda^j=\lambda/(1-\lambda)^2$. Entonces $\sum_jjw_j=(1-\lambda)\lambda/(1-\lambda)^2=\lambda/(1-\lambda)$. Para la mediana, $\sum_{j<m}w_j=(1-\lambda)(1-\lambda^m)/(1-\lambda)=1-\lambda^m$; igualada a $1/2$ da $\lambda^m=1/2$ y $m=\log(1/2)/\log\lambda$.
 
 ∎
 
@@ -3432,7 +3432,7 @@ $$
 y_t=\alpha\gamma+(1-\gamma)\,y_{t-1}+\beta\gamma\,x_t+v_t,\qquad v_t=u_t-(1-\gamma)u_{t-1}.\tag{8.5}
 $$
 
-**Demostración · [Proposición 8.6](https://aaramirez.github.io/mate-econometria/08-modelos-dinamicos.html#eco08-ea-forma).** Se rezaga $y_t=\alpha+\beta x_t^{*}+u_t$ y se multiplica por $(1-\gamma)$: $(1-\gamma)y_{t-1}=(1-\gamma)\alpha+\beta(1-\gamma)x_{t-1}^{*}+(1-\gamma)u_{t-1}$. Restando, $y_t-(1-\gamma)y_{t-1}=\alpha\gamma+\beta\bigl(x_t^{*}-(1-\gamma)x_{t-1}^{*}\bigr)+u_t-(1-\gamma)u_{t-1}$. De la regla [(8.4)](https://aaramirez.github.io/mate-econometria/08-modelos-dinamicos.html#eq:eco08-ea), $x_t^{*}-(1-\gamma)x_{t-1}^{*}=\gamma x_t$. Se sustituye. $\blacksquare$
+**Demostración · [Proposición 8.6](https://aaramirez.github.io/mate-econometria/08-modelos-dinamicos.html#eco08-ea-forma).** Se rezaga $y_t=\alpha+\beta x_t^{*}+u_t$ y se multiplica por $(1-\gamma)$: $(1-\gamma)y_{t-1}=(1-\gamma)\alpha+\beta(1-\gamma)x_{t-1}^{*}+(1-\gamma)u_{t-1}$. Restando, $y_t-(1-\gamma)y_{t-1}=\alpha\gamma+\beta\bigl(x_t^{*}-(1-\gamma)x_{t-1}^{*}\bigr)+u_t-(1-\gamma)u_{t-1}$. De la regla [(8.4)](https://aaramirez.github.io/mate-econometria/08-modelos-dinamicos.html#eq:eco08-ea), $x_t^{*}-(1-\gamma)x_{t-1}^{*}=\gamma x_t$. Se sustituye.
 
 ∎
 
@@ -3464,7 +3464,7 @@ $$
 
 El error $\delta u_t$ es ruido blanco si $u_t$ lo es.
 
-**Demostración · [Proposición 8.8](https://aaramirez.github.io/mate-econometria/08-modelos-dinamicos.html#eco08-ap-forma).** De la regla, $y_t=(1-\delta)y_{t-1}+\delta y_t^{*}$. Se sustituye $y_t^{*}=\alpha+\beta x_t+u_t$ y queda [(8.6)](https://aaramirez.github.io/mate-econometria/08-modelos-dinamicos.html#eq:eco08-ap-forma). $\blacksquare$
+**Demostración · [Proposición 8.8](https://aaramirez.github.io/mate-econometria/08-modelos-dinamicos.html#eco08-ap-forma).** De la regla, $y_t=(1-\delta)y_{t-1}+\delta y_t^{*}$. Se sustituye $y_t^{*}=\alpha+\beta x_t+u_t$ y queda [(8.6)](https://aaramirez.github.io/mate-econometria/08-modelos-dinamicos.html#eq:eco08-ap-forma).
 
 ∎
 
@@ -3590,7 +3590,7 @@ $$
 \operatorname{plim}\hat\phi=\phi+\frac{\rho\,(1-\phi^2)}{1+\phi\rho}.\tag{8.7}
 $$
 
-**Demostración · [Teorema 8.9](https://aaramirez.github.io/mate-econometria/08-modelos-dinamicos.html#eco08-incons).** Por la inconsistencia de MCO del [cap. 7](https://aaramirez.github.io/mate-econometria/07-variables-instrumentales.html), $\operatorname{plim}\hat\phi-\phi=\operatorname{Cov}(y_{t-1},u_t)/\operatorname{Var}(y_{t-1})$. Sea $\sigma_u^2=\operatorname{Var}(u_t)=\sigma_\varepsilon^2/(1-\rho^2)$ y $c=\operatorname{Cov}(y_t,u_t)$. (i) Como $u_t=\rho u_{t-1}+\varepsilon_t$ y $\varepsilon_t$ es independiente de $y_{t-1}$, $\operatorname{Cov}(y_{t-1},u_t)=\rho\operatorname{Cov}(y_{t-1},u_{t-1})=\rho c$. (ii) De $y_t=\phi y_{t-1}+u_t$: $c=\phi\operatorname{Cov}(y_{t-1},u_t)+\sigma_u^2=\phi\rho c+\sigma_u^2$, de donde $c=\sigma_u^2/(1-\phi\rho)$. (iii) Elevando $y_t=\phi y_{t-1}+u_t$ al cuadrado: $\operatorname{Var}(y)(1-\phi^2)=\sigma_u^2+2\phi\rho c=\sigma_u^2\,(1+\phi\rho)/(1-\phi\rho)$. Dividiendo (i) con $c$ de (ii) entre $\operatorname{Var}(y)$ de (iii): $\dfrac{\rho\sigma_u^2/(1-\phi\rho)}{\sigma_u^2(1+\phi\rho)/[(1-\phi\rho)(1-\phi^2)]}=\dfrac{\rho(1-\phi^2)}{1+\phi\rho}$. $\blacksquare$
+**Demostración · [Teorema 8.9](https://aaramirez.github.io/mate-econometria/08-modelos-dinamicos.html#eco08-incons).** Por la inconsistencia de MCO del [cap. 7](https://aaramirez.github.io/mate-econometria/07-variables-instrumentales.html), $\operatorname{plim}\hat\phi-\phi=\operatorname{Cov}(y_{t-1},u_t)/\operatorname{Var}(y_{t-1})$. Sea $\sigma_u^2=\operatorname{Var}(u_t)=\sigma_\varepsilon^2/(1-\rho^2)$ y $c=\operatorname{Cov}(y_t,u_t)$. (i) Como $u_t=\rho u_{t-1}+\varepsilon_t$ y $\varepsilon_t$ es independiente de $y_{t-1}$, $\operatorname{Cov}(y_{t-1},u_t)=\rho\operatorname{Cov}(y_{t-1},u_{t-1})=\rho c$. (ii) De $y_t=\phi y_{t-1}+u_t$: $c=\phi\operatorname{Cov}(y_{t-1},u_t)+\sigma_u^2=\phi\rho c+\sigma_u^2$, de donde $c=\sigma_u^2/(1-\phi\rho)$. (iii) Elevando $y_t=\phi y_{t-1}+u_t$ al cuadrado: $\operatorname{Var}(y)(1-\phi^2)=\sigma_u^2+2\phi\rho c=\sigma_u^2\,(1+\phi\rho)/(1-\phi\rho)$. Dividiendo (i) con $c$ de (ii) entre $\operatorname{Var}(y)$ de (iii): $\dfrac{\rho\sigma_u^2/(1-\phi\rho)}{\sigma_u^2(1+\phi\rho)/[(1-\phi\rho)(1-\phi^2)]}=\dfrac{\rho(1-\phi^2)}{1+\phi\rho}$.
 
 ∎
 
@@ -3776,7 +3776,7 @@ $$
 \operatorname{plim}\hat\beta_d^{\,\text{MCO}}=\beta_d+\frac{\sigma_u^2\,(\beta_s-\beta_d)}{\delta^2\sigma_L^2+\sigma_u^2+\sigma_v^2}.\tag{9.2}
 $$
 
-**Demostración · [Proposición 9.1](https://aaramirez.github.io/mate-econometria/09-ecuaciones-simultaneas.html#eco09-sesgo).** Se iguala la demanda con la oferta: $\beta_dp+u=\beta_sp+\delta L+v$ (las constantes se omiten, trabajando con variables centradas). Despejando, $p=\dfrac{\delta L+v-u}{\beta_d-\beta_s}$. MCO converge a $\beta_d+\operatorname{Cov}(p,u)/\operatorname{Var}(p)$, porque $q=\beta_dp+u$ y $\hat\beta=\operatorname{Cov}(p,q)/\operatorname{Var}(p)$. Como $L$, $u$ y $v$ son independientes, $\operatorname{Cov}(p,u)=\dfrac{-\sigma_u^2}{\beta_d-\beta_s}=\dfrac{\sigma_u^2}{\beta_s-\beta_d}$ y $\operatorname{Var}(p)=\dfrac{\delta^2\sigma_L^2+\sigma_v^2+\sigma_u^2}{(\beta_d-\beta_s)^2}$. Al dividir, $\operatorname{Cov}(p,u)/\operatorname{Var}(p)=\dfrac{\sigma_u^2(\beta_s-\beta_d)}{\delta^2\sigma_L^2+\sigma_u^2+\sigma_v^2}$. $\blacksquare$
+**Demostración · [Proposición 9.1](https://aaramirez.github.io/mate-econometria/09-ecuaciones-simultaneas.html#eco09-sesgo).** Se iguala la demanda con la oferta: $\beta_dp+u=\beta_sp+\delta L+v$ (las constantes se omiten, trabajando con variables centradas). Despejando, $p=\dfrac{\delta L+v-u}{\beta_d-\beta_s}$. MCO converge a $\beta_d+\operatorname{Cov}(p,u)/\operatorname{Var}(p)$, porque $q=\beta_dp+u$ y $\hat\beta=\operatorname{Cov}(p,q)/\operatorname{Var}(p)$. Como $L$, $u$ y $v$ son independientes, $\operatorname{Cov}(p,u)=\dfrac{-\sigma_u^2}{\beta_d-\beta_s}=\dfrac{\sigma_u^2}{\beta_s-\beta_d}$ y $\operatorname{Var}(p)=\dfrac{\delta^2\sigma_L^2+\sigma_v^2+\sigma_u^2}{(\beta_d-\beta_s)^2}$. Al dividir, $\operatorname{Cov}(p,u)/\operatorname{Var}(p)=\dfrac{\sigma_u^2(\beta_s-\beta_d)}{\delta^2\sigma_L^2+\sigma_u^2+\sigma_v^2}$.
 
 ∎
 
@@ -3820,7 +3820,7 @@ $$
 
 con $\operatorname{Var}(v_t)=B^{-1}\Sigma B^{-\top}$ y $v_t$ no correlacionado con $x_t$.
 
-**Demostración · [Proposición 9.3](https://aaramirez.github.io/mate-econometria/09-ecuaciones-simultaneas.html#eco09-reducida).** Se despeja $y_t$ premultiplicando [(9.3)](https://aaramirez.github.io/mate-econometria/09-ecuaciones-simultaneas.html#eco09-estruct) por $B^{-1}$: $y_t=-B^{-1}\Gamma x_t+B^{-1}u_t$. El error $v_t=B^{-1}u_t$ es combinación lineal de $u_t$, así que tiene media cero, no se correlaciona con $x_t$ y su varianza es $B^{-1}\Sigma(B^{-1})^\top$. $\blacksquare$
+**Demostración · [Proposición 9.3](https://aaramirez.github.io/mate-econometria/09-ecuaciones-simultaneas.html#eco09-reducida).** Se despeja $y_t$ premultiplicando [(9.3)](https://aaramirez.github.io/mate-econometria/09-ecuaciones-simultaneas.html#eco09-estruct) por $B^{-1}$: $y_t=-B^{-1}\Gamma x_t+B^{-1}u_t$. El error $v_t=B^{-1}u_t$ es combinación lineal de $u_t$, así que tiene media cero, no se correlaciona con $x_t$ y su varianza es $B^{-1}\Sigma(B^{-1})^\top$.
 
 ∎
 
@@ -3845,7 +3845,7 @@ Dos economistas ven los mismos datos y escriben estructuras distintas con la mis
 
 **Proposición 9.4** (estructuras observacionalmente equivalentes). Sea $F$ cualquier matriz $G\times G$ invertible. El sistema $FB\,y_t+F\Gamma\,x_t=Fu_t$ tiene la misma forma reducida que [(9.3)](https://aaramirez.github.io/mate-econometria/09-ecuaciones-simultaneas.html#eco09-estruct): $-(FB)^{-1}F\Gamma=-B^{-1}\Gamma=\Pi$.
 
-**Demostración · [Proposición 9.4](https://aaramirez.github.io/mate-econometria/09-ecuaciones-simultaneas.html#eco09-equivalentes).** $(FB)^{-1}=B^{-1}F^{-1}$, así que $-(FB)^{-1}F\Gamma=-B^{-1}F^{-1}F\Gamma=-B^{-1}\Gamma$. El error $Fu_t$ tiene covarianza $F\Sigma F^\top$, otra matriz, pero los datos solo ven $y_t$ y $x_t$ y producen la misma $\Pi$ y la misma $\operatorname{Var}(v_t)$ con otra $\Sigma$ compatible. $\blacksquare$
+**Demostración · [Proposición 9.4](https://aaramirez.github.io/mate-econometria/09-ecuaciones-simultaneas.html#eco09-equivalentes).** $(FB)^{-1}=B^{-1}F^{-1}$, así que $-(FB)^{-1}F\Gamma=-B^{-1}F^{-1}F\Gamma=-B^{-1}\Gamma$. El error $Fu_t$ tiene covarianza $F\Sigma F^\top$, otra matriz, pero los datos solo ven $y_t$ y $x_t$ y producen la misma $\Pi$ y la misma $\operatorname{Var}(v_t)$ con otra $\Sigma$ compatible.
 
 ∎
 
@@ -3869,7 +3869,7 @@ La primera fila de $A_E$ es cero (la ecuación 1 las excluye), así que $f^\top 
 
 ($\Leftarrow$) Si $\operatorname{rango}(A_1^*)=G-1$, sus $G-1$ filas son linealmente independientes y $\tilde f^\top A_1^*=0$ solo tiene la solución $\tilde f=0$. Entonces la fila admisible es $f_1\cdot(\text{fila 1 de }A)$, y la normalización fija $f_1=1$: la ecuación es la original, única. Está identificada.
 
-($\Rightarrow$) Si $\operatorname{rango}(A_1^*)<G-1$, las filas de $A_1^*$ son linealmente dependientes y existe $\tilde f\ne0$ con $\tilde f^\top A_1^*=0$. Con $f_1=1$, $f^\top A$ es una ecuación distinta de la 1 (mezcla de las otras con la 1), que respeta las mismas exclusiones y es compatible con $\Pi$. Si su coeficiente en la variable normalizada no valiera 1, se reescala. Hay entonces dos ecuaciones admisibles con los mismos datos: no está identificada. $\blacksquare$
+($\Rightarrow$) Si $\operatorname{rango}(A_1^*)<G-1$, las filas de $A_1^*$ son linealmente dependientes y existe $\tilde f\ne0$ con $\tilde f^\top A_1^*=0$. Con $f_1=1$, $f^\top A$ es una ecuación distinta de la 1 (mezcla de las otras con la 1), que respeta las mismas exclusiones y es compatible con $\Pi$. Si su coeficiente en la variable normalizada no valiera 1, se reescala. Hay entonces dos ecuaciones admisibles con los mismos datos: no está identificada.
 
 ∎
 
@@ -3877,7 +3877,7 @@ El rango es un cálculo con los coeficientes verdaderos, que no se conocen. En l
 
 **Corolario 9.7** (condición de orden). Si la ecuación 1 está identificada, entonces $m\ge G-1$: debe excluir al menos $G-1$ variables. Equivalentemente, $K-K_1\ge G_1-1$: las exógenas excluidas deben ser al menos tantas como las endógenas incluidas del lado derecho.
 
-**Demostración · [Corolario 9.7](https://aaramirez.github.io/mate-econometria/09-ecuaciones-simultaneas.html#eco09-orden).** $A_1^*$ tiene $G-1$ filas y $m$ columnas, y su rango es a lo sumo $\min(G-1,m)$. Para que sea $G-1$ (teorema [Teorema 9.6](https://aaramirez.github.io/mate-econometria/09-ecuaciones-simultaneas.html#eco09-rango)) hace falta $m\ge G-1$. Como $m=(G-G_1)+(K-K_1)$, la desigualdad equivale a $K-K_1\ge G_1-1$. $\blacksquare$
+**Demostración · [Corolario 9.7](https://aaramirez.github.io/mate-econometria/09-ecuaciones-simultaneas.html#eco09-orden).** $A_1^*$ tiene $G-1$ filas y $m$ columnas, y su rango es a lo sumo $\min(G-1,m)$. Para que sea $G-1$ (teorema [Teorema 9.6](https://aaramirez.github.io/mate-econometria/09-ecuaciones-simultaneas.html#eco09-rango)) hace falta $m\ge G-1$. Como $m=(G-G_1)+(K-K_1)$, la desigualdad equivale a $K-K_1\ge G_1-1$.
 
 ∎
 
@@ -3911,7 +3911,7 @@ El nombre «indirecto» sugiere un método aparte, pero es uno que ya se conoce.
 
 **Proposición 9.8** (MCI es VI cuando la ecuación es exacta). Sea la ecuación $y_1=\beta\,y_2+x_1^\top\gamma+u$ con una endógena a la derecha, exactamente identificada por una exógena excluida $z$ (la que está en el sistema, pero no en esta ecuación). El estimador de MCI de $\beta$ es el de variables instrumentales con $z$ como instrumento de $y_2$.
 
-**Demostración · [Proposición 9.8](https://aaramirez.github.io/mate-econometria/09-ecuaciones-simultaneas.html#eco09-mci-vi).** Sean $\tilde y_1$, $\tilde y_2$ y $\tilde z$ los residuos de regresar cada una sobre las exógenas incluidas $x_1$ (Frisch-Waugh-Lovell, [cap. 2](https://aaramirez.github.io/mate-econometria/02-modelo-lineal-con-k-variables.html)). Como la ecuación es exacta, las exógenas del sistema son $x_1$ y $z$ (hay una sola excluida) y la forma reducida de cada endógena es una regresión sobre $[x_1\ z]$. Por Frisch-Waugh-Lovell, el coeficiente de $z$ vale $\hat\pi_{1}=\tilde z^\top\tilde y_1/\tilde z^\top\tilde z$ en la de $y_1$ y $\hat\pi_{2}=\tilde z^\top\tilde y_2/\tilde z^\top\tilde z$ en la de $y_2$. El cociente es $\hat\pi_1/\hat\pi_2=\tilde z^\top\tilde y_1/\tilde z^\top\tilde y_2$. El estimador de VI con instrumento $z$ es $\hat\beta_{VI}=(\tilde z^\top\tilde y_2)^{-1}\tilde z^\top\tilde y_1$ (cap. 7) y se obtiene del mismo cociente. $\blacksquare$
+**Demostración · [Proposición 9.8](https://aaramirez.github.io/mate-econometria/09-ecuaciones-simultaneas.html#eco09-mci-vi).** Sean $\tilde y_1$, $\tilde y_2$ y $\tilde z$ los residuos de regresar cada una sobre las exógenas incluidas $x_1$ (Frisch-Waugh-Lovell, [cap. 2](https://aaramirez.github.io/mate-econometria/02-modelo-lineal-con-k-variables.html)). Como la ecuación es exacta, las exógenas del sistema son $x_1$ y $z$ (hay una sola excluida) y la forma reducida de cada endógena es una regresión sobre $[x_1\ z]$. Por Frisch-Waugh-Lovell, el coeficiente de $z$ vale $\hat\pi_{1}=\tilde z^\top\tilde y_1/\tilde z^\top\tilde z$ en la de $y_1$ y $\hat\pi_{2}=\tilde z^\top\tilde y_2/\tilde z^\top\tilde z$ en la de $y_2$. El cociente es $\hat\pi_1/\hat\pi_2=\tilde z^\top\tilde y_1/\tilde z^\top\tilde y_2$. El estimador de VI con instrumento $z$ es $\hat\beta_{VI}=(\tilde z^\top\tilde y_2)^{-1}\tilde z^\top\tilde y_1$ (cap. 7) y se obtiene del mismo cociente.
 
 ∎
 
@@ -3944,7 +3944,7 @@ $$
 \hat\beta_{MC2E}=\sum_{k=1}^rw_k\,r_k,\qquad w_k=\frac{\hat\pi_{2k}^{\,2}\,s_k}{\sum_j\hat\pi_{2j}^{\,2}\,s_j}.\tag{9.5}
 $$
 
-**Demostración · [Proposición 9.9](https://aaramirez.github.io/mate-econometria/09-ecuaciones-simultaneas.html#eco09-promedio).** Con tildes se indican los residuos de regresar sobre $x_1$. Por Frisch-Waugh-Lovell, la primera etapa produce $\tilde y_2^{\,\text{aj}}=\sum_k\hat\pi_{2k}\tilde z_k$ y $\hat\beta_{MC2E}=\dfrac{(\tilde y_2^{\text{aj}})^\top\tilde y_1}{(\tilde y_2^{\text{aj}})^\top\tilde y_2}$. Por ortogonalidad, $\tilde z_k^\top\tilde y_1=\hat\pi_{1k}s_k$ y $\tilde z_k^\top\tilde y_2=\hat\pi_{2k}s_k$. Entonces el numerador es $\sum_k\hat\pi_{2k}\hat\pi_{1k}s_k$ y el denominador $\sum_k\hat\pi_{2k}^2s_k$; como $\hat\pi_{1k}=r_k\hat\pi_{2k}$, el numerador es $\sum_kr_k\hat\pi_{2k}^2s_k$ y queda [(9.5)](https://aaramirez.github.io/mate-econometria/09-ecuaciones-simultaneas.html#eco09-pesos). $\blacksquare$
+**Demostración · [Proposición 9.9](https://aaramirez.github.io/mate-econometria/09-ecuaciones-simultaneas.html#eco09-promedio).** Con tildes se indican los residuos de regresar sobre $x_1$. Por Frisch-Waugh-Lovell, la primera etapa produce $\tilde y_2^{\,\text{aj}}=\sum_k\hat\pi_{2k}\tilde z_k$ y $\hat\beta_{MC2E}=\dfrac{(\tilde y_2^{\text{aj}})^\top\tilde y_1}{(\tilde y_2^{\text{aj}})^\top\tilde y_2}$. Por ortogonalidad, $\tilde z_k^\top\tilde y_1=\hat\pi_{1k}s_k$ y $\tilde z_k^\top\tilde y_2=\hat\pi_{2k}s_k$. Entonces el numerador es $\sum_k\hat\pi_{2k}\hat\pi_{1k}s_k$ y el denominador $\sum_k\hat\pi_{2k}^2s_k$; como $\hat\pi_{1k}=r_k\hat\pi_{2k}$, el numerador es $\sum_kr_k\hat\pi_{2k}^2s_k$ y queda [(9.5)](https://aaramirez.github.io/mate-econometria/09-ecuaciones-simultaneas.html#eco09-pesos).
 
 ∎
 
@@ -3972,7 +3972,7 @@ donde $M_X$ es la matriz aniquiladora de las exógenas del sistema.
 
 **Proposición 9.10** (MCO y MC2E como casos de la familia κ). Con $\kappa=0$ se obtiene MCO y con $\kappa=1$, MC2E.
 
-**Demostración · [Proposición 9.10](https://aaramirez.github.io/mate-econometria/09-ecuaciones-simultaneas.html#eco09-kappa).** Con $\kappa=0$, $I-\kappa M_X=I$ y queda $(Z^\top Z)^{-1}Z^\top y$, MCO. Con $\kappa=1$, $I-M_X=P_X$, la proyección sobre las exógenas, y el estimador es $(Z^\top P_XZ)^{-1}Z^\top P_Xy=(\hat Z^\top Z)^{-1}\hat Z^\top y$ (porque $P_X$ es simétrica e idempotente), que es el de MC2E. $\blacksquare$
+**Demostración · [Proposición 9.10](https://aaramirez.github.io/mate-econometria/09-ecuaciones-simultaneas.html#eco09-kappa).** Con $\kappa=0$, $I-\kappa M_X=I$ y queda $(Z^\top Z)^{-1}Z^\top y$, MCO. Con $\kappa=1$, $I-M_X=P_X$, la proyección sobre las exógenas, y el estimador es $(Z^\top P_XZ)^{-1}Z^\top P_Xy=(\hat Z^\top Z)^{-1}\hat Z^\top y$ (porque $P_X$ es simétrica e idempotente), que es el de MC2E.
 
 ∎
 
@@ -4274,7 +4274,7 @@ Es la idea de la correa: cada serie lleva su propio paseo, pero el paseo es **co
 
 **Proposición 10.3** (unicidad del vector de cointegración (dos variables)). Si $x_t\sim I(1)$ y $y_t-\beta x_t\sim I(0)$, entonces para cualquier $\beta'\ne\beta$ la combinación $y_t-\beta'x_t$ **no** es estacionaria. El vector de cointegración es único salvo un factor de escala.
 
-**Demostración · [Proposición 10.3](https://aaramirez.github.io/mate-econometria/10-cointegracion.html#eco10-unico).** Suponga que $y_t-\beta x_t=z_t$ e $y_t-\beta'x_t=z_t'$ son las dos estacionarias. Restando, $(\beta'-\beta)\,x_t=z_t-z_t'$. El lado derecho es estacionario, pues es diferencia de dos estacionarias. El lado izquierdo es $(\beta'-\beta)\,x_t$, y $x_t$ es I(1), no estacionario: un múltiplo no nulo de una serie no estacionaria no es estacionario. Esto es una contradicción, a menos que $\beta'-\beta=0$. $\blacksquare$
+**Demostración · [Proposición 10.3](https://aaramirez.github.io/mate-econometria/10-cointegracion.html#eco10-unico).** Suponga que $y_t-\beta x_t=z_t$ e $y_t-\beta'x_t=z_t'$ son las dos estacionarias. Restando, $(\beta'-\beta)\,x_t=z_t-z_t'$. El lado derecho es estacionario, pues es diferencia de dos estacionarias. El lado izquierdo es $(\beta'-\beta)\,x_t$, y $x_t$ es I(1), no estacionario: un múltiplo no nulo de una serie no estacionaria no es estacionario. Esto es una contradicción, a menos que $\beta'-\beta=0$.
 
 ∎
 
@@ -4366,7 +4366,7 @@ $$
 \Delta z_t=(\alpha_y-\beta\alpha_x)\,z_{t-1}+w_t,\qquad w_t=\varepsilon_{y,t}-\beta\varepsilon_{x,t},
 $$
 
-es decir, $z_t=\rho\,z_{t-1}+w_t$ con $\rho=1+(\alpha_y-\beta\alpha_x)$. El error $w_t$ es estacionario (combinación de dos estacionarios). Si $|\rho|<1$, esto es, si $-2<\alpha_y-\beta\alpha_x<0$, se despeja $z_t=\sum_{j\ge0}\rho^j\,w_{t-j}$, una suma con pesos que decrecen geométricamente de un proceso estacionario: $z_t$ es estacionario. Entonces $z_t$ es I(0). Como $x_t$ e $y_t$ son I(1) por hipótesis, $y_t-\beta x_t=z_t$ es I(0): están cointegradas. $\blacksquare$
+es decir, $z_t=\rho\,z_{t-1}+w_t$ con $\rho=1+(\alpha_y-\beta\alpha_x)$. El error $w_t$ es estacionario (combinación de dos estacionarios). Si $|\rho|<1$, esto es, si $-2<\alpha_y-\beta\alpha_x<0$, se despeja $z_t=\sum_{j\ge0}\rho^j\,w_{t-j}$, una suma con pesos que decrecen geométricamente de un proceso estacionario: $z_t$ es estacionario. Entonces $z_t$ es I(0). Como $x_t$ e $y_t$ son I(1) por hipótesis, $y_t-\beta x_t=z_t$ es I(0): están cointegradas.
 
 ∎
 
@@ -4404,7 +4404,7 @@ $$
 
 El efecto de **impacto** es $y_0=b_0d$ y el de **largo plazo** es $\lim_t y_t=\beta d$, que no depende ni de $b_0$ ni de $\lambda$.
 
-**Demostración · [Proposición 10.7](https://aaramirez.github.io/mate-econometria/10-cointegracion.html#eco10-largo).** Sea $w_t=y_t-\beta x_t$ la distancia. En $t=0$, $\Delta y_0=b_0d-\lambda w_{-1}=b_0d$, porque $w_{-1}=0$; entonces $y_0=b_0d$ y $w_0=y_0-\beta d=(b_0-\beta)d$. Para $t\ge1$, $\Delta x_t=0$ y $\Delta y_t=-\lambda w_{t-1}$, de modo que $w_t=w_{t-1}+\Delta y_t-\beta\Delta x_t=(1-\lambda)w_{t-1}$, y por inducción $w_t=(1-\lambda)^t(b_0-\beta)d$. Como $x_t=d$ para $t\ge0$, $y_t=\beta d+w_t$, que es [(10.3)](https://aaramirez.github.io/mate-econometria/10-cointegracion.html#eco10-trayectoria). Con $0<\lambda<1$, $(1-\lambda)^t\to0$ y $y_t\to\beta d$. $\blacksquare$
+**Demostración · [Proposición 10.7](https://aaramirez.github.io/mate-econometria/10-cointegracion.html#eco10-largo).** Sea $w_t=y_t-\beta x_t$ la distancia. En $t=0$, $\Delta y_0=b_0d-\lambda w_{-1}=b_0d$, porque $w_{-1}=0$; entonces $y_0=b_0d$ y $w_0=y_0-\beta d=(b_0-\beta)d$. Para $t\ge1$, $\Delta x_t=0$ y $\Delta y_t=-\lambda w_{t-1}$, de modo que $w_t=w_{t-1}+\Delta y_t-\beta\Delta x_t=(1-\lambda)w_{t-1}$, y por inducción $w_t=(1-\lambda)^t(b_0-\beta)d$. Como $x_t=d$ para $t\ge0$, $y_t=\beta d+w_t$, que es [(10.3)](https://aaramirez.github.io/mate-econometria/10-cointegracion.html#eco10-trayectoria). Con $0<\lambda<1$, $(1-\lambda)^t\to0$ y $y_t\to\beta d$.
 
 ∎
 
@@ -4690,7 +4690,7 @@ $$
 \tilde\beta=\bigl(\Sigma\otimes(Z^\top Z)^{-1}\bigr)\bigl(\Sigma^{-1}\otimes Z^\top\bigr)\operatorname{vec}Y=\bigl(I_n\otimes(Z^\top Z)^{-1}Z^\top\bigr)\operatorname{vec}Y,
 $$
 
-que es el MCO de cada columna de $Y$ sobre $Z$: $\Sigma$ se cancela. $\blacksquare$
+que es el MCO de cada columna de $Y$ sobre $Z$: $\Sigma$ se cancela.
 
 ∎
 
@@ -4739,7 +4739,7 @@ La pregunta típica de un economista es dinámica: si el costo del café verde s
 
 **Proposición 11.3** (la respuesta de un VAR(1) son las potencias de A). En $X_t=AX_{t-1}+\varepsilon_t$ con todos los valores propios de $A$ de módulo menor que 1, $X_t=\sum_{j\ge0}A^j\varepsilon_{t-j}$. Por tanto, un choque $\delta$ en $\varepsilon_t$ (con los demás en cero) cambia $X_{t+j}$ en $\Psi_j\delta$, con $\Psi_j=A^j$. Para un VAR($p$), $\Psi_0=I$ y $\Psi_j=\sum_{i=1}^{\min(j,p)}A_i\Psi_{j-i}$.
 
-**Demostración · [Proposición 11.3](https://aaramirez.github.io/mate-econometria/11-var-y-johansen.html#eco11-psi).** Sustituir repetidamente: $X_t=\varepsilon_t+AX_{t-1}=\varepsilon_t+A\varepsilon_{t-1}+A^2X_{t-2}=\cdots=\sum_{j=0}^{J-1}A^j\varepsilon_{t-j}+A^JX_{t-J}$. Si los valores propios de $A$ están dentro del círculo unidad, $A^J\to0$ (diagonaliza o usa la forma de Jordan: cada columna decae como $|\lambda|^J$ por una potencia de $J$), así que el resto se anula y queda la serie infinita. La respuesta de $X_{t+j}$ a $\varepsilon_t$ es la derivada $\partial X_{t+j}/\partial\varepsilon_t^\top=A^j$. Para $p$ rezagos, derivando la ecuación se obtiene $\Psi_j=A_1\Psi_{j-1}+\cdots+A_p\Psi_{j-p}$ con $\Psi_s=0$ si $s<0$, que es la fórmula del enunciado. $\blacksquare$
+**Demostración · [Proposición 11.3](https://aaramirez.github.io/mate-econometria/11-var-y-johansen.html#eco11-psi).** Sustituir repetidamente: $X_t=\varepsilon_t+AX_{t-1}=\varepsilon_t+A\varepsilon_{t-1}+A^2X_{t-2}=\cdots=\sum_{j=0}^{J-1}A^j\varepsilon_{t-j}+A^JX_{t-J}$. Si los valores propios de $A$ están dentro del círculo unidad, $A^J\to0$ (diagonaliza o usa la forma de Jordan: cada columna decae como $|\lambda|^J$ por una potencia de $J$), así que el resto se anula y queda la serie infinita. La respuesta de $X_{t+j}$ a $\varepsilon_t$ es la derivada $\partial X_{t+j}/\partial\varepsilon_t^\top=A^j$. Para $p$ rezagos, derivando la ecuación se obtiene $\Psi_j=A_1\Psi_{j-1}+\cdots+A_p\Psi_{j-p}$ con $\Psi_s=0$ si $s<0$, que es la fórmula del enunciado.
 
 ∎
 
@@ -4747,7 +4747,7 @@ Hay un problema: los errores están correlacionados ($\hat\rho=0{,}51$ entre cos
 
 **Proposición 11.4** (Cholesky con dos variables: el orden importa). Sea $\Sigma=\begin{pmatrix}\sigma_{11}&\sigma_{12}\\\sigma_{12}&\sigma_{22}\end{pmatrix}$ definida positiva. Con las variables en el orden $(x_1,x_2)$, $P=\begin{pmatrix}\sqrt{\sigma_{11}}&0\\\sigma_{12}/\sqrt{\sigma_{11}}&\sqrt{\sigma_{22}-\sigma_{12}^2/\sigma_{11}}\end{pmatrix}$. El choque $u_1$ mueve a las dos variables en el mismo instante y el choque $u_2$ solo mueve a $x_2$. Si se invierte el orden, la parte común $\sigma_{12}$ se atribuye a $x_2$, y las respuestas de impacto cambian salvo que $\sigma_{12}=0$.
 
-**Demostración · [Proposición 11.4](https://aaramirez.github.io/mate-econometria/11-var-y-johansen.html#eco11-cholesky).** Con $P=\begin{pmatrix}a&0\\b&c\end{pmatrix}$, $PP^\top=\begin{pmatrix}a^2&ab\\ab&b^2+c^2\end{pmatrix}$. Igualar a $\Sigma$ da $a=\sqrt{\sigma_{11}}$, $b=\sigma_{12}/a$ y $c^2=\sigma_{22}-b^2=\sigma_{22}-\sigma_{12}^2/\sigma_{11}$, positivo porque $\Sigma$ es definida positiva ($\sigma_{11}\sigma_{22}>\sigma_{12}^2$). Las respuestas de impacto son las columnas de $P$: $(a,b)^\top$ para $u_1$ y $(0,c)^\top$ para $u_2$. Con el orden invertido, la matriz es la del mismo cálculo con $\sigma_{11}$ y $\sigma_{22}$ cambiados: el choque $u_2'$ ahora es el que mueve a las dos variables, con efecto $\sqrt{\sigma_{22}}$ en $x_2$ y $\sigma_{12}/\sqrt{\sigma_{22}}$ en $x_1$. Los efectos de impacto de la primera variable coinciden en los dos órdenes solo si $b=0$, es decir, si $\sigma_{12}=0$. $\blacksquare$
+**Demostración · [Proposición 11.4](https://aaramirez.github.io/mate-econometria/11-var-y-johansen.html#eco11-cholesky).** Con $P=\begin{pmatrix}a&0\\b&c\end{pmatrix}$, $PP^\top=\begin{pmatrix}a^2&ab\\ab&b^2+c^2\end{pmatrix}$. Igualar a $\Sigma$ da $a=\sqrt{\sigma_{11}}$, $b=\sigma_{12}/a$ y $c^2=\sigma_{22}-b^2=\sigma_{22}-\sigma_{12}^2/\sigma_{11}$, positivo porque $\Sigma$ es definida positiva ($\sigma_{11}\sigma_{22}>\sigma_{12}^2$). Las respuestas de impacto son las columnas de $P$: $(a,b)^\top$ para $u_1$ y $(0,c)^\top$ para $u_2$. Con el orden invertido, la matriz es la del mismo cálculo con $\sigma_{11}$ y $\sigma_{22}$ cambiados: el choque $u_2'$ ahora es el que mueve a las dos variables, con efecto $\sqrt{\sigma_{22}}$ en $x_2$ y $\sigma_{12}/\sqrt{\sigma_{22}}$ en $x_1$. Los efectos de impacto de la primera variable coinciden en los dos órdenes solo si $b=0$, es decir, si $\sigma_{12}=0$.
 
 ∎
 
@@ -4800,7 +4800,7 @@ $$
 
 con $\Pi=-(I-A_1-\cdots-A_p)$ y $\Gamma_i=-\sum_{j=i+1}^{p}A_j$.
 
-**Demostración · [Teorema 11.5](https://aaramirez.github.io/mate-econometria/11-var-y-johansen.html#eco11-vecm).** Resta $X_{t-1}$ de los dos lados: $\Delta X_t=c+(A_1+\cdots+A_p-I)X_{t-1}+\sum_{j=2}^{p}A_j(X_{t-j}-X_{t-1})+\varepsilon_t$, porque $\sum_{j=1}^pA_jX_{t-j}=\sum_jA_jX_{t-1}+\sum_{j=2}^pA_j(X_{t-j}-X_{t-1})$. Cada diferencia de niveles es una suma de diferencias: $X_{t-j}-X_{t-1}=-(\Delta X_{t-1}+\cdots+\Delta X_{t-j+1})$. Entonces $\sum_{j=2}^{p}A_j(X_{t-j}-X_{t-1})=-\sum_{j=2}^pA_j\sum_{i=1}^{j-1}\Delta X_{t-i}$, y al cambiar el orden de las sumas, el coeficiente de $\Delta X_{t-i}$ es $-\sum_{j=i+1}^pA_j=\Gamma_i$. El coeficiente de $X_{t-1}$ es $A_1+\cdots+A_p-I=\Pi$. $\blacksquare$
+**Demostración · [Teorema 11.5](https://aaramirez.github.io/mate-econometria/11-var-y-johansen.html#eco11-vecm).** Resta $X_{t-1}$ de los dos lados: $\Delta X_t=c+(A_1+\cdots+A_p-I)X_{t-1}+\sum_{j=2}^{p}A_j(X_{t-j}-X_{t-1})+\varepsilon_t$, porque $\sum_{j=1}^pA_jX_{t-j}=\sum_jA_jX_{t-1}+\sum_{j=2}^pA_j(X_{t-j}-X_{t-1})$. Cada diferencia de niveles es una suma de diferencias: $X_{t-j}-X_{t-1}=-(\Delta X_{t-1}+\cdots+\Delta X_{t-j+1})$. Entonces $\sum_{j=2}^{p}A_j(X_{t-j}-X_{t-1})=-\sum_{j=2}^pA_j\sum_{i=1}^{j-1}\Delta X_{t-i}$, y al cambiar el orden de las sumas, el coeficiente de $\Delta X_{t-i}$ es $-\sum_{j=i+1}^pA_j=\Gamma_i$. El coeficiente de $X_{t-1}$ es $A_1+\cdots+A_p-I=\Pi$.
 
 ∎
 
@@ -4824,7 +4824,7 @@ Si el rango de $\Pi$ es $r$, la matriz se factoriza en dos de rango $r$: $\Pi=\a
 
 **Teorema 11.6** (rango de Π y relaciones estacionarias). Sea $X_t$ un vector I(1) (cada $\Delta X_t$ es estacionario) que sigue el VECM [(11.3)](https://aaramirez.github.io/mate-econometria/11-var-y-johansen.html#eq:eco11-vecm). Si $\operatorname{rango}\Pi=r$, entonces $\Pi=\alpha\beta^\top$ y las $r$ combinaciones $\beta^\top X_t$ son estacionarias. Además, $r<n$: un sistema I(1) no puede tener $\Pi$ invertible.
 
-**Demostración · [Teorema 11.6](https://aaramirez.github.io/mate-econometria/11-var-y-johansen.html#eco11-rango).** La factorización existe por la definición de rango. Despeja el término de largo plazo de [(11.3)](https://aaramirez.github.io/mate-econometria/11-var-y-johansen.html#eq:eco11-vecm): $\alpha\beta^\top X_{t-1}=\Delta X_t-c-\sum\Gamma_i\Delta X_{t-i}-\varepsilon_t$. El lado derecho es estacionario (suma de procesos estacionarios y una constante). Como $\alpha$ tiene rango columna completo, $\alpha^\top\alpha$ es invertible y $\beta^\top X_{t-1}=(\alpha^\top\alpha)^{-1}\alpha^\top\bigl(\Delta X_t-c-\sum\Gamma_i\Delta X_{t-i}-\varepsilon_t\bigr)$, que es estacionario. Si $r=n$, $\Pi$ es invertible y $X_{t-1}=\Pi^{-1}(\Delta X_t-c-\cdots-\varepsilon_t)$ sería estacionario, contra la hipótesis de que es I(1). $\blacksquare$
+**Demostración · [Teorema 11.6](https://aaramirez.github.io/mate-econometria/11-var-y-johansen.html#eco11-rango).** La factorización existe por la definición de rango. Despeja el término de largo plazo de [(11.3)](https://aaramirez.github.io/mate-econometria/11-var-y-johansen.html#eq:eco11-vecm): $\alpha\beta^\top X_{t-1}=\Delta X_t-c-\sum\Gamma_i\Delta X_{t-i}-\varepsilon_t$. El lado derecho es estacionario (suma de procesos estacionarios y una constante). Como $\alpha$ tiene rango columna completo, $\alpha^\top\alpha$ es invertible y $\beta^\top X_{t-1}=(\alpha^\top\alpha)^{-1}\alpha^\top\bigl(\Delta X_t-c-\sum\Gamma_i\Delta X_{t-i}-\varepsilon_t\bigr)$, que es estacionario. Si $r=n$, $\Pi$ es invertible y $X_{t-1}=\Pi^{-1}(\Delta X_t-c-\cdots-\varepsilon_t)$ sería estacionario, contra la hipótesis de que es I(1).
 
 ∎
 
@@ -5180,7 +5180,7 @@ $$
 
 Es consistente aunque $\alpha_i$ esté correlacionado con $x_{it}$.
 
-**Demostración · [Proposición 12.1](https://aaramirez.github.io/mate-econometria/12-datos-de-panel.html#eco12-within).** Promediando [(12.2)](https://aaramirez.github.io/mate-econometria/12-datos-de-panel.html#eq:eco12-efecto) sobre $t$: $\bar y_i=\bar x_i^\top\beta+\alpha_i+\bar\varepsilon_i$, porque $\alpha_i$ no depende de $t$ y su media es él mismo. Restando esa ecuación de la original, $y_{it}-\bar y_i=(x_{it}-\bar x_i)^\top\beta+(\alpha_i-\alpha_i)+(\varepsilon_{it}-\bar\varepsilon_i)$: el efecto se cancela. El regresor transformado $\ddot x_{it}$ depende de $x_{i1},\dots,x_{iT}$, y como $E[\varepsilon_{it}\mid x_{i\cdot},\alpha_i]=0$ para todo $t$, también $E[\ddot\varepsilon_{it}\mid x_{i\cdot}]=0$: los datos transformados cumplen la exogeneidad estricta y MCO es consistente. $\blacksquare$
+**Demostración · [Proposición 12.1](https://aaramirez.github.io/mate-econometria/12-datos-de-panel.html#eco12-within).** Promediando [(12.2)](https://aaramirez.github.io/mate-econometria/12-datos-de-panel.html#eq:eco12-efecto) sobre $t$: $\bar y_i=\bar x_i^\top\beta+\alpha_i+\bar\varepsilon_i$, porque $\alpha_i$ no depende de $t$ y su media es él mismo. Restando esa ecuación de la original, $y_{it}-\bar y_i=(x_{it}-\bar x_i)^\top\beta+(\alpha_i-\alpha_i)+(\varepsilon_{it}-\bar\varepsilon_i)$: el efecto se cancela. El regresor transformado $\ddot x_{it}$ depende de $x_{i1},\dots,x_{iT}$, y como $E[\varepsilon_{it}\mid x_{i\cdot},\alpha_i]=0$ para todo $t$, también $E[\ddot\varepsilon_{it}\mid x_{i\cdot}]=0$: los datos transformados cumplen la exogeneidad estricta y MCO es consistente.
 
 ∎
 
@@ -5192,7 +5192,7 @@ La contrapartida es que toda variable que **no cambia en el tiempo** dentro de l
 
 **Teorema 12.2** (efectos fijos es MCO con ficticias por unidad). El coeficiente de $x$ en la regresión de $y$ sobre $x$ y las $n$ ficticias de unidad es exactamente $\hat\beta_{EF}$ de [(12.3)](https://aaramirez.github.io/mate-econometria/12-datos-de-panel.html#eq:eco12-ef). Los coeficientes de las ficticias son $\hat\alpha_i=\bar y_i-\bar x_i^\top\hat\beta_{EF}$.
 
-**Demostración · [Teorema 12.2](https://aaramirez.github.io/mate-econometria/12-datos-de-panel.html#eco12-lsdv).** Por el teorema de Frisch-Waugh-Lovell del [cap. 2](https://aaramirez.github.io/mate-econometria/02-modelo-lineal-con-k-variables.html), el coeficiente de $x$ en la regresión con las ficticias $D$ es el de la regresión de los residuos de $y$ sobre $D$ contra los residuos de $x$ sobre $D$. La proyección sobre $D$ asigna a cada observación la media de su unidad (porque $D$ genera las funciones constantes por unidad y el ajuste de mínimos cuadrados sobre una constante es la media), así que el residuo de $y$ es $y_{it}-\bar y_i=\ddot y_{it}$ y el de $x$ es $\ddot x_{it}$. Por tanto, el coeficiente es el de MCO sobre los datos transformados, que es [(12.3)](https://aaramirez.github.io/mate-econometria/12-datos-de-panel.html#eq:eco12-ef). Las condiciones normales de las ficticias dan $\sum_t(y_{it}-x_{it}^\top\hat\beta-\hat\alpha_i)=0$, es decir, $\hat\alpha_i=\bar y_i-\bar x_i^\top\hat\beta$. $\blacksquare$
+**Demostración · [Teorema 12.2](https://aaramirez.github.io/mate-econometria/12-datos-de-panel.html#eco12-lsdv).** Por el teorema de Frisch-Waugh-Lovell del [cap. 2](https://aaramirez.github.io/mate-econometria/02-modelo-lineal-con-k-variables.html), el coeficiente de $x$ en la regresión con las ficticias $D$ es el de la regresión de los residuos de $y$ sobre $D$ contra los residuos de $x$ sobre $D$. La proyección sobre $D$ asigna a cada observación la media de su unidad (porque $D$ genera las funciones constantes por unidad y el ajuste de mínimos cuadrados sobre una constante es la media), así que el residuo de $y$ es $y_{it}-\bar y_i=\ddot y_{it}$ y el de $x$ es $\ddot x_{it}$. Por tanto, el coeficiente es el de MCO sobre los datos transformados, que es [(12.3)](https://aaramirez.github.io/mate-econometria/12-datos-de-panel.html#eq:eco12-ef). Las condiciones normales de las ficticias dan $\sum_t(y_{it}-x_{it}^\top\hat\beta-\hat\alpha_i)=0$, es decir, $\hat\alpha_i=\bar y_i-\bar x_i^\top\hat\beta$.
 
 ∎
 
@@ -5202,7 +5202,7 @@ Con las provincias, las 24 ficticias dan el mismo $0{,}4025$ del programa y $0{,
 
 **Proposición 12.3** (con T = 2 las primeras diferencias son los efectos fijos). Si $T=2$, los estimadores de primeras diferencias y de efectos fijos coinciden.
 
-**Demostración · [Proposición 12.3](https://aaramirez.github.io/mate-econometria/12-datos-de-panel.html#eco12-fd).** Con $T=2$, $\bar y_i=(y_{i1}+y_{i2})/2$ y por tanto $\ddot y_{i2}=y_{i2}-\bar y_i=\tfrac12\Delta y_{i2}$ y $\ddot y_{i1}=-\tfrac12\Delta y_{i2}$. Lo mismo para $x$. Entonces $\sum_t\ddot x_{it}\ddot x_{it}^\top=2\cdot\tfrac14\Delta x_{i2}\Delta x_{i2}^\top=\tfrac12\Delta x_{i2}\Delta x_{i2}^\top$ y $\sum_t\ddot x_{it}\ddot y_{it}=\tfrac12\Delta x_{i2}\Delta y_{i2}$. En [(12.3)](https://aaramirez.github.io/mate-econometria/12-datos-de-panel.html#eq:eco12-ef), el factor $\tfrac12$ aparece arriba y abajo y se cancela: queda MCO sobre las diferencias. $\blacksquare$
+**Demostración · [Proposición 12.3](https://aaramirez.github.io/mate-econometria/12-datos-de-panel.html#eco12-fd).** Con $T=2$, $\bar y_i=(y_{i1}+y_{i2})/2$ y por tanto $\ddot y_{i2}=y_{i2}-\bar y_i=\tfrac12\Delta y_{i2}$ y $\ddot y_{i1}=-\tfrac12\Delta y_{i2}$. Lo mismo para $x$. Entonces $\sum_t\ddot x_{it}\ddot x_{it}^\top=2\cdot\tfrac14\Delta x_{i2}\Delta x_{i2}^\top=\tfrac12\Delta x_{i2}\Delta x_{i2}^\top$ y $\sum_t\ddot x_{it}\ddot y_{it}=\tfrac12\Delta x_{i2}\Delta y_{i2}$. En [(12.3)](https://aaramirez.github.io/mate-econometria/12-datos-de-panel.html#eq:eco12-ef), el factor $\tfrac12$ aparece arriba y abajo y se cancela: queda MCO sobre las diferencias.
 
 ∎
 
@@ -5231,7 +5231,7 @@ $$
 
 El estimador de **mínimos cuadrados generalizados** (*generalized least squares*, MCG) es MCO sobre los datos **cuasi-centrados**: $y_{it}-\theta\bar y_i$ contra $x_{it}-\theta\bar x_i$ (con la constante transformada también).
 
-**Demostración · [Proposición 12.4](https://aaramirez.github.io/mate-econometria/12-datos-de-panel.html#eco12-re).** Sea $J=\tfrac1T\mathbf 1\mathbf 1^\top$, la proyección sobre las constantes: $J^2=J$, y $I-J$ es la proyección sobre su complemento, con $J(I-J)=0$. Como $\mathbf 1\mathbf 1^\top=TJ$, $\Omega=\sigma_u^2I+T\sigma_\alpha^2J=\sigma_u^2(I-J)+(\sigma_u^2+T\sigma_\alpha^2)J$. Esa es la descomposición espectral: autovalor $\sigma_u^2$ en $\operatorname{col}(I-J)$ y $\lambda_1=\sigma_u^2+T\sigma_\alpha^2$ en $\operatorname{col}(J)$. Por eso $\Omega^{-1/2}=\sigma_u^{-1}(I-J)+\lambda_1^{-1/2}J=\sigma_u^{-1}\bigl[I-J+\sqrt{\sigma_u^2/\lambda_1}\,J\bigr]=\sigma_u^{-1}\bigl[I-\theta J\bigr]$ con $\theta=1-\sqrt{\sigma_u^2/\lambda_1}$. El MCG con matriz $\Omega$ es MCO tras multiplicar por $\Omega^{-1/2}$ ([cap. 4](https://aaramirez.github.io/mate-econometria/04-minimos-cuadrados-generalizados.html)), y $\sigma_u^{-1}$ es un factor común que no cambia los coeficientes. Aplicar $I-\theta J$ a un vector resta $\theta$ veces su media: $y_{it}-\theta\bar y_i$. $\blacksquare$
+**Demostración · [Proposición 12.4](https://aaramirez.github.io/mate-econometria/12-datos-de-panel.html#eco12-re).** Sea $J=\tfrac1T\mathbf 1\mathbf 1^\top$, la proyección sobre las constantes: $J^2=J$, y $I-J$ es la proyección sobre su complemento, con $J(I-J)=0$. Como $\mathbf 1\mathbf 1^\top=TJ$, $\Omega=\sigma_u^2I+T\sigma_\alpha^2J=\sigma_u^2(I-J)+(\sigma_u^2+T\sigma_\alpha^2)J$. Esa es la descomposición espectral: autovalor $\sigma_u^2$ en $\operatorname{col}(I-J)$ y $\lambda_1=\sigma_u^2+T\sigma_\alpha^2$ en $\operatorname{col}(J)$. Por eso $\Omega^{-1/2}=\sigma_u^{-1}(I-J)+\lambda_1^{-1/2}J=\sigma_u^{-1}\bigl[I-J+\sqrt{\sigma_u^2/\lambda_1}\,J\bigr]=\sigma_u^{-1}\bigl[I-\theta J\bigr]$ con $\theta=1-\sqrt{\sigma_u^2/\lambda_1}$. El MCG con matriz $\Omega$ es MCO tras multiplicar por $\Omega^{-1/2}$ ([cap. 4](https://aaramirez.github.io/mate-econometria/04-minimos-cuadrados-generalizados.html)), y $\sigma_u^{-1}$ es un factor común que no cambia los coeficientes. Aplicar $I-\theta J$ a un vector resta $\theta$ veces su media: $y_{it}-\theta\bar y_i$.
 
 ∎
 
@@ -5279,7 +5279,7 @@ $$
 
 **Proposición 12.6** (la interacción es la diferencia en diferencias). En la regresión [(12.6)](https://aaramirez.github.io/mate-econometria/12-datos-de-panel.html#eq:eco12-did), el coeficiente $\hat\beta_3$ es igual a $(\bar y_{1,1}-\bar y_{1,0})-(\bar y_{0,1}-\bar y_{0,0})$, donde $\bar y_{g,d}$ es la media de las observaciones del grupo $g$ en el periodo $d$.
 
-**Demostración · [Proposición 12.6](https://aaramirez.github.io/mate-econometria/12-datos-de-panel.html#eco12-did).** Las cuatro celdas $(g,d)$ son las únicas combinaciones de las ficticias, y el modelo tiene cuatro parámetros: está **saturado** (*saturated*: tantos parámetros como celdas), y en un modelo saturado MCO ajusta exactamente la media de cada celda. Por tanto $\hat\beta_0=\bar y_{0,0}$, $\hat\beta_0+\hat\beta_1=\bar y_{1,0}$, $\hat\beta_0+\hat\beta_2=\bar y_{0,1}$ y $\hat\beta_0+\hat\beta_1+\hat\beta_2+\hat\beta_3=\bar y_{1,1}$. Restando, $\hat\beta_1=\bar y_{1,0}-\bar y_{0,0}$ (la brecha previa) y $\hat\beta_2=\bar y_{0,1}-\bar y_{0,0}$ (el cambio del control), y $\hat\beta_3=\bar y_{1,1}-\bar y_{0,1}-\bar y_{1,0}+\bar y_{0,0}=(\bar y_{1,1}-\bar y_{1,0})-(\bar y_{0,1}-\bar y_{0,0})$. $\blacksquare$
+**Demostración · [Proposición 12.6](https://aaramirez.github.io/mate-econometria/12-datos-de-panel.html#eco12-did).** Las cuatro celdas $(g,d)$ son las únicas combinaciones de las ficticias, y el modelo tiene cuatro parámetros: está **saturado** (*saturated*: tantos parámetros como celdas), y en un modelo saturado MCO ajusta exactamente la media de cada celda. Por tanto $\hat\beta_0=\bar y_{0,0}$, $\hat\beta_0+\hat\beta_1=\bar y_{1,0}$, $\hat\beta_0+\hat\beta_2=\bar y_{0,1}$ y $\hat\beta_0+\hat\beta_1+\hat\beta_2+\hat\beta_3=\bar y_{1,1}$. Restando, $\hat\beta_1=\bar y_{1,0}-\bar y_{0,0}$ (la brecha previa) y $\hat\beta_2=\bar y_{0,1}-\bar y_{0,0}$ (el cambio del control), y $\hat\beta_3=\bar y_{1,1}-\bar y_{0,1}-\bar y_{1,0}+\bar y_{0,0}=(\bar y_{1,1}-\bar y_{1,0})-(\bar y_{0,1}-\bar y_{0,0})$.
 
 ∎
 
@@ -5309,7 +5309,7 @@ $$
 \operatorname{Var}(\hat\beta_1)=\frac{\sum_g\tilde x_g^2\;m\sigma^2[1+(m-1)\rho]}{m^2\bigl(\sum_g\tilde x_g^2\bigr)^2}=\frac{\sigma^2[1+(m-1)\rho]}{m\sum_g\tilde x_g^2}.
 $$
 
-El programa, suponiendo independencia, calcula $\sigma^2/\sum_{g,i}\tilde x_g^2=\sigma^2/(m\sum_g\tilde x_g^2)$. El cociente es $1+(m-1)\rho$. $\blacksquare$
+El programa, suponiendo independencia, calcula $\sigma^2/\sum_{g,i}\tilde x_g^2=\sigma^2/(m\sum_g\tilde x_g^2)$. El cociente es $1+(m-1)\rho$.
 
 ∎
 

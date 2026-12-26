@@ -41,7 +41,7 @@ El coeficiente $\beta_j$ es el efecto sobre $y_t$ de $x_{t-j}$, y la sucesión $
 
 **Proposición 8.2** (multiplicadores). En [(8.1)](https://aaramirez.github.io/mate-econometria/08-modelos-dinamicos.html#eq:eco08-dl), (a) un aumento de una unidad de $x$ solo en el periodo $s$ cambia $y_{s+j}$ en $\beta_j$; el **multiplicador de impacto** (*impact multiplier*) es $\beta_0$. (b) Un aumento permanente de una unidad desde $s$ cambia $y_{s+k}$ en $\sum_{j=0}^{k}\beta_j$ (el **multiplicador intermedio** de $k$ periodos), que desde $k=m$ vale $\beta(1)=\sum_{j=0}^m\beta_j$, el **multiplicador de largo plazo** (*long-run multiplier*).
 
-**Demostración · [Proposición 8.2](https://aaramirez.github.io/mate-econometria/08-modelos-dinamicos.html#eco08-mult).** (a) Se compara dos trayectorias de $x$ que difieren en $\delta=1$ solo en $s$. El único término de $y_{s+j}$ que cambia es $\beta_jx_{s}$, porque $x_s$ aparece en $y_{s+j}$ solo con el coeficiente $\beta_j$. (b) Con un aumento permanente, $x_{s+k-j}$ aumenta en $1$ para todos los $j$ tales que $s+k-j\ge s$, es decir $j\le k$, y no cambia para $j>k$. Entonces $y_{s+k}$ cambia en $\sum_{j\le k}\beta_j$. Para $k\ge m$ entran todos los coeficientes. $\blacksquare$
+**Demostración · [Proposición 8.2](https://aaramirez.github.io/mate-econometria/08-modelos-dinamicos.html#eco08-mult).** (a) Se compara dos trayectorias de $x$ que difieren en $\delta=1$ solo en $s$. El único término de $y_{s+j}$ que cambia es $\beta_jx_{s}$, porque $x_s$ aparece en $y_{s+j}$ solo con el coeficiente $\beta_j$. (b) Con un aumento permanente, $x_{s+k-j}$ aumenta en $1$ para todos los $j$ tales que $s+k-j\ge s$, es decir $j\le k$, y no cambia para $j>k$. Entonces $y_{s+k}$ cambia en $\sum_{j\le k}\beta_j$. Para $k\ge m$ entran todos los coeficientes.
 
 ∎
 
@@ -63,7 +63,7 @@ $$
 
 El multiplicador de largo plazo es $\beta_0/(1-\lambda)$.
 
-**Demostración · [Proposición 8.3](https://aaramirez.github.io/mate-econometria/08-modelos-dinamicos.html#eco08-koyck).** Se rezaga la ecuación un periodo y se multiplica por $\lambda$: $\lambda y_{t-1}=\lambda\alpha+\beta_0\sum_{j\ge0}\lambda^{j+1}x_{t-1-j}+\lambda u_{t-1}$. La suma de la derecha es $\sum_{i\ge1}\lambda^{i}x_{t-i}$. Se resta de la original: las sumas se cancelan salvo el primer término, $\beta_0x_t$. Queda $y_t-\lambda y_{t-1}=\alpha(1-\lambda)+\beta_0x_t+u_t-\lambda u_{t-1}$. El multiplicador de largo plazo es $\sum_j\beta_0\lambda^j=\beta_0/(1-\lambda)$, la suma de una serie geométrica. $\blacksquare$
+**Demostración · [Proposición 8.3](https://aaramirez.github.io/mate-econometria/08-modelos-dinamicos.html#eco08-koyck).** Se rezaga la ecuación un periodo y se multiplica por $\lambda$: $\lambda y_{t-1}=\lambda\alpha+\beta_0\sum_{j\ge0}\lambda^{j+1}x_{t-1-j}+\lambda u_{t-1}$. La suma de la derecha es $\sum_{i\ge1}\lambda^{i}x_{t-i}$. Se resta de la original: las sumas se cancelan salvo el primer término, $\beta_0x_t$. Queda $y_t-\lambda y_{t-1}=\alpha(1-\lambda)+\beta_0x_t+u_t-\lambda u_{t-1}$. El multiplicador de largo plazo es $\sum_j\beta_0\lambda^j=\beta_0/(1-\lambda)$, la suma de una serie geométrica.
 
 ∎
 
@@ -71,7 +71,7 @@ Dos resúmenes del perfil: cuánto tarda en ocurrir el efecto. El **rezago medio
 
 **Proposición 8.4** (rezago medio y mediano de Koyck). Con pesos $w_j=(1-\lambda)\lambda^j$ (los $\beta_j$ divididos entre $\sum\beta_j$), el rezago medio es $\sum_jjw_j=\lambda/(1-\lambda)$. Si el efecto de $j$ se reparte en el intervalo $[j,j+1)$, la fracción del efecto ocurrida antes de $m$ es $1-\lambda^m$, y la **mediana** es $m=-\log2/\log\lambda$.
 
-**Demostración · [Proposición 8.4](https://aaramirez.github.io/mate-econometria/08-modelos-dinamicos.html#eco08-medio).** Sea $S(\lambda)=\sum_{j\ge0}\lambda^j=1/(1-\lambda)$. Derivando término a término, $\sum_{j\ge1}j\lambda^{j-1}=1/(1-\lambda)^2$, así que $\sum_jj\lambda^j=\lambda/(1-\lambda)^2$. Entonces $\sum_jjw_j=(1-\lambda)\lambda/(1-\lambda)^2=\lambda/(1-\lambda)$. Para la mediana, $\sum_{j<m}w_j=(1-\lambda)(1-\lambda^m)/(1-\lambda)=1-\lambda^m$; igualada a $1/2$ da $\lambda^m=1/2$ y $m=\log(1/2)/\log\lambda$. $\blacksquare$
+**Demostración · [Proposición 8.4](https://aaramirez.github.io/mate-econometria/08-modelos-dinamicos.html#eco08-medio).** Sea $S(\lambda)=\sum_{j\ge0}\lambda^j=1/(1-\lambda)$. Derivando término a término, $\sum_{j\ge1}j\lambda^{j-1}=1/(1-\lambda)^2$, así que $\sum_jj\lambda^j=\lambda/(1-\lambda)^2$. Entonces $\sum_jjw_j=(1-\lambda)\lambda/(1-\lambda)^2=\lambda/(1-\lambda)$. Para la mediana, $\sum_{j<m}w_j=(1-\lambda)(1-\lambda^m)/(1-\lambda)=1-\lambda^m$; igualada a $1/2$ da $\lambda^m=1/2$ y $m=\log(1/2)/\log\lambda$.
 
 ∎
 
@@ -129,7 +129,7 @@ $$
 y_t=\alpha\gamma+(1-\gamma)\,y_{t-1}+\beta\gamma\,x_t+v_t,\qquad v_t=u_t-(1-\gamma)u_{t-1}.\tag{8.5}
 $$
 
-**Demostración · [Proposición 8.6](https://aaramirez.github.io/mate-econometria/08-modelos-dinamicos.html#eco08-ea-forma).** Se rezaga $y_t=\alpha+\beta x_t^{*}+u_t$ y se multiplica por $(1-\gamma)$: $(1-\gamma)y_{t-1}=(1-\gamma)\alpha+\beta(1-\gamma)x_{t-1}^{*}+(1-\gamma)u_{t-1}$. Restando, $y_t-(1-\gamma)y_{t-1}=\alpha\gamma+\beta\bigl(x_t^{*}-(1-\gamma)x_{t-1}^{*}\bigr)+u_t-(1-\gamma)u_{t-1}$. De la regla [(8.4)](https://aaramirez.github.io/mate-econometria/08-modelos-dinamicos.html#eq:eco08-ea), $x_t^{*}-(1-\gamma)x_{t-1}^{*}=\gamma x_t$. Se sustituye. $\blacksquare$
+**Demostración · [Proposición 8.6](https://aaramirez.github.io/mate-econometria/08-modelos-dinamicos.html#eco08-ea-forma).** Se rezaga $y_t=\alpha+\beta x_t^{*}+u_t$ y se multiplica por $(1-\gamma)$: $(1-\gamma)y_{t-1}=(1-\gamma)\alpha+\beta(1-\gamma)x_{t-1}^{*}+(1-\gamma)u_{t-1}$. Restando, $y_t-(1-\gamma)y_{t-1}=\alpha\gamma+\beta\bigl(x_t^{*}-(1-\gamma)x_{t-1}^{*}\bigr)+u_t-(1-\gamma)u_{t-1}$. De la regla [(8.4)](https://aaramirez.github.io/mate-econometria/08-modelos-dinamicos.html#eq:eco08-ea), $x_t^{*}-(1-\gamma)x_{t-1}^{*}=\gamma x_t$. Se sustituye.
 
 ∎
 
@@ -161,7 +161,7 @@ $$
 
 El error $\delta u_t$ es ruido blanco si $u_t$ lo es.
 
-**Demostración · [Proposición 8.8](https://aaramirez.github.io/mate-econometria/08-modelos-dinamicos.html#eco08-ap-forma).** De la regla, $y_t=(1-\delta)y_{t-1}+\delta y_t^{*}$. Se sustituye $y_t^{*}=\alpha+\beta x_t+u_t$ y queda [(8.6)](https://aaramirez.github.io/mate-econometria/08-modelos-dinamicos.html#eq:eco08-ap-forma). $\blacksquare$
+**Demostración · [Proposición 8.8](https://aaramirez.github.io/mate-econometria/08-modelos-dinamicos.html#eco08-ap-forma).** De la regla, $y_t=(1-\delta)y_{t-1}+\delta y_t^{*}$. Se sustituye $y_t^{*}=\alpha+\beta x_t+u_t$ y queda [(8.6)](https://aaramirez.github.io/mate-econometria/08-modelos-dinamicos.html#eq:eco08-ap-forma).
 
 ∎
 
@@ -287,7 +287,7 @@ $$
 \operatorname{plim}\hat\phi=\phi+\frac{\rho\,(1-\phi^2)}{1+\phi\rho}.\tag{8.7}
 $$
 
-**Demostración · [Teorema 8.9](https://aaramirez.github.io/mate-econometria/08-modelos-dinamicos.html#eco08-incons).** Por la inconsistencia de MCO del [cap. 7](https://aaramirez.github.io/mate-econometria/07-variables-instrumentales.html), $\operatorname{plim}\hat\phi-\phi=\operatorname{Cov}(y_{t-1},u_t)/\operatorname{Var}(y_{t-1})$. Sea $\sigma_u^2=\operatorname{Var}(u_t)=\sigma_\varepsilon^2/(1-\rho^2)$ y $c=\operatorname{Cov}(y_t,u_t)$. (i) Como $u_t=\rho u_{t-1}+\varepsilon_t$ y $\varepsilon_t$ es independiente de $y_{t-1}$, $\operatorname{Cov}(y_{t-1},u_t)=\rho\operatorname{Cov}(y_{t-1},u_{t-1})=\rho c$. (ii) De $y_t=\phi y_{t-1}+u_t$: $c=\phi\operatorname{Cov}(y_{t-1},u_t)+\sigma_u^2=\phi\rho c+\sigma_u^2$, de donde $c=\sigma_u^2/(1-\phi\rho)$. (iii) Elevando $y_t=\phi y_{t-1}+u_t$ al cuadrado: $\operatorname{Var}(y)(1-\phi^2)=\sigma_u^2+2\phi\rho c=\sigma_u^2\,(1+\phi\rho)/(1-\phi\rho)$. Dividiendo (i) con $c$ de (ii) entre $\operatorname{Var}(y)$ de (iii): $\dfrac{\rho\sigma_u^2/(1-\phi\rho)}{\sigma_u^2(1+\phi\rho)/[(1-\phi\rho)(1-\phi^2)]}=\dfrac{\rho(1-\phi^2)}{1+\phi\rho}$. $\blacksquare$
+**Demostración · [Teorema 8.9](https://aaramirez.github.io/mate-econometria/08-modelos-dinamicos.html#eco08-incons).** Por la inconsistencia de MCO del [cap. 7](https://aaramirez.github.io/mate-econometria/07-variables-instrumentales.html), $\operatorname{plim}\hat\phi-\phi=\operatorname{Cov}(y_{t-1},u_t)/\operatorname{Var}(y_{t-1})$. Sea $\sigma_u^2=\operatorname{Var}(u_t)=\sigma_\varepsilon^2/(1-\rho^2)$ y $c=\operatorname{Cov}(y_t,u_t)$. (i) Como $u_t=\rho u_{t-1}+\varepsilon_t$ y $\varepsilon_t$ es independiente de $y_{t-1}$, $\operatorname{Cov}(y_{t-1},u_t)=\rho\operatorname{Cov}(y_{t-1},u_{t-1})=\rho c$. (ii) De $y_t=\phi y_{t-1}+u_t$: $c=\phi\operatorname{Cov}(y_{t-1},u_t)+\sigma_u^2=\phi\rho c+\sigma_u^2$, de donde $c=\sigma_u^2/(1-\phi\rho)$. (iii) Elevando $y_t=\phi y_{t-1}+u_t$ al cuadrado: $\operatorname{Var}(y)(1-\phi^2)=\sigma_u^2+2\phi\rho c=\sigma_u^2\,(1+\phi\rho)/(1-\phi\rho)$. Dividiendo (i) con $c$ de (ii) entre $\operatorname{Var}(y)$ de (iii): $\dfrac{\rho\sigma_u^2/(1-\phi\rho)}{\sigma_u^2(1+\phi\rho)/[(1-\phi\rho)(1-\phi^2)]}=\dfrac{\rho(1-\phi^2)}{1+\phi\rho}$.
 
 ∎
 
